@@ -1,0 +1,1443 @@
+mqtl_id,trait,category,chromosome,position_mb,ci_start_mb,ci_end_mb,ci_width_mb,n_studies,n_records,genes_in_ci,cloned_genes,confidence
+OsMQTL_Chr03_0001,100-grain weight,Grain & Panicle Yield,Chr03,6.062,5.973,6.150,0.177,2,2,23,DL; MODD; OsFRDL1; OsLG3b; OsPPR676; OsRPA1,Low
+OsMQTL_Chr03_0002,100-grain weight,Grain & Panicle Yield,Chr03,16.321,16.233,16.410,0.177,2,3,13,OsJAZ6,Low
+OsMQTL_Chr01_0003,1000-grain weight,Grain & Panicle Yield,Chr01,3.415,3.353,3.478,0.125,4,7,21,HEIP1; OsBRCA2; OsDREB2A,High
+OsMQTL_Chr01_0004,1000-grain weight,Grain & Panicle Yield,Chr01,6.730,6.686,6.774,0.088,4,10,12,OsSRLK; SDRLK-67; SDRLK-68,High
+OsMQTL_Chr01_0005,1000-grain weight,Grain & Panicle Yield,Chr01,12.861,12.798,12.923,0.125,3,8,9,OsGA2ox2,Moderate
+OsMQTL_Chr01_0006,1000-grain weight,Grain & Panicle Yield,Chr01,22.525,22.474,22.576,0.102,3,6,8,OsACO7; OsLCYe,Moderate
+OsMQTL_Chr01_0007,1000-grain weight,Grain & Panicle Yield,Chr01,35.721,35.665,35.777,0.112,3,6,18,OsHAP3A,Moderate
+OsMQTL_Chr02_0008,1000-grain weight,Grain & Panicle Yield,Chr02,2.125,2.080,2.169,0.088,6,37,13,OsCNX6; OsPRMT5; OsSPL3,High
+OsMQTL_Chr02_0009,1000-grain weight,Grain & Panicle Yield,Chr02,7.509,7.458,7.560,0.102,5,31,9,HEI10; OsNIP1;1,High
+OsMQTL_Chr02_0010,1000-grain weight,Grain & Panicle Yield,Chr02,11.765,11.709,11.821,0.112,5,5,8,OsNAAT2,High
+OsMQTL_Chr02_0011,1000-grain weight,Grain & Panicle Yield,Chr02,20.404,20.357,20.451,0.094,6,7,1,,High
+OsMQTL_Chr02_0012,1000-grain weight,Grain & Panicle Yield,Chr02,29.291,29.235,29.347,0.112,5,5,15,ADL1; GAT1; OsDOF11,High
+OsMQTL_Chr03_0013,1000-grain weight,Grain & Panicle Yield,Chr03,4.630,4.574,4.686,0.112,5,8,16,OsAFB6; OsbHLH96; OsMATE1; OsPUP1,High
+OsMQTL_Chr03_0014,1000-grain weight,Grain & Panicle Yield,Chr03,12.485,12.422,12.547,0.125,2,5,18,OsHAK8; RF2b,Low
+OsMQTL_Chr03_0015,1000-grain weight,Grain & Panicle Yield,Chr03,16.750,16.706,16.794,0.088,6,28,5,GS3,High
+OsMQTL_Chr03_0016,1000-grain weight,Grain & Panicle Yield,Chr03,21.964,21.924,22.004,0.079,7,15,5,LHCB,High
+OsMQTL_Chr03_0017,1000-grain weight,Grain & Panicle Yield,Chr03,31.984,31.933,32.035,0.102,4,14,15,OSH43; OsMYB36c,High
+OsMQTL_Chr04_0018,1000-grain weight,Grain & Panicle Yield,Chr04,4.071,4.009,4.134,0.125,3,5,3,,Moderate
+OsMQTL_Chr04_0019,1000-grain weight,Grain & Panicle Yield,Chr04,12.707,12.645,12.770,0.125,4,4,6,,High
+OsMQTL_Chr04_0020,1000-grain weight,Grain & Panicle Yield,Chr04,15.970,15.897,16.042,0.144,3,3,6,,Moderate
+OsMQTL_Chr04_0021,1000-grain weight,Grain & Panicle Yield,Chr04,20.176,20.104,20.248,0.144,3,3,21,OsBEIIa; OsS1Fa1,Moderate
+OsMQTL_Chr04_0022,1000-grain weight,Grain & Panicle Yield,Chr04,30.521,30.465,30.577,0.112,3,6,14,,Moderate
+OsMQTL_Chr05_0023,1000-grain weight,Grain & Panicle Yield,Chr05,5.233,5.194,5.273,0.079,9,43,3,,High
+OsMQTL_Chr05_0024,1000-grain weight,Grain & Panicle Yield,Chr05,7.909,7.837,7.981,0.144,3,3,7,FLO15; OsIAA17q5; RFC3,Moderate
+OsMQTL_Chr05_0025,1000-grain weight,Grain & Panicle Yield,Chr05,19.778,19.736,19.820,0.083,6,14,11,FLO4,High
+OsMQTL_Chr05_0026,1000-grain weight,Grain & Panicle Yield,Chr05,28.851,28.795,28.907,0.112,3,6,21,NL1; OsAPL3; OsRad21-4,Moderate
+OsMQTL_Chr06_0027,1000-grain weight,Grain & Panicle Yield,Chr06,5.110,5.038,5.183,0.144,2,5,19,OsGPCR; OsHAL3,Low
+OsMQTL_Chr06_0028,1000-grain weight,Grain & Panicle Yield,Chr06,14.706,14.634,14.779,0.144,3,3,3,,Moderate
+OsMQTL_Chr06_0029,1000-grain weight,Grain & Panicle Yield,Chr06,19.694,19.605,19.782,0.177,2,4,10,CAPIP1; OsSPDS2; OsUBR7,Low
+OsMQTL_Chr06_0030,1000-grain weight,Grain & Panicle Yield,Chr06,22.801,22.729,22.873,0.144,3,5,10,OsHDAC1,Moderate
+OsMQTL_Chr06_0031,1000-grain weight,Grain & Panicle Yield,Chr06,30.252,30.180,30.324,0.144,2,5,13,OsPMT16; OsRAM2A,Low
+OsMQTL_Chr07_0032,1000-grain weight,Grain & Panicle Yield,Chr07,1.802,1.740,1.865,0.125,3,4,15,OsAAP1,Moderate
+OsMQTL_Chr07_0033,1000-grain weight,Grain & Panicle Yield,Chr07,9.861,9.799,9.924,0.125,3,4,3,,Moderate
+OsMQTL_Chr07_0034,1000-grain weight,Grain & Panicle Yield,Chr07,19.259,19.203,19.315,0.112,4,8,13,NY1; OsPP95,High
+OsMQTL_Chr07_0035,1000-grain weight,Grain & Panicle Yield,Chr07,22.644,22.588,22.700,0.112,4,11,20,OsSCAMP1,High
+OsMQTL_Chr07_0036,1000-grain weight,Grain & Panicle Yield,Chr07,29.136,29.074,29.199,0.125,4,7,23,OsARAF1; OsbZIP62; OsCam1-2; OsDof24; OsEIL2; OsRLCK241; OsSDR; WOX11,High
+OsMQTL_Chr08_0037,1000-grain weight,Grain & Panicle Yield,Chr08,7.204,7.148,7.260,0.112,4,9,2,,High
+OsMQTL_Chr08_0038,1000-grain weight,Grain & Panicle Yield,Chr08,15.382,15.310,15.455,0.144,3,3,5,OsBRL3,Moderate
+OsMQTL_Chr08_0039,1000-grain weight,Grain & Panicle Yield,Chr08,18.075,18.013,18.138,0.125,3,4,10,OsDRB1-4,Moderate
+OsMQTL_Chr08_0040,1000-grain weight,Grain & Panicle Yield,Chr08,20.544,20.472,20.617,0.144,2,4,13,,Low
+OsMQTL_Chr08_0041,1000-grain weight,Grain & Panicle Yield,Chr08,25.884,25.833,25.935,0.102,5,15,17,OsARF21; OsISA1,High
+OsMQTL_Chr09_0042,1000-grain weight,Grain & Panicle Yield,Chr09,1.948,1.860,2.037,0.177,2,2,11,,Low
+OsMQTL_Chr09_0043,1000-grain weight,Grain & Panicle Yield,Chr09,5.817,5.745,5.889,0.144,2,3,14,OsTOP6B,Low
+OsMQTL_Chr09_0044,1000-grain weight,Grain & Panicle Yield,Chr09,17.202,17.114,17.291,0.177,2,3,14,LP1; OsABA8ox3; OsbZIP72; OsHsf23; qRT9,Low
+OsMQTL_Chr09_0045,1000-grain weight,Grain & Panicle Yield,Chr09,21.824,21.752,21.896,0.144,3,4,22,OsMLH3; SDK1; SDK11; SDRLK-42; SDRLK-43; SDRLK-46; SDRLP-2; SDRLP-7,Moderate
+OsMQTL_Chr10_0046,1000-grain weight,Grain & Panicle Yield,Chr10,1.733,1.661,1.805,0.144,3,3,18,OsFbx352,Moderate
+OsMQTL_Chr10_0047,1000-grain weight,Grain & Panicle Yield,Chr10,10.632,10.560,10.704,0.144,3,4,12,,Moderate
+OsMQTL_Chr10_0048,1000-grain weight,Grain & Panicle Yield,Chr10,13.690,13.618,13.762,0.144,3,3,5,PLA1,Moderate
+OsMQTL_Chr10_0049,1000-grain weight,Grain & Panicle Yield,Chr10,17.364,17.302,17.427,0.125,3,5,12,,Moderate
+OsMQTL_Chr10_0050,1000-grain weight,Grain & Panicle Yield,Chr10,20.915,20.852,20.977,0.125,2,5,15,OsAP77; OsMADS56,Low
+OsMQTL_Chr11_0051,1000-grain weight,Grain & Panicle Yield,Chr11,2.963,2.912,3.014,0.102,5,7,13,OsbZIP81,High
+OsMQTL_Chr11_0052,1000-grain weight,Grain & Panicle Yield,Chr11,12.894,12.847,12.941,0.094,3,9,2,,Moderate
+OsMQTL_Chr11_0053,1000-grain weight,Grain & Panicle Yield,Chr11,25.959,25.908,26.010,0.102,4,6,6,,High
+OsMQTL_Chr12_0054,1000-grain weight,Grain & Panicle Yield,Chr12,3.861,3.773,3.950,0.177,2,2,18,OsPTP1; SDRLP-12,Low
+OsMQTL_Chr12_0055,1000-grain weight,Grain & Panicle Yield,Chr12,10.946,10.874,11.018,0.144,2,3,9,OsMAGO2,Low
+OsMQTL_Chr12_0056,1000-grain weight,Grain & Panicle Yield,Chr12,16.659,16.586,16.731,0.144,3,3,7,,Moderate
+OsMQTL_Chr12_0057,1000-grain weight,Grain & Panicle Yield,Chr12,21.427,21.355,21.499,0.144,3,3,11,SDEL1,Moderate
+OsMQTL_Chr01_0058,Amylose content,Grain Quality & Nutrition,Chr01,1.995,1.907,2.084,0.177,2,3,44,OsCML16; Oshsp16.9; OsHSP16.9C; OsHSP17.0,Low
+OsMQTL_Chr01_0059,Amylose content,Grain Quality & Nutrition,Chr01,15.127,15.038,15.215,0.177,2,2,18,OsCUL1-1; OsCUL1-3; OsGrx_C7,Low
+OsMQTL_Chr01_0060,Amylose content,Grain Quality & Nutrition,Chr01,29.871,29.783,29.959,0.177,2,2,21,D61; OsTARL1; OsTARL2,Low
+OsMQTL_Chr01_0061,Amylose content,Grain Quality & Nutrition,Chr01,39.265,39.177,39.354,0.177,2,2,27,EG1; RECA3,Low
+OsMQTL_Chr02_0062,Amylose content,Grain Quality & Nutrition,Chr02,32.136,32.064,32.208,0.144,3,3,21,KRP1; SGL1; TGW2,Moderate
+OsMQTL_Chr03_0063,Amylose content,Grain Quality & Nutrition,Chr03,10.522,10.434,10.611,0.177,2,2,29,JIOsPR10; OsAGD2; OsBC1L1; OsSCAR2; OsXXT1,Low
+OsMQTL_Chr03_0064,Amylose content,Grain Quality & Nutrition,Chr03,30.271,30.182,30.359,0.177,2,2,25,GORI; L-2; OsCBSX4; OsGH9A3; OsHOS1; OsKNOLLE; OsMIK; OsSHM1,Low
+OsMQTL_Chr05_0065,Amylose content,Grain Quality & Nutrition,Chr05,22.886,22.797,22.974,0.177,2,2,24,,Low
+OsMQTL_Chr06_0066,Amylose content,Grain Quality & Nutrition,Chr06,0.881,0.792,0.969,0.177,2,3,35,CYCLOPS; MHZ3; OsACBP2; OsCpn60beta1; OsDjA9; OsFSD2; ZN,Low
+OsMQTL_Chr06_0067,Amylose content,Grain Quality & Nutrition,Chr06,1.858,1.828,1.888,0.061,16,27,10,,High
+OsMQTL_Chr06_0068,Amylose content,Grain Quality & Nutrition,Chr06,5.788,5.746,5.829,0.083,7,32,7,KRP2; S5(ORF3),High
+OsMQTL_Chr06_0069,Amylose content,Grain Quality & Nutrition,Chr06,12.359,12.271,12.447,0.177,2,2,23,MKRN; Os6BGlu24; OSIAGP; OsNHX4,Low
+OsMQTL_Chr06_0070,Amylose content,Grain Quality & Nutrition,Chr06,24.367,24.304,24.429,0.125,3,7,20,MOC1,Moderate
+OsMQTL_Chr07_0071,Amylose content,Grain Quality & Nutrition,Chr07,8.545,8.473,8.617,0.144,3,3,7,,Moderate
+OsMQTL_Chr07_0072,Amylose content,Grain Quality & Nutrition,Chr07,28.295,28.223,28.368,0.144,2,3,22,FZP; Gnk2RLK-6; OsCW-ZF7; OsGZF1; OsObgC1,Low
+OsMQTL_Chr08_0073,Amylose content,Grain Quality & Nutrition,Chr08,22.776,22.687,22.864,0.177,2,2,13,OsBRXL4,Low
+OsMQTL_Chr11_0074,Amylose content,Grain Quality & Nutrition,Chr11,13.886,13.797,13.974,0.177,2,2,9,,Low
+OsMQTL_Chr11_0075,Amylose content,Grain Quality & Nutrition,Chr11,26.858,26.785,26.930,0.144,3,4,8,,Moderate
+OsMQTL_Chr12_0076,Amylose content,Grain Quality & Nutrition,Chr12,9.369,9.280,9.457,0.177,2,2,13,,Low
+OsMQTL_Chr12_0077,Amylose content,Grain Quality & Nutrition,Chr12,17.664,17.592,17.736,0.144,2,3,12,OsDHHC30,Low
+OsMQTL_Chr12_0078,Amylose content,Grain Quality & Nutrition,Chr12,25.853,25.781,25.925,0.144,2,5,20,OMTN3; OSHB3; OsLOL1,Low
+OsMQTL_Chr07_0079,Average grain weight,Grain & Panicle Yield,Chr07,17.079,16.991,17.168,0.177,2,2,6,,Low
+OsMQTL_Chr01_0080,Blast disease resistance,Biotic Stress Resistance,Chr01,3.703,3.615,3.792,0.177,2,2,23,OsPLDalpha1,Low
+OsMQTL_Chr01_0081,Blast disease resistance,Biotic Stress Resistance,Chr01,13.011,12.949,13.074,0.125,3,4,1,,Moderate
+OsMQTL_Chr01_0082,Blast disease resistance,Biotic Stress Resistance,Chr01,22.930,22.867,22.992,0.125,2,4,21,LOG; OsFTIP9; OsTRBF1; SDRLK-49,Low
+OsMQTL_Chr01_0083,Blast disease resistance,Biotic Stress Resistance,Chr01,32.828,32.740,32.916,0.177,2,2,27,OsEXO1; OsPAP10a,Low
+OsMQTL_Chr01_0084,Blast disease resistance,Biotic Stress Resistance,Chr01,42.805,42.733,42.877,0.144,2,3,19,OsDi19-5; OsLUX; OsRH58; OsTFIIA&gamma;1; p26,Low
+OsMQTL_Chr02_0085,Blast disease resistance,Biotic Stress Resistance,Chr02,6.626,6.538,6.715,0.177,2,2,28,Cga1; OsAOS3; OsAOS4; OsGPI8; OsPP2A-3,Low
+OsMQTL_Chr02_0086,Blast disease resistance,Biotic Stress Resistance,Chr02,21.612,21.540,21.684,0.144,3,4,16,CPT1,Moderate
+OsMQTL_Chr02_0087,Blast disease resistance,Biotic Stress Resistance,Chr02,32.686,32.598,32.775,0.177,2,2,26,K16; MTP8.2,Low
+OsMQTL_Chr04_0088,Blast disease resistance,Biotic Stress Resistance,Chr04,3.398,3.342,3.454,0.112,2,5,1,,Low
+OsMQTL_Chr04_0089,Blast disease resistance,Biotic Stress Resistance,Chr04,25.863,25.775,25.952,0.177,2,2,23,Osmyb4; OsPAL6,Low
+OsMQTL_Chr04_0090,Blast disease resistance,Biotic Stress Resistance,Chr04,31.343,31.287,31.399,0.112,4,6,15,,High
+OsMQTL_Chr05_0091,Blast disease resistance,Biotic Stress Resistance,Chr05,17.697,17.625,17.769,0.144,2,3,17,OsBiP3; OsPHF5A2,Low
+OsMQTL_Chr05_0092,Blast disease resistance,Biotic Stress Resistance,Chr05,25.792,25.704,25.881,0.177,2,2,17,HSP101; OsSec18; OsTPS1,Low
+OsMQTL_Chr06_0093,Blast disease resistance,Biotic Stress Resistance,Chr06,10.690,10.627,10.752,0.125,3,6,7,G11A,Moderate
+OsMQTL_Chr06_0094,Blast disease resistance,Biotic Stress Resistance,Chr06,22.211,22.122,22.299,0.177,2,2,18,OsBGal2; OsGATA16; OsHDA706,Low
+OsMQTL_Chr06_0095,Blast disease resistance,Biotic Stress Resistance,Chr06,28.795,28.723,28.868,0.144,3,3,21,OsLRR-RLK1; OsRLCK214; OsRLCK215,Moderate
+OsMQTL_Chr07_0096,Blast disease resistance,Biotic Stress Resistance,Chr07,6.206,6.134,6.278,0.144,3,4,11,RAG1; RAG2,Moderate
+OsMQTL_Chr07_0097,Blast disease resistance,Biotic Stress Resistance,Chr07,24.574,24.502,24.646,0.144,2,3,13,OsRPK1,Low
+OsMQTL_Chr08_0098,Blast disease resistance,Biotic Stress Resistance,Chr08,2.082,2.010,2.154,0.144,3,3,29,OsFIE1; OsFIE2; OsPRI1; OsUCL23,Moderate
+OsMQTL_Chr08_0099,Blast disease resistance,Biotic Stress Resistance,Chr08,6.067,5.995,6.139,0.144,3,3,14,OsPi304,Moderate
+OsMQTL_Chr08_0100,Blast disease resistance,Biotic Stress Resistance,Chr08,18.623,18.560,18.685,0.125,2,6,7,,Low
+OsMQTL_Chr08_0101,Blast disease resistance,Biotic Stress Resistance,Chr08,26.291,26.202,26.379,0.177,2,2,25,OsPIN5b,Low
+OsMQTL_Chr09_0102,Blast disease resistance,Biotic Stress Resistance,Chr09,10.008,9.919,10.096,0.177,2,2,9,OsPDR20,Low
+OsMQTL_Chr09_0103,Blast disease resistance,Biotic Stress Resistance,Chr09,10.447,10.358,10.535,0.177,2,2,9,,Low
+OsMQTL_Chr09_0104,Blast disease resistance,Biotic Stress Resistance,Chr09,11.644,11.556,11.733,0.177,2,2,10,OsD305,Low
+OsMQTL_Chr10_0105,Blast disease resistance,Biotic Stress Resistance,Chr10,14.789,14.701,14.878,0.177,2,3,18,Ehd2; OsARD1; OsARD4; OsCHL; OsHSF6,Low
+OsMQTL_Chr10_0106,Blast disease resistance,Biotic Stress Resistance,Chr10,20.745,20.657,20.833,0.177,2,2,25,FLR11; OsHB86; OsMPK6; OsSWN4,Low
+OsMQTL_Chr11_0107,Blast disease resistance,Biotic Stress Resistance,Chr11,6.435,6.384,6.486,0.102,4,6,12,,High
+OsMQTL_Chr11_0108,Blast disease resistance,Biotic Stress Resistance,Chr11,16.310,16.238,16.382,0.144,2,5,12,FLA; OsPML3,Low
+OsMQTL_Chr11_0109,Blast disease resistance,Biotic Stress Resistance,Chr11,22.020,21.964,22.076,0.112,3,5,12,OsC6; OsEPFL7,Moderate
+OsMQTL_Chr11_0110,Blast disease resistance,Biotic Stress Resistance,Chr11,25.718,25.645,25.790,0.144,3,3,5,WED,Moderate
+OsMQTL_Chr11_0111,Blast disease resistance,Biotic Stress Resistance,Chr11,28.217,28.161,28.273,0.112,3,20,10,,Moderate
+OsMQTL_Chr12_0112,Blast disease resistance,Biotic Stress Resistance,Chr12,10.874,10.818,10.930,0.112,4,6,7,Pita2,High
+OsMQTL_Chr12_0113,Blast disease resistance,Biotic Stress Resistance,Chr12,13.416,13.354,13.479,0.125,2,6,7,OsCDKF;2,Low
+OsMQTL_Chr06_0114,Breakdown viscosity,Agronomic & Physiological,Chr06,1.741,1.669,1.813,0.144,3,7,20,OsADC1; OsRAD1; OsSWN1; OsTK; Wx; YGL18,Moderate
+OsMQTL_Chr05_0115,Chalky grain rate,Grain & Panicle Yield,Chr05,3.214,3.151,3.276,0.125,3,5,17,APIP6; ERS2; Imp3; SRS3,Moderate
+OsMQTL_Chr09_0116,Chlorophyll b content,Leaf & Photosynthesis,Chr09,9.121,9.049,9.193,0.144,3,4,2,OsCPS3,Moderate
+OsMQTL_Chr01_0117,Chlorophyll content,Leaf & Photosynthesis,Chr01,30.855,30.799,30.911,0.112,3,6,15,OsC3H10,Moderate
+OsMQTL_Chr01_0118,Chlorophyll content,Leaf & Photosynthesis,Chr01,39.494,39.431,39.556,0.125,3,6,17,JMJ705; OsBT; PLA2; REP-1,Moderate
+OsMQTL_Chr02_0119,Chlorophyll content,Leaf & Photosynthesis,Chr02,4.710,4.638,4.782,0.144,3,4,22,OsCYP71D8L,Moderate
+OsMQTL_Chr02_0120,Chlorophyll content,Leaf & Photosynthesis,Chr02,7.639,7.576,7.701,0.125,2,11,16,FUWA,Low
+OsMQTL_Chr02_0121,Chlorophyll content,Leaf & Photosynthesis,Chr02,17.934,17.845,18.022,0.177,2,3,20,OsExo70-F2,Low
+OsMQTL_Chr02_0122,Chlorophyll content,Leaf & Photosynthesis,Chr02,29.350,29.278,29.423,0.144,2,7,18,ADL1; OsMIZ1; OsNMCP1,Low
+OsMQTL_Chr03_0123,Chlorophyll content,Leaf & Photosynthesis,Chr03,8.841,8.778,8.903,0.125,2,12,26,OsDGD2β; OsEno3; OsHSP17.7; OsHsp18.0-CI; OsPP1c,Low
+OsMQTL_Chr03_0124,Chlorophyll content,Leaf & Photosynthesis,Chr03,35.393,35.305,35.481,0.177,2,2,30,DVB1; Os-CASTOR; OsHOL1; OsHSD2; OsUGT706C2; qTGW3,Low
+OsMQTL_Chr04_0125,Chlorophyll content,Leaf & Photosynthesis,Chr04,17.989,17.917,18.061,0.144,2,4,8,,Low
+OsMQTL_Chr06_0126,Chlorophyll content,Leaf & Photosynthesis,Chr06,2.971,2.908,3.033,0.125,2,5,17,Hd3a; RFT1,Low
+OsMQTL_Chr06_0127,Chlorophyll content,Leaf & Photosynthesis,Chr06,16.396,16.340,16.452,0.112,2,5,9,,Low
+OsMQTL_Chr06_0128,Chlorophyll content,Leaf & Photosynthesis,Chr06,27.657,27.585,27.729,0.144,2,3,23,OsFtsH2; OsMADS30; OsVQ25,Low
+OsMQTL_Chr07_0129,Chlorophyll content,Leaf & Photosynthesis,Chr07,8.648,8.597,8.699,0.102,3,13,0,,Moderate
+OsMQTL_Chr07_0130,Chlorophyll content,Leaf & Photosynthesis,Chr07,12.575,12.512,12.637,0.125,2,9,6,OsG6PDH3,Low
+OsMQTL_Chr07_0131,Chlorophyll content,Leaf & Photosynthesis,Chr07,23.107,23.045,23.170,0.125,2,4,23,DAO; OsCHI5; OsYABBY7,Low
+OsMQTL_Chr11_0132,Chlorophyll content,Leaf & Photosynthesis,Chr11,1.852,1.780,1.924,0.144,2,3,22,,Low
+OsMQTL_Chr11_0133,Chlorophyll content,Leaf & Photosynthesis,Chr11,16.824,16.735,16.912,0.177,2,2,11,,Low
+OsMQTL_Chr12_0134,Chlorophyll content,Leaf & Photosynthesis,Chr12,3.471,3.382,3.559,0.177,2,2,21,OsCBSCBSPB4; OsLACS9,Low
+OsMQTL_Chr12_0135,Chlorophyll content,Leaf & Photosynthesis,Chr12,21.160,21.088,21.232,0.144,2,4,8,OsVIL2,Low
+OsMQTL_Chr01_0136,Cold tolerance,Abiotic Stress Tolerance,Chr01,5.406,5.362,5.450,0.088,5,11,14,OSHB5,High
+OsMQTL_Chr01_0137,Cold tolerance,Abiotic Stress Tolerance,Chr01,21.220,21.176,21.264,0.088,5,9,8,OsVPE2; WSL,High
+OsMQTL_Chr01_0138,Cold tolerance,Abiotic Stress Tolerance,Chr01,28.971,28.924,29.018,0.094,4,9,12,OsMAPKKK55; OsMKKK70; OsNPK1-PK,High
+OsMQTL_Chr01_0139,Cold tolerance,Abiotic Stress Tolerance,Chr01,39.705,39.654,39.756,0.102,3,18,13,OsABCB24; OSVP1,Moderate
+OsMQTL_Chr02_0140,Cold tolerance,Abiotic Stress Tolerance,Chr02,2.864,2.813,2.915,0.102,4,6,13,LC2; OsRBCS1,High
+OsMQTL_Chr02_0141,Cold tolerance,Abiotic Stress Tolerance,Chr02,6.222,6.174,6.269,0.094,4,8,13,,High
+OsMQTL_Chr02_0142,Cold tolerance,Abiotic Stress Tolerance,Chr02,17.496,17.433,17.558,0.125,3,5,11,,Moderate
+OsMQTL_Chr02_0143,Cold tolerance,Abiotic Stress Tolerance,Chr02,25.918,25.867,25.969,0.102,3,7,12,OsVPE3,Moderate
+OsMQTL_Chr02_0144,Cold tolerance,Abiotic Stress Tolerance,Chr02,34.037,33.981,34.093,0.112,2,7,17,OsPP2C27; OsSGO1,Low
+OsMQTL_Chr03_0145,Cold tolerance,Abiotic Stress Tolerance,Chr03,1.945,1.908,1.983,0.075,4,42,13,,High
+OsMQTL_Chr03_0146,Cold tolerance,Abiotic Stress Tolerance,Chr03,6.875,6.819,6.931,0.112,4,7,8,DSM3; GS3.1; OsSRO1c,High
+OsMQTL_Chr03_0147,Cold tolerance,Abiotic Stress Tolerance,Chr03,13.602,13.563,13.642,0.079,3,12,12,OsDIS1,Moderate
+OsMQTL_Chr03_0148,Cold tolerance,Abiotic Stress Tolerance,Chr03,23.075,23.024,23.126,0.102,4,6,9,OsMSR15; SAPK10,High
+OsMQTL_Chr03_0149,Cold tolerance,Abiotic Stress Tolerance,Chr03,29.996,29.956,30.035,0.079,5,13,5,,High
+OsMQTL_Chr04_0150,Cold tolerance,Abiotic Stress Tolerance,Chr04,3.488,3.440,3.535,0.094,3,9,2,,Moderate
+OsMQTL_Chr04_0151,Cold tolerance,Abiotic Stress Tolerance,Chr04,10.891,10.835,10.947,0.112,3,5,0,,Moderate
+OsMQTL_Chr04_0152,Cold tolerance,Abiotic Stress Tolerance,Chr04,17.638,17.565,17.710,0.144,2,3,3,,Low
+OsMQTL_Chr04_0153,Cold tolerance,Abiotic Stress Tolerance,Chr04,20.170,20.122,20.217,0.094,4,7,12,,High
+OsMQTL_Chr04_0154,Cold tolerance,Abiotic Stress Tolerance,Chr04,31.366,31.319,31.413,0.094,4,10,16,,High
+OsMQTL_Chr05_0155,Cold tolerance,Abiotic Stress Tolerance,Chr05,2.090,2.043,2.137,0.094,4,8,15,OsCIPK17; OsPti1a; OsSAMS1,High
+OsMQTL_Chr05_0156,Cold tolerance,Abiotic Stress Tolerance,Chr05,7.218,7.167,7.269,0.102,3,8,9,,Moderate
+OsMQTL_Chr05_0157,Cold tolerance,Abiotic Stress Tolerance,Chr05,14.044,13.972,14.116,0.144,2,4,1,,Low
+OsMQTL_Chr05_0158,Cold tolerance,Abiotic Stress Tolerance,Chr05,23.422,23.375,23.469,0.094,3,33,10,OsEPFL8; OsPUB2,Moderate
+OsMQTL_Chr05_0159,Cold tolerance,Abiotic Stress Tolerance,Chr05,28.008,27.957,28.059,0.102,3,10,14,OsDi19-1; OsETTIN1; OsSND2,Moderate
+OsMQTL_Chr06_0160,Cold tolerance,Abiotic Stress Tolerance,Chr06,1.860,1.804,1.916,0.112,2,6,19,EPSPs; OsTK,Low
+OsMQTL_Chr06_0161,Cold tolerance,Abiotic Stress Tolerance,Chr06,5.993,5.931,6.056,0.125,3,4,13,OsSKIPb,Moderate
+OsMQTL_Chr06_0162,Cold tolerance,Abiotic Stress Tolerance,Chr06,11.686,11.630,11.742,0.112,3,7,11,OsIBR5; OsTIG,Moderate
+OsMQTL_Chr06_0163,Cold tolerance,Abiotic Stress Tolerance,Chr06,18.789,18.733,18.845,0.112,4,5,4,OsThi9,High
+OsMQTL_Chr06_0164,Cold tolerance,Abiotic Stress Tolerance,Chr06,27.025,26.974,27.076,0.102,3,15,7,HL6,Moderate
+OsMQTL_Chr07_0165,Cold tolerance,Abiotic Stress Tolerance,Chr07,2.470,2.408,2.533,0.125,3,6,8,,Moderate
+OsMQTL_Chr07_0166,Cold tolerance,Abiotic Stress Tolerance,Chr07,11.344,11.288,11.400,0.112,4,5,7,,High
+OsMQTL_Chr07_0167,Cold tolerance,Abiotic Stress Tolerance,Chr07,18.799,18.758,18.841,0.083,4,10,6,OsGAP,High
+OsMQTL_Chr07_0168,Cold tolerance,Abiotic Stress Tolerance,Chr07,23.905,23.832,23.977,0.144,2,4,20,ESP1; OsSHR1,Low
+OsMQTL_Chr07_0169,Cold tolerance,Abiotic Stress Tolerance,Chr07,28.508,28.457,28.559,0.102,5,11,16,OsHIGD2; OsUsp1,High
+OsMQTL_Chr08_0170,Cold tolerance,Abiotic Stress Tolerance,Chr08,3.837,3.786,3.888,0.102,3,6,7,,Moderate
+OsMQTL_Chr08_0171,Cold tolerance,Abiotic Stress Tolerance,Chr08,9.668,9.612,9.724,0.112,2,11,3,,Low
+OsMQTL_Chr08_0172,Cold tolerance,Abiotic Stress Tolerance,Chr08,16.577,16.515,16.640,0.125,2,10,16,OsSARD1,Low
+OsMQTL_Chr08_0173,Cold tolerance,Abiotic Stress Tolerance,Chr08,19.766,19.715,19.817,0.102,3,7,17,OsSTL2,Moderate
+OsMQTL_Chr08_0174,Cold tolerance,Abiotic Stress Tolerance,Chr08,25.905,25.833,25.978,0.144,2,3,24,OsARF21; OsERF115; OsISA1,Low
+OsMQTL_Chr09_0175,Cold tolerance,Abiotic Stress Tolerance,Chr09,2.117,2.055,2.180,0.125,2,9,4,,Low
+OsMQTL_Chr09_0176,Cold tolerance,Abiotic Stress Tolerance,Chr09,5.776,5.729,5.823,0.094,5,11,5,,High
+OsMQTL_Chr09_0177,Cold tolerance,Abiotic Stress Tolerance,Chr09,11.744,11.671,11.816,0.144,2,5,13,ICS1,Low
+OsMQTL_Chr09_0178,Cold tolerance,Abiotic Stress Tolerance,Chr09,18.175,18.124,18.226,0.102,2,6,9,DUA1; OsBIM1,Low
+OsMQTL_Chr10_0179,Cold tolerance,Abiotic Stress Tolerance,Chr10,4.288,4.225,4.350,0.125,2,5,13,OsRLR1,Low
+OsMQTL_Chr10_0180,Cold tolerance,Abiotic Stress Tolerance,Chr10,6.691,6.635,6.747,0.112,4,5,5,OsAT1,High
+OsMQTL_Chr10_0181,Cold tolerance,Abiotic Stress Tolerance,Chr10,9.862,9.789,9.934,0.144,3,3,6,,Moderate
+OsMQTL_Chr10_0182,Cold tolerance,Abiotic Stress Tolerance,Chr10,14.539,14.467,14.611,0.144,2,5,15,ONI2; OsGR3,Low
+OsMQTL_Chr10_0183,Cold tolerance,Abiotic Stress Tolerance,Chr10,21.458,21.402,21.514,0.112,3,5,19,BSR-K1; Lsi3; NRRB; OSIPA,Moderate
+OsMQTL_Chr11_0184,Cold tolerance,Abiotic Stress Tolerance,Chr11,5.798,5.754,5.843,0.088,4,8,12,OsDT11,High
+OsMQTL_Chr11_0185,Cold tolerance,Abiotic Stress Tolerance,Chr11,11.804,11.732,11.876,0.144,3,4,6,Os11Gsk,Moderate
+OsMQTL_Chr11_0186,Cold tolerance,Abiotic Stress Tolerance,Chr11,17.536,17.488,17.583,0.094,4,7,2,,High
+OsMQTL_Chr11_0187,Cold tolerance,Abiotic Stress Tolerance,Chr11,22.303,22.247,22.359,0.112,3,11,8,OsGSTT1,Moderate
+OsMQTL_Chr11_0188,Cold tolerance,Abiotic Stress Tolerance,Chr11,26.110,26.062,26.157,0.094,3,16,3,,Moderate
+OsMQTL_Chr12_0189,Cold tolerance,Abiotic Stress Tolerance,Chr12,2.030,1.958,2.102,0.144,2,3,13,,Low
+OsMQTL_Chr12_0190,Cold tolerance,Abiotic Stress Tolerance,Chr12,7.114,7.051,7.176,0.125,3,5,9,OSIPK,Moderate
+OsMQTL_Chr12_0191,Cold tolerance,Abiotic Stress Tolerance,Chr12,10.064,10.002,10.127,0.125,3,4,9,OsRBCS2,Moderate
+OsMQTL_Chr12_0192,Cold tolerance,Abiotic Stress Tolerance,Chr12,15.798,15.725,15.870,0.144,2,5,10,,Low
+OsMQTL_Chr12_0193,Cold tolerance,Abiotic Stress Tolerance,Chr12,21.962,21.906,22.017,0.112,2,6,2,,Low
+OsMQTL_Chr01_0194,Coleoptile length,Agronomic & Physiological,Chr01,24.146,24.074,24.218,0.144,2,3,16,DFOT1; Ospdr9; RAN1; TN1,Low
+OsMQTL_Chr01_0195,Coleoptile length,Agronomic & Physiological,Chr01,42.198,42.109,42.286,0.177,2,2,27,Asr1; Asr2; CDKC1; OsLCD; OsMLH1; OsNADK1; OsSR45,Low
+OsMQTL_Chr03_0196,Coleoptile length,Agronomic & Physiological,Chr03,7.677,7.588,7.765,0.177,2,2,27,OsACBP5; Oshsp26; SCB3,Low
+OsMQTL_Chr03_0197,Coleoptile length,Agronomic & Physiological,Chr03,27.864,27.791,27.936,0.144,2,3,14,OsNF-YA4; OsOXO4,Low
+OsMQTL_Chr02_0198,Days to flowering trait,Heading & Maturity,Chr02,17.960,17.888,18.033,0.144,2,4,14,OsExo70-F2,Low
+OsMQTL_Chr02_0199,Days to flowering trait,Heading & Maturity,Chr02,25.634,25.562,25.706,0.144,2,3,23,OsLMS,Low
+OsMQTL_Chr03_0200,Days to flowering trait,Heading & Maturity,Chr03,0.322,0.234,0.411,0.177,2,55,30,Orys1; PAIR1,Low
+OsMQTL_Chr03_0201,Days to flowering trait,Heading & Maturity,Chr03,1.546,1.490,1.601,0.112,4,33,20,,High
+OsMQTL_Chr03_0202,Days to flowering trait,Heading & Maturity,Chr03,3.522,3.433,3.610,0.177,2,2,27,OsBGal1; OsBLH6; TOP3&alpha,Low
+OsMQTL_Chr03_0203,Days to flowering trait,Heading & Maturity,Chr03,5.982,5.894,6.071,0.177,2,2,21,DL; MODD; OsLG3b; OsRPA1,Low
+OsMQTL_Chr03_0204,Days to flowering trait,Heading & Maturity,Chr03,25.917,25.854,25.979,0.125,2,8,11,OsTUB8,Low
+OsMQTL_Chr04_0205,Days to flowering trait,Heading & Maturity,Chr04,26.156,26.068,26.245,0.177,2,2,26,CAL2; OsGA2ox6; OsPIP2;3; OsRR5; OsS40-13; OsYSL13,Low
+OsMQTL_Chr04_0206,Days to flowering trait,Heading & Maturity,Chr04,32.277,32.205,32.349,0.144,2,5,25,OsBIDK1; OsMRE11; OsNAA10; OsRLCK166; SDK10; SDK14; SDK9; SDRLK-31,Low
+OsMQTL_Chr06_0207,Days to flowering trait,Heading & Maturity,Chr06,3.095,3.039,3.151,0.112,3,6,25,HGW; OsSSI; OsZAS2,Moderate
+OsMQTL_Chr06_0208,Days to flowering trait,Heading & Maturity,Chr06,7.975,7.886,8.063,0.177,2,2,11,OsSPLAYED,Low
+OsMQTL_Chr06_0209,Days to flowering trait,Heading & Maturity,Chr06,10.501,10.454,10.548,0.094,5,9,3,OsCGT,High
+OsMQTL_Chr06_0210,Days to flowering trait,Heading & Maturity,Chr06,25.893,25.805,25.982,0.177,2,2,19,DCM1; OsMYB102; OsSAE1,Low
+OsMQTL_Chr07_0211,Days to flowering trait,Heading & Maturity,Chr07,21.153,21.081,21.226,0.144,3,3,20,,Moderate
+OsMQTL_Chr07_0212,Days to flowering trait,Heading & Maturity,Chr07,27.602,27.514,27.691,0.177,2,2,25,chlH; OsGlyI,Low
+OsMQTL_Chr08_0213,Days to flowering trait,Heading & Maturity,Chr08,1.056,0.968,1.144,0.177,2,2,24,OsAHL1; RPS14,Low
+OsMQTL_Chr08_0214,Days to flowering trait,Heading & Maturity,Chr08,3.939,3.851,4.027,0.177,2,2,12,CRR6; OsABCG18; TPS46,Low
+OsMQTL_Chr08_0215,Days to flowering trait,Heading & Maturity,Chr08,5.033,4.944,5.121,0.177,2,2,9,Roc1,Low
+OsMQTL_Chr08_0216,Days to flowering trait,Heading & Maturity,Chr08,18.387,18.314,18.459,0.144,3,4,6,,Moderate
+OsMQTL_Chr09_0217,Days to flowering trait,Heading & Maturity,Chr09,12.669,12.597,12.741,0.144,3,3,9,RRF1,Moderate
+OsMQTL_Chr09_0218,Days to flowering trait,Heading & Maturity,Chr09,22.295,22.206,22.383,0.177,2,2,38,OsDEES1; OsWAK92; SIP1; TCD9,Low
+OsMQTL_Chr10_0219,Days to flowering trait,Heading & Maturity,Chr10,7.764,7.676,7.852,0.177,2,2,9,OsHIPP28,Low
+OsMQTL_Chr10_0220,Days to flowering trait,Heading & Maturity,Chr10,18.087,17.999,18.176,0.177,2,2,17,OsARF22; OsDRB2; OsFlot; OSHB2,Low
+OsMQTL_Chr11_0221,Days to flowering trait,Heading & Maturity,Chr11,18.107,18.035,18.179,0.144,3,3,10,Os11N3; OsBAG6,Moderate
+OsMQTL_Chr11_0222,Days to flowering trait,Heading & Maturity,Chr11,21.663,21.575,21.752,0.177,2,2,11,OsLOX10,Low
+OsMQTL_Chr12_0223,Days to flowering trait,Heading & Maturity,Chr12,4.076,4.004,4.148,0.144,2,4,16,OsAAP11A; OsAAP15; SRT702,Low
+OsMQTL_Chr01_0224,Degree of chalkness,Grain & Panicle Yield,Chr01,6.356,6.284,6.428,0.144,3,4,20,,Moderate
+OsMQTL_Chr01_0225,Degree of chalkness,Grain & Panicle Yield,Chr01,33.589,33.516,33.661,0.144,2,3,17,,Low
+OsMQTL_Chr02_0226,Degree of chalkness,Grain & Panicle Yield,Chr02,6.372,6.309,6.434,0.125,2,4,13,HDA703; ONAC023; OsPLL3; TMS5,Low
+OsMQTL_Chr02_0227,Degree of chalkness,Grain & Panicle Yield,Chr02,25.668,25.596,25.740,0.144,2,5,21,OsLMS; OsPLIM2a; SIT1,Low
+OsMQTL_Chr03_0228,Degree of chalkness,Grain & Panicle Yield,Chr03,5.610,5.521,5.698,0.177,2,3,28,CK2alpha3,Low
+OsMQTL_Chr03_0229,Degree of chalkness,Grain & Panicle Yield,Chr03,12.771,12.698,12.843,0.144,2,3,23,ARE2; OsFUG1,Low
+OsMQTL_Chr03_0230,Degree of chalkness,Grain & Panicle Yield,Chr03,28.032,27.944,28.121,0.177,2,2,25,LOX-3; OLE18; OsLOX1; OsLOX3,Low
+OsMQTL_Chr03_0231,Degree of chalkness,Grain & Panicle Yield,Chr03,32.779,32.691,32.868,0.177,2,2,33,OsCPK10; OsSYP121; PLA3,Low
+OsMQTL_Chr04_0232,Degree of chalkness,Grain & Panicle Yield,Chr04,22.043,21.971,22.115,0.144,2,3,19,OsRR1,Low
+OsMQTL_Chr05_0233,Degree of chalkness,Grain & Panicle Yield,Chr05,3.765,3.676,3.853,0.177,2,2,20,OsZIP6; SDRLP-3,Low
+OsMQTL_Chr05_0234,Degree of chalkness,Grain & Panicle Yield,Chr05,5.506,5.455,5.558,0.102,5,6,6,,High
+OsMQTL_Chr05_0235,Degree of chalkness,Grain & Panicle Yield,Chr05,26.492,26.404,26.581,0.177,2,2,24,OsSSIVb,Low
+OsMQTL_Chr06_0236,Degree of chalkness,Grain & Panicle Yield,Chr06,1.743,1.680,1.805,0.125,2,4,17,OsRAD1; OsSWN1; Wx; YGL18,Low
+OsMQTL_Chr06_0237,Degree of chalkness,Grain & Panicle Yield,Chr06,5.419,5.357,5.482,0.125,4,4,15,OsCNGC13,High
+OsMQTL_Chr06_0238,Degree of chalkness,Grain & Panicle Yield,Chr06,23.969,23.913,24.025,0.112,2,6,6,OsGAMYBL; OsPLDalpha4; OsPLDalpha5,Low
+OsMQTL_Chr06_0239,Degree of chalkness,Grain & Panicle Yield,Chr06,30.142,30.070,30.214,0.144,2,3,18,OsMADS16; OsPMT16; OsSYF2,Low
+OsMQTL_Chr10_0240,Degree of chalkness,Grain & Panicle Yield,Chr10,9.062,8.974,9.151,0.177,2,2,14,OsLHP1,Low
+OsMQTL_Chr02_0241,Drought tolerance,Abiotic Stress Tolerance,Chr02,4.680,4.608,4.752,0.144,3,4,20,APIP10; OsCYP71D8L,Moderate
+OsMQTL_Chr02_0242,Drought tolerance,Abiotic Stress Tolerance,Chr02,28.313,28.241,28.385,0.144,2,3,18,OsNPF7.9,Low
+OsMQTL_Chr06_0243,Drought tolerance,Abiotic Stress Tolerance,Chr06,25.633,25.544,25.721,0.177,2,2,18,OsCLR1; OsPSK,Low
+OsMQTL_Chr07_0244,Drought tolerance,Abiotic Stress Tolerance,Chr07,8.377,8.314,8.439,0.125,2,4,11,,Low
+OsMQTL_Chr08_0245,Drought tolerance,Abiotic Stress Tolerance,Chr08,4.310,4.238,4.383,0.144,2,3,16,Hd5; OsBISERK1,Low
+OsMQTL_Chr08_0246,Drought tolerance,Abiotic Stress Tolerance,Chr08,16.522,16.450,16.594,0.144,2,3,15,OsSARD1,Low
+OsMQTL_Chr11_0247,Drought tolerance,Abiotic Stress Tolerance,Chr11,25.232,25.160,25.304,0.144,3,3,18,LGG; OsLPAT2; pikh,Moderate
+OsMQTL_Chr01_0248,Filled grain number,Grain & Panicle Yield,Chr01,7.415,7.343,7.488,0.144,2,3,28,,Low
+OsMQTL_Chr01_0249,Filled grain number,Grain & Panicle Yield,Chr01,15.587,15.499,15.675,0.177,2,2,8,OsSPP,Low
+OsMQTL_Chr01_0250,Filled grain number,Grain & Panicle Yield,Chr01,28.271,28.199,28.343,0.144,3,4,23,OsMAP65-3.1; OsRACK1A; RGN1,Moderate
+OsMQTL_Chr01_0251,Filled grain number,Grain & Panicle Yield,Chr01,41.766,41.678,41.854,0.177,2,2,24,OsBOP1; Osg1; OsMUS81; OsP5CR; Se13,Low
+OsMQTL_Chr02_0252,Filled grain number,Grain & Panicle Yield,Chr02,7.225,7.153,7.297,0.144,2,3,15,OsTMT2,Low
+OsMQTL_Chr02_0253,Filled grain number,Grain & Panicle Yield,Chr02,23.801,23.729,23.873,0.144,3,3,22,OsDG2; OsNIC; RSS1,Moderate
+OsMQTL_Chr04_0254,Filled grain number,Grain & Panicle Yield,Chr04,2.737,2.674,2.799,0.125,3,5,3,,Moderate
+OsMQTL_Chr04_0255,Filled grain number,Grain & Panicle Yield,Chr04,15.315,15.226,15.403,0.177,2,2,9,,Low
+OsMQTL_Chr04_0256,Filled grain number,Grain & Panicle Yield,Chr04,22.443,22.355,22.532,0.177,2,3,34,OsABA1; OsAP37; OsPP65; RH3.2A,Low
+OsMQTL_Chr04_0257,Filled grain number,Grain & Panicle Yield,Chr04,32.109,32.037,32.182,0.144,2,9,18,OsbHLH068; SDK6; SDK7,Low
+OsMQTL_Chr05_0258,Filled grain number,Grain & Panicle Yield,Chr05,0.658,0.570,0.747,0.177,2,3,24,bip130; OsDof19; OsMT2b; OsRLCK176; RPA1c; Xb3,Low
+OsMQTL_Chr05_0259,Filled grain number,Grain & Panicle Yield,Chr05,4.721,4.649,4.793,0.144,2,3,15,OsGA3ox1,Low
+OsMQTL_Chr05_0260,Filled grain number,Grain & Panicle Yield,Chr05,17.266,17.194,17.338,0.144,2,6,13,,Low
+OsMQTL_Chr06_0261,Filled grain number,Grain & Panicle Yield,Chr06,3.474,3.386,3.563,0.177,2,2,23,GOS9; OsSYP131b; RNRL1,Low
+OsMQTL_Chr06_0262,Filled grain number,Grain & Panicle Yield,Chr06,11.541,11.453,11.630,0.177,2,2,12,,Low
+OsMQTL_Chr06_0263,Filled grain number,Grain & Panicle Yield,Chr06,23.850,23.778,23.922,0.144,3,19,17,OsBT1-3; OsPLDalpha4; OsPLDalpha5; OsSPX1; OsWR2; SDRLK-38; Se5,Moderate
+OsMQTL_Chr07_0264,Filled grain number,Grain & Panicle Yield,Chr07,3.088,3.033,3.144,0.112,4,7,12,,High
+OsMQTL_Chr07_0265,Filled grain number,Grain & Panicle Yield,Chr07,13.711,13.655,13.767,0.112,2,11,3,,Low
+OsMQTL_Chr07_0266,Filled grain number,Grain & Panicle Yield,Chr07,20.236,20.148,20.325,0.177,2,2,18,OsABCG43; OsGLR3.4; OsGPT2-3,Low
+OsMQTL_Chr07_0267,Filled grain number,Grain & Panicle Yield,Chr07,26.034,25.962,26.107,0.144,2,3,20,DPE1; OsbHLH1; OsFLP; OsHAM701; OsORC6,Low
+OsMQTL_Chr08_0268,Filled grain number,Grain & Panicle Yield,Chr08,7.166,7.094,7.238,0.144,3,3,2,,Moderate
+OsMQTL_Chr09_0269,Filled grain number,Grain & Panicle Yield,Chr09,1.969,1.881,2.058,0.177,2,2,10,,Low
+OsMQTL_Chr09_0270,Filled grain number,Grain & Panicle Yield,Chr09,16.818,16.746,16.890,0.144,3,3,18,GS9; OsACO2; PTC1,Moderate
+OsMQTL_Chr11_0271,Filled grain number,Grain & Panicle Yield,Chr11,23.972,23.883,24.060,0.177,2,2,20,OgPAE1; OsRad51,Low
+OsMQTL_Chr11_0272,Filled grain number,Grain & Panicle Yield,Chr11,27.666,27.578,27.755,0.177,2,7,19,JAmyb,Low
+OsMQTL_Chr02_0273,Flag leaf angle,Plant Architecture & Height,Chr02,2.001,1.929,2.073,0.144,3,3,20,OsHAC703; RGG2; S22B_j,Moderate
+OsMQTL_Chr02_0274,Flag leaf angle,Plant Architecture & Height,Chr02,5.623,5.535,5.712,0.177,2,2,22,OsEBF2; OsRPT4; OsSPX2; OsWR1,Low
+OsMQTL_Chr02_0275,Flag leaf angle,Plant Architecture & Height,Chr02,20.199,20.111,20.288,0.177,2,2,18,Asr3,Low
+OsMQTL_Chr02_0276,Flag leaf angle,Plant Architecture & Height,Chr02,27.653,27.581,27.725,0.144,2,4,11,OsDREB1G; OsSPX-MFS2,Low
+OsMQTL_Chr03_0277,Flag leaf angle,Plant Architecture & Height,Chr03,28.154,28.065,28.242,0.177,2,2,28,LOX-3; Os-ERS1; Os3BGlu7; OsLOX1; OsPIPK1,Low
+OsMQTL_Chr03_0278,Flag leaf angle,Plant Architecture & Height,Chr03,31.787,31.699,31.875,0.177,2,2,29,CysR10; OsAOS1; Oscor413-pm1; OsKANADI4; WGL2,Low
+OsMQTL_Chr05_0279,Flag leaf angle,Plant Architecture & Height,Chr05,3.066,2.994,3.139,0.144,3,3,13,,Moderate
+OsMQTL_Chr05_0280,Flag leaf angle,Plant Architecture & Height,Chr05,13.613,13.525,13.701,0.177,2,2,12,JMJ704; OsHsp70CP1; OsINH2; OsRpn1,Low
+OsMQTL_Chr05_0281,Flag leaf angle,Plant Architecture & Height,Chr05,25.919,25.831,26.007,0.177,2,3,12,,Low
+OsMQTL_Chr07_0282,Flag leaf angle,Plant Architecture & Height,Chr07,0.827,0.738,0.915,0.177,2,2,19,CK2alpha2; OsSAC1,Low
+OsMQTL_Chr07_0283,Flag leaf angle,Plant Architecture & Height,Chr07,3.647,3.559,3.735,0.177,2,2,31,OsGA20ox3; ZFP177,Low
+OsMQTL_Chr07_0284,Flag leaf angle,Plant Architecture & Height,Chr07,23.739,23.667,23.811,0.144,2,4,18,OSPGYRP; Sdr4,Low
+OsMQTL_Chr09_0285,Flag leaf angle,Plant Architecture & Height,Chr09,4.492,4.419,4.564,0.144,2,3,11,,Low
+OsMQTL_Chr09_0286,Flag leaf angle,Plant Architecture & Height,Chr09,17.141,17.069,17.214,0.144,2,3,15,LP1; OsbZIP72; qRT9; SDRLK-65,Low
+OsMQTL_Chr01_0287,Flag leaf lamina width,Leaf & Photosynthesis,Chr01,3.887,3.831,3.943,0.112,4,5,20,BOR2; OsPIDL,High
+OsMQTL_Chr01_0288,Flag leaf lamina width,Leaf & Photosynthesis,Chr01,21.081,21.019,21.144,0.125,2,4,13,OsCAX1a,Low
+OsMQTL_Chr01_0289,Flag leaf lamina width,Leaf & Photosynthesis,Chr01,35.084,35.012,35.156,0.144,3,3,14,OsARC; OsWRKY108; OsWRKY21; Psd1,Moderate
+OsMQTL_Chr01_0290,Flag leaf lamina width,Leaf & Photosynthesis,Chr01,40.977,40.914,41.039,0.125,2,4,25,Pir7a; Pir7b,Low
+OsMQTL_Chr02_0291,Flag leaf lamina width,Leaf & Photosynthesis,Chr02,4.243,4.155,4.332,0.177,2,2,18,Os4CL3,Low
+OsMQTL_Chr02_0292,Flag leaf lamina width,Leaf & Photosynthesis,Chr02,21.588,21.500,21.677,0.177,2,2,21,CPT1,Low
+OsMQTL_Chr02_0293,Flag leaf lamina width,Leaf & Photosynthesis,Chr02,30.613,30.524,30.701,0.177,2,2,28,OsGH9B1; OsGS; OsSYL2,Low
+OsMQTL_Chr02_0294,Flag leaf lamina width,Leaf & Photosynthesis,Chr02,33.540,33.451,33.628,0.177,2,4,26,,Low
+OsMQTL_Chr03_0295,Flag leaf lamina width,Leaf & Photosynthesis,Chr03,6.443,6.370,6.515,0.144,3,3,18,GLN1;2; OsLPXC; OsRR21; SDRLK-9,Moderate
+OsMQTL_Chr03_0296,Flag leaf lamina width,Leaf & Photosynthesis,Chr03,30.443,30.371,30.515,0.144,2,3,19,OsbHLH148; OsIAA13,Low
+OsMQTL_Chr04_0297,Flag leaf lamina width,Leaf & Photosynthesis,Chr04,29.715,29.626,29.803,0.177,2,2,22,OsABCC7,Low
+OsMQTL_Chr04_0298,Flag leaf lamina width,Leaf & Photosynthesis,Chr04,31.616,31.560,31.672,0.112,3,7,14,OsPAO3; RGAc; RGAe; RGAg,Moderate
+OsMQTL_Chr05_0299,Flag leaf lamina width,Leaf & Photosynthesis,Chr05,19.239,19.151,19.328,0.177,2,2,18,DPS1; OsISA2,Low
+OsMQTL_Chr07_0300,Flag leaf lamina width,Leaf & Photosynthesis,Chr07,19.969,19.880,20.057,0.177,2,3,24,CYP716A16,Low
+OsMQTL_Chr07_0301,Flag leaf lamina width,Leaf & Photosynthesis,Chr07,26.273,26.201,26.345,0.144,2,4,22,OsRH36; RNP29,Low
+OsMQTL_Chr08_0302,Flag leaf lamina width,Leaf & Photosynthesis,Chr08,4.528,4.456,4.600,0.144,2,3,17,OsMST5,Low
+OsMQTL_Chr08_0303,Flag leaf lamina width,Leaf & Photosynthesis,Chr08,23.581,23.492,23.669,0.177,2,3,16,OsZHD2,Low
+OsMQTL_Chr08_0304,Flag leaf lamina width,Leaf & Photosynthesis,Chr08,26.133,26.061,26.205,0.144,3,3,20,rFKBP64; RL1; rpL32_8.1,Moderate
+OsMQTL_Chr11_0305,Flag leaf lamina width,Leaf & Photosynthesis,Chr11,16.403,16.340,16.465,0.125,3,5,9,OsDTC2,Moderate
+OsMQTL_Chr01_0306,Flag leaf length,Leaf & Photosynthesis,Chr01,2.046,1.990,2.102,0.112,5,5,24,,High
+OsMQTL_Chr01_0307,Flag leaf length,Leaf & Photosynthesis,Chr01,31.368,31.317,31.419,0.102,4,6,17,FTL9; OsHsfA4a; OsNPF4.5; OsWRKY13; WLP1,High
+OsMQTL_Chr01_0308,Flag leaf length,Leaf & Photosynthesis,Chr01,41.798,41.726,41.870,0.144,2,4,21,OsBOP1; Se13,Low
+OsMQTL_Chr02_0309,Flag leaf length,Leaf & Photosynthesis,Chr02,2.764,2.675,2.852,0.177,2,3,24,OsDHSRP1; OsLKP2; OsPP18,Low
+OsMQTL_Chr02_0310,Flag leaf length,Leaf & Photosynthesis,Chr02,14.033,13.961,14.105,0.144,3,3,9,,Moderate
+OsMQTL_Chr02_0311,Flag leaf length,Leaf & Photosynthesis,Chr02,22.342,22.254,22.431,0.177,2,3,23,OMTN1; OsFWL2; OsGF14e; OsMADS27,Low
+OsMQTL_Chr03_0312,Flag leaf length,Leaf & Photosynthesis,Chr03,7.659,7.587,7.732,0.144,2,4,25,OsACBP5; Oshsp26; SCB3,Low
+OsMQTL_Chr03_0313,Flag leaf length,Leaf & Photosynthesis,Chr03,35.123,35.051,35.196,0.144,2,3,23,GPA3; OsACBP6; OsFEN-1b; OsHAD1; OsNaPRT1; OsRZ1,Low
+OsMQTL_Chr04_0314,Flag leaf length,Leaf & Photosynthesis,Chr04,21.236,21.164,21.309,0.144,2,4,12,OsZOU-1,Low
+OsMQTL_Chr04_0315,Flag leaf length,Leaf & Photosynthesis,Chr04,28.681,28.593,28.769,0.177,2,2,19,CYP87A3; OsRINGzf1; OsSIRH2-14; ROC4,Low
+OsMQTL_Chr09_0316,Flag leaf length,Leaf & Photosynthesis,Chr09,14.257,14.201,14.313,0.112,4,5,13,,High
+OsMQTL_Chr11_0317,Flag leaf length,Leaf & Photosynthesis,Chr11,1.256,1.167,1.344,0.177,2,2,24,ONAC045; ONAC122; OsRP1,Low
+OsMQTL_Chr11_0318,Flag leaf length,Leaf & Photosynthesis,Chr11,18.022,17.934,18.111,0.177,2,6,14,OsBAG6; OsSOT1,Low
+OsMQTL_Chr11_0319,Flag leaf length,Leaf & Photosynthesis,Chr11,21.941,21.853,22.030,0.177,2,2,19,OsC6; OsEPFL7; Pb1,Low
+OsMQTL_Chr06_0320,Gel consistency,Grain Quality & Nutrition,Chr06,1.707,1.634,1.779,0.144,3,17,21,OsADC1; OsGBP1; OsRAD1; OsSWN1; Wx; YGL18,Moderate
+OsMQTL_Chr03_0321,Gelatinization temperature,Grain Quality & Nutrition,Chr03,29.164,29.075,29.252,0.177,2,2,22,COX11; OsACT1; OsSIZ2; PHYA,Low
+OsMQTL_Chr06_0322,Gelatinization temperature,Grain Quality & Nutrition,Chr06,2.002,1.913,2.090,0.177,2,2,29,DDF1; DP1; OsClpR2; OsCNIH1; OsEno5; OsYAF9,Low
+OsMQTL_Chr06_0323,Gelatinization temperature,Grain Quality & Nutrition,Chr06,6.753,6.712,6.795,0.083,9,41,13,ALK; HAZ1; ROX3,High
+OsMQTL_Chr06_0324,Gelatinization temperature,Grain Quality & Nutrition,Chr06,7.121,7.059,7.184,0.125,4,14,19,OsDML4; OsPollambda; YPD1,High
+OsMQTL_Chr07_0325,Gelatinization temperature,Grain Quality & Nutrition,Chr07,18.015,17.943,18.087,0.144,3,4,5,LIL1,Moderate
+OsMQTL_Chr08_0326,Gelatinization temperature,Grain Quality & Nutrition,Chr08,4.741,4.653,4.830,0.177,2,2,10,BRHIS1; SDG701,Low
+OsMQTL_Chr08_0327,Gelatinization temperature,Grain Quality & Nutrition,Chr08,20.005,19.916,20.093,0.177,2,2,9,OsV5B,Low
+OsMQTL_Chr01_0328,Germination index,Seed & Domestication Traits,Chr01,22.891,22.847,22.935,0.088,2,21,15,OsFTIP9; SDRLK-49,Low
+OsMQTL_Chr01_0329,Germination index,Seed & Domestication Traits,Chr01,31.267,31.230,31.305,0.075,3,22,9,,Moderate
+OsMQTL_Chr09_0330,Germination index,Seed & Domestication Traits,Chr09,6.576,6.521,6.632,0.112,2,8,1,,Low
+OsMQTL_Chr09_0331,Germination index,Seed & Domestication Traits,Chr09,15.612,15.561,15.663,0.102,2,11,13,OsGLR2.1,Low
+OsMQTL_Chr12_0332,Germination index,Seed & Domestication Traits,Chr12,8.756,8.712,8.800,0.088,3,12,4,,Moderate
+OsMQTL_Chr03_0333,Germination rate,Seed & Domestication Traits,Chr03,5.785,5.713,5.857,0.144,3,3,26,OsGAUT21,Moderate
+OsMQTL_Chr04_0334,Germination rate,Seed & Domestication Traits,Chr04,3.409,3.336,3.481,0.144,2,3,3,,Low
+OsMQTL_Chr04_0335,Germination rate,Seed & Domestication Traits,Chr04,32.085,31.997,32.173,0.177,2,2,23,OsbHLH068; OsTrx15,Low
+OsMQTL_Chr01_0336,Grain cd concentrations,Agronomic & Physiological,Chr01,2.514,2.442,2.587,0.144,2,3,14,IWS1,Low
+OsMQTL_Chr01_0337,Grain cd concentrations,Agronomic & Physiological,Chr01,5.106,5.017,5.194,0.177,2,2,16,OsALYL1; OsIDD2; OsNPR1,Low
+OsMQTL_Chr01_0338,Grain cd concentrations,Agronomic & Physiological,Chr01,23.347,23.275,23.419,0.144,3,3,24,,Moderate
+OsMQTL_Chr01_0339,Grain cd concentrations,Agronomic & Physiological,Chr01,42.168,42.080,42.257,0.177,2,2,23,CDKC1; OsCLT1; OsLCD; OsNADK1,Low
+OsMQTL_Chr02_0340,Grain cd concentrations,Agronomic & Physiological,Chr02,1.768,1.705,1.830,0.125,4,6,15,OsLASPO; OsSGL; OsSNDP3; OsTEF1,High
+OsMQTL_Chr02_0341,Grain cd concentrations,Agronomic & Physiological,Chr02,5.810,5.738,5.882,0.144,2,3,20,CYP734A2; OsBT1-1; OsbZIP18; RLS1; SRZ1,Low
+OsMQTL_Chr02_0342,Grain cd concentrations,Agronomic & Physiological,Chr02,17.366,17.294,17.439,0.144,3,3,7,,Moderate
+OsMQTL_Chr02_0343,Grain cd concentrations,Agronomic & Physiological,Chr02,24.738,24.682,24.794,0.112,3,6,19,hbd2; HWH1; OsAMT1;2; OsAMT1;3; OsCER1,Moderate
+OsMQTL_Chr02_0344,Grain cd concentrations,Agronomic & Physiological,Chr02,31.247,31.185,31.310,0.125,2,4,27,Lsi1; LYL1; OsCUL3a; SSIIB,Low
+OsMQTL_Chr03_0345,Grain cd concentrations,Agronomic & Physiological,Chr03,13.942,13.853,14.030,0.177,2,2,19,OsMSR1; OsPHGPX,Low
+OsMQTL_Chr03_0346,Grain cd concentrations,Agronomic & Physiological,Chr03,28.128,28.056,28.200,0.144,2,3,23,LOX-3; Os-ERS1; OsLOX1; OsPIPK1,Low
+OsMQTL_Chr04_0347,Grain cd concentrations,Agronomic & Physiological,Chr04,15.639,15.551,15.728,0.177,2,2,5,,Low
+OsMQTL_Chr04_0348,Grain cd concentrations,Agronomic & Physiological,Chr04,20.594,20.539,20.650,0.112,3,7,13,,Moderate
+OsMQTL_Chr05_0349,Grain cd concentrations,Agronomic & Physiological,Chr05,3.650,3.561,3.738,0.177,2,2,22,OsCRSH1; OsCRSH2; OsCRSH3; SDRLP-3,Low
+OsMQTL_Chr05_0350,Grain cd concentrations,Agronomic & Physiological,Chr05,13.003,12.940,13.065,0.125,2,7,6,OsACCase,Low
+OsMQTL_Chr06_0351,Grain cd concentrations,Agronomic & Physiological,Chr06,12.920,12.832,13.009,0.177,2,2,11,NTRA,Low
+OsMQTL_Chr06_0352,Grain cd concentrations,Agronomic & Physiological,Chr06,17.082,16.994,17.170,0.177,2,2,18,Bphi008a; OsPHO1;3; OsPK10,Low
+OsMQTL_Chr06_0353,Grain cd concentrations,Agronomic & Physiological,Chr06,23.411,23.339,23.483,0.144,3,3,14,LC3; OsAt10; OsKMD2,Moderate
+OsMQTL_Chr06_0354,Grain cd concentrations,Agronomic & Physiological,Chr06,28.173,28.085,28.262,0.177,2,2,20,DEP3; OsARF17,Low
+OsMQTL_Chr07_0355,Grain cd concentrations,Agronomic & Physiological,Chr07,7.943,7.892,7.994,0.102,2,29,15,OsAPL4,Low
+OsMQTL_Chr07_0356,Grain cd concentrations,Agronomic & Physiological,Chr07,13.426,13.354,13.498,0.144,2,3,10,RePRP2.1; RePRP2.2,Low
+OsMQTL_Chr07_0357,Grain cd concentrations,Agronomic & Physiological,Chr07,17.659,17.571,17.747,0.177,2,2,9,,Low
+OsMQTL_Chr07_0358,Grain cd concentrations,Agronomic & Physiological,Chr07,26.131,26.080,26.182,0.102,3,9,10,OsRNS1,Moderate
+OsMQTL_Chr08_0359,Grain cd concentrations,Agronomic & Physiological,Chr08,2.377,2.289,2.466,0.177,2,3,14,Hd18; OsGT14;1; OsVST1,Low
+OsMQTL_Chr08_0360,Grain cd concentrations,Agronomic & Physiological,Chr08,6.631,6.568,6.693,0.125,3,5,6,,Moderate
+OsMQTL_Chr08_0361,Grain cd concentrations,Agronomic & Physiological,Chr08,18.523,18.451,18.596,0.144,2,3,13,,Low
+OsMQTL_Chr08_0362,Grain cd concentrations,Agronomic & Physiological,Chr08,26.871,26.798,26.943,0.144,2,3,16,OsCERK1; OsRBR1; WTG1,Low
+OsMQTL_Chr09_0363,Grain cd concentrations,Agronomic & Physiological,Chr09,6.689,6.600,6.777,0.177,2,2,1,,Low
+OsMQTL_Chr10_0364,Grain cd concentrations,Agronomic & Physiological,Chr10,0.669,0.581,0.757,0.177,2,2,10,OsACE1; POXA,Low
+OsMQTL_Chr10_0365,Grain cd concentrations,Agronomic & Physiological,Chr10,3.492,3.404,3.581,0.177,2,3,16,,Low
+OsMQTL_Chr11_0366,Grain cd concentrations,Agronomic & Physiological,Chr11,4.151,4.063,4.239,0.177,2,2,16,OsPIANK1; OsSWI3C,Low
+OsMQTL_Chr11_0367,Grain cd concentrations,Agronomic & Physiological,Chr11,8.928,8.839,9.016,0.177,2,2,10,OsNIN-like4,Low
+OsMQTL_Chr11_0368,Grain cd concentrations,Agronomic & Physiological,Chr11,13.842,13.753,13.930,0.177,2,2,8,,Low
+OsMQTL_Chr11_0369,Grain cd concentrations,Agronomic & Physiological,Chr11,24.744,24.672,24.816,0.144,3,3,10,,Moderate
+OsMQTL_Chr12_0370,Grain cd concentrations,Agronomic & Physiological,Chr12,7.652,7.580,7.725,0.144,3,3,9,OsMYB3R1,Moderate
+OsMQTL_Chr12_0371,Grain cd concentrations,Agronomic & Physiological,Chr12,15.220,15.132,15.308,0.177,2,3,5,,Low
+OsMQTL_Chr01_0372,Grain length,Grain & Panicle Yield,Chr01,2.869,2.807,2.932,0.125,2,6,39,,Low
+OsMQTL_Chr01_0373,Grain length,Grain & Panicle Yield,Chr01,8.246,8.195,8.297,0.102,4,6,13,OsEXPA8,High
+OsMQTL_Chr01_0374,Grain length,Grain & Panicle Yield,Chr01,33.150,33.099,33.201,0.102,3,7,16,OsUSP; Pi37; PISH,Moderate
+OsMQTL_Chr01_0375,Grain length,Grain & Panicle Yield,Chr01,41.007,40.935,41.079,0.144,2,4,26,OsHAK2; Pir7a; Pir7b,Low
+OsMQTL_Chr02_0376,Grain length,Grain & Panicle Yield,Chr02,2.464,2.391,2.536,0.144,2,5,12,,Low
+OsMQTL_Chr02_0377,Grain length,Grain & Panicle Yield,Chr02,7.544,7.482,7.607,0.125,2,4,10,FUWA; OsNIP1;1,Low
+OsMQTL_Chr02_0378,Grain length,Grain & Panicle Yield,Chr02,16.399,16.337,16.462,0.125,3,4,12,D50,Moderate
+OsMQTL_Chr02_0379,Grain length,Grain & Panicle Yield,Chr02,24.753,24.680,24.825,0.144,2,4,20,hbd2; HWH1; OsAMT1;2; OsAMT1;3; OsCER1,Low
+OsMQTL_Chr02_0380,Grain length,Grain & Panicle Yield,Chr02,31.950,31.902,31.997,0.094,5,10,14,OsAFB4; OsbHLH048; OsPABN1; OsRING-1; OsSKIPa,High
+OsMQTL_Chr03_0381,Grain length,Grain & Panicle Yield,Chr03,4.289,4.247,4.331,0.083,6,10,10,ONI1; OsJAZ10,High
+OsMQTL_Chr03_0382,Grain length,Grain & Panicle Yield,Chr03,13.819,13.771,13.866,0.094,3,7,5,OsIPT2; VLN2,Moderate
+OsMQTL_Chr03_0383,Grain length,Grain & Panicle Yield,Chr03,16.694,16.662,16.726,0.065,12,31,4,,High
+OsMQTL_Chr03_0384,Grain length,Grain & Panicle Yield,Chr03,21.529,21.485,21.573,0.088,6,11,8,OsDCL2a; OsUMP1,High
+OsMQTL_Chr03_0385,Grain length,Grain & Panicle Yield,Chr03,31.138,31.093,31.182,0.088,5,10,9,OsALS1; OsCstF50,High
+OsMQTL_Chr04_0386,Grain length,Grain & Panicle Yield,Chr04,2.894,2.805,2.982,0.177,2,2,6,,Low
+OsMQTL_Chr04_0387,Grain length,Grain & Panicle Yield,Chr04,17.176,17.121,17.232,0.112,2,6,5,,Low
+OsMQTL_Chr04_0388,Grain length,Grain & Panicle Yield,Chr04,20.962,20.906,21.018,0.112,4,7,11,Asr4,High
+OsMQTL_Chr04_0389,Grain length,Grain & Panicle Yield,Chr04,32.909,32.853,32.965,0.112,3,6,11,,Moderate
+OsMQTL_Chr05_0390,Grain length,Grain & Panicle Yield,Chr05,5.373,5.310,5.435,0.125,4,5,8,GSE5; OsDER1; OsHXK7,High
+OsMQTL_Chr05_0391,Grain length,Grain & Panicle Yield,Chr05,24.849,24.760,24.937,0.177,2,3,5,,Low
+OsMQTL_Chr05_0392,Grain length,Grain & Panicle Yield,Chr05,28.019,27.956,28.081,0.125,3,5,20,OsDi19-1; OsETTIN1; OsSND2,Moderate
+OsMQTL_Chr06_0393,Grain length,Grain & Panicle Yield,Chr06,2.112,2.049,2.174,0.125,4,5,20,DDF1; OsHOX28; OsZFP1,High
+OsMQTL_Chr06_0394,Grain length,Grain & Panicle Yield,Chr06,8.973,8.911,9.036,0.125,3,6,12,,Moderate
+OsMQTL_Chr06_0395,Grain length,Grain & Panicle Yield,Chr06,25.906,25.834,25.979,0.144,2,3,19,DCM1; OsMYB102; OsSAE1,Low
+OsMQTL_Chr07_0396,Grain length,Grain & Panicle Yield,Chr07,18.587,18.536,18.639,0.102,3,8,14,CHR729,Moderate
+OsMQTL_Chr07_0397,Grain length,Grain & Panicle Yield,Chr07,22.237,22.175,22.300,0.125,3,14,13,OsENT2; OsMYB7; OSRIP18,Moderate
+OsMQTL_Chr07_0398,Grain length,Grain & Panicle Yield,Chr07,24.877,24.821,24.933,0.112,2,158,7,,Low
+OsMQTL_Chr08_0399,Grain length,Grain & Panicle Yield,Chr08,1.590,1.501,1.678,0.177,2,3,31,OsCSP2; OsGAPC3; OsHT,Low
+OsMQTL_Chr08_0400,Grain length,Grain & Panicle Yield,Chr08,4.739,4.677,4.802,0.125,3,5,8,BRHIS1; SDG701,Moderate
+OsMQTL_Chr08_0401,Grain length,Grain & Panicle Yield,Chr08,8.745,8.672,8.817,0.144,2,3,10,OsSIG6,Low
+OsMQTL_Chr09_0402,Grain length,Grain & Panicle Yield,Chr09,6.704,6.615,6.792,0.177,2,3,1,,Low
+OsMQTL_Chr09_0403,Grain length,Grain & Panicle Yield,Chr09,8.268,8.205,8.330,0.125,3,4,2,,Moderate
+OsMQTL_Chr09_0404,Grain length,Grain & Panicle Yield,Chr09,10.479,10.390,10.567,0.177,2,2,9,,Low
+OsMQTL_Chr09_0405,Grain length,Grain & Panicle Yield,Chr09,17.974,17.885,18.062,0.177,2,2,19,Oshox4; OsNSUN2,Low
+OsMQTL_Chr11_0406,Grain length,Grain & Panicle Yield,Chr11,3.075,3.003,3.148,0.144,3,3,14,nuRIP; OsACTIN2; SAB18,Moderate
+OsMQTL_Chr11_0407,Grain length,Grain & Panicle Yield,Chr11,14.040,13.952,14.128,0.177,2,3,16,Sec23c,Low
+OsMQTL_Chr11_0408,Grain length,Grain & Panicle Yield,Chr11,23.183,23.111,23.255,0.144,2,3,19,Gnk2RLK-9; ILI2; OsbHLH061; SDG704,Low
+OsMQTL_Chr11_0409,Grain length,Grain & Panicle Yield,Chr11,27.170,27.082,27.259,0.177,2,3,24,OsPM27; OsRecQ1; TIPS-11-9,Low
+OsMQTL_Chr12_0410,Grain length,Grain & Panicle Yield,Chr12,18.591,18.503,18.679,0.177,2,2,4,OsKS10,Low
+OsMQTL_Chr12_0411,Grain length,Grain & Panicle Yield,Chr12,20.492,20.403,20.580,0.177,2,3,3,,Low
+OsMQTL_Chr12_0412,Grain length,Grain & Panicle Yield,Chr12,25.341,25.253,25.430,0.177,2,3,15,OsIAA31,Low
+OsMQTL_Chr01_0413,Grain length to width ratio,Grain & Panicle Yield,Chr01,2.894,2.838,2.950,0.112,5,5,30,,High
+OsMQTL_Chr01_0414,Grain length to width ratio,Grain & Panicle Yield,Chr01,6.237,6.149,6.326,0.177,2,2,20,,Low
+OsMQTL_Chr01_0415,Grain length to width ratio,Grain & Panicle Yield,Chr01,10.183,10.094,10.271,0.177,2,2,16,MYB61; OsGER4; OsTUB1,Low
+OsMQTL_Chr01_0416,Grain length to width ratio,Grain & Panicle Yield,Chr01,21.303,21.240,21.365,0.125,2,5,7,,Low
+OsMQTL_Chr01_0417,Grain length to width ratio,Grain & Panicle Yield,Chr01,35.688,35.616,35.760,0.144,2,4,21,OsHAP3A; OsSTK1,Low
+OsMQTL_Chr02_0418,Grain length to width ratio,Grain & Panicle Yield,Chr02,4.712,4.665,4.760,0.094,5,8,14,OsCYP71D8L,High
+OsMQTL_Chr02_0419,Grain length to width ratio,Grain & Panicle Yield,Chr02,12.607,12.544,12.669,0.125,2,6,13,,Low
+OsMQTL_Chr02_0420,Grain length to width ratio,Grain & Panicle Yield,Chr02,16.799,16.727,16.871,0.144,3,3,6,OsMaT-3,Moderate
+OsMQTL_Chr02_0421,Grain length to width ratio,Grain & Panicle Yield,Chr02,24.773,24.701,24.845,0.144,3,5,16,hbd2; HWH1; OsCER1,Moderate
+OsMQTL_Chr02_0422,Grain length to width ratio,Grain & Panicle Yield,Chr02,32.192,32.141,32.243,0.102,4,6,10,TGW2,High
+OsMQTL_Chr03_0423,Grain length to width ratio,Grain & Panicle Yield,Chr03,4.791,4.740,4.842,0.102,4,12,19,OsBIPP2C1; OsINO1-1; OsRab6a,High
+OsMQTL_Chr03_0424,Grain length to width ratio,Grain & Panicle Yield,Chr03,14.136,14.085,14.187,0.102,5,9,12,,High
+OsMQTL_Chr03_0425,Grain length to width ratio,Grain & Panicle Yield,Chr03,16.946,16.911,16.980,0.069,11,52,6,OsELF4b; OsHAP2E,High
+OsMQTL_Chr03_0426,Grain length to width ratio,Grain & Panicle Yield,Chr03,21.433,21.377,21.489,0.112,4,10,10,,High
+OsMQTL_Chr03_0427,Grain length to width ratio,Grain & Panicle Yield,Chr03,28.163,28.075,28.252,0.177,2,2,28,LOX-3; Os-ERS1; Os3BGlu7; Os3BGlu8; OsLOX1; OsPIPK1,Low
+OsMQTL_Chr04_0428,Grain length to width ratio,Grain & Panicle Yield,Chr04,1.805,1.733,1.877,0.144,3,5,17,OsYUCCA7,Moderate
+OsMQTL_Chr04_0429,Grain length to width ratio,Grain & Panicle Yield,Chr04,19.899,19.827,19.971,0.144,3,5,16,OsCNX; OsHAK1; OsSnm1; Pi21,Moderate
+OsMQTL_Chr04_0430,Grain length to width ratio,Grain & Panicle Yield,Chr04,26.182,26.119,26.244,0.125,4,4,16,CAL2; OsGA2ox6; OsRR5; OsYSL13,High
+OsMQTL_Chr04_0431,Grain length to width ratio,Grain & Panicle Yield,Chr04,31.853,31.781,31.926,0.144,3,4,20,RBP-L,Moderate
+OsMQTL_Chr05_0432,Grain length to width ratio,Grain & Panicle Yield,Chr05,2.666,2.593,2.738,0.144,3,3,23,OsVIL4; PTB1,Moderate
+OsMQTL_Chr05_0433,Grain length to width ratio,Grain & Panicle Yield,Chr05,5.346,5.315,5.376,0.061,15,64,4,GSE5; OsHXK7,High
+OsMQTL_Chr05_0434,Grain length to width ratio,Grain & Panicle Yield,Chr05,16.547,16.485,16.610,0.125,2,4,11,OsABI4; OsEm; YGL1,Low
+OsMQTL_Chr05_0435,Grain length to width ratio,Grain & Panicle Yield,Chr05,25.157,25.094,25.219,0.125,4,4,10,OsTrxh2,High
+OsMQTL_Chr06_0436,Grain length to width ratio,Grain & Panicle Yield,Chr06,7.264,7.192,7.337,0.144,2,3,19,MAK5,Low
+OsMQTL_Chr06_0437,Grain length to width ratio,Grain & Panicle Yield,Chr06,21.425,21.353,21.497,0.144,3,3,13,OsFPN1; OsMIOX; OsO3L2,Moderate
+OsMQTL_Chr06_0438,Grain length to width ratio,Grain & Panicle Yield,Chr06,27.343,27.271,27.415,0.144,3,3,23,OsbZIP52; OsPLS1,Moderate
+OsMQTL_Chr07_0439,Grain length to width ratio,Grain & Panicle Yield,Chr07,5.906,5.850,5.962,0.112,3,6,14,OsCesA8; OsDGL1,Moderate
+OsMQTL_Chr07_0440,Grain length to width ratio,Grain & Panicle Yield,Chr07,16.969,16.897,17.041,0.144,2,3,9,AGO18; NRP1,Low
+OsMQTL_Chr07_0441,Grain length to width ratio,Grain & Panicle Yield,Chr07,22.623,22.572,22.674,0.102,5,86,17,OsSCAMP1,High
+OsMQTL_Chr07_0442,Grain length to width ratio,Grain & Panicle Yield,Chr07,24.875,24.844,24.906,0.062,11,221,4,,High
+OsMQTL_Chr08_0443,Grain length to width ratio,Grain & Panicle Yield,Chr08,2.398,2.309,2.486,0.177,2,2,12,Hd18; OsGT14;1,Low
+OsMQTL_Chr08_0444,Grain length to width ratio,Grain & Panicle Yield,Chr08,13.234,13.178,13.290,0.112,3,5,0,,Moderate
+OsMQTL_Chr08_0445,Grain length to width ratio,Grain & Panicle Yield,Chr08,23.915,23.827,24.004,0.177,2,2,29,AL8; OsRpl6-2; SnRK1B,Low
+OsMQTL_Chr08_0446,Grain length to width ratio,Grain & Panicle Yield,Chr08,26.578,26.506,26.650,0.144,3,6,19,OsMADS7; qGW8,Moderate
+OsMQTL_Chr08_0447,Grain length to width ratio,Grain & Panicle Yield,Chr08,27.805,27.733,27.877,0.144,3,4,23,OsIDD6; OsPRD2; OsSAG12-2,Moderate
+OsMQTL_Chr09_0448,Grain length to width ratio,Grain & Panicle Yield,Chr09,9.669,9.597,9.741,0.144,2,3,17,,Low
+OsMQTL_Chr10_0449,Grain length to width ratio,Grain & Panicle Yield,Chr10,1.658,1.607,1.709,0.102,3,6,9,OsADF,Moderate
+OsMQTL_Chr10_0450,Grain length to width ratio,Grain & Panicle Yield,Chr10,5.048,4.985,5.110,0.125,2,4,2,,Low
+OsMQTL_Chr10_0451,Grain length to width ratio,Grain & Panicle Yield,Chr10,11.966,11.904,12.029,0.125,3,5,8,,Moderate
+OsMQTL_Chr10_0452,Grain length to width ratio,Grain & Panicle Yield,Chr10,20.246,20.195,20.297,0.102,5,6,13,,High
+OsMQTL_Chr11_0453,Grain length to width ratio,Grain & Panicle Yield,Chr11,3.973,3.901,4.045,0.144,3,3,11,OsPTP2,Moderate
+OsMQTL_Chr11_0454,Grain length to width ratio,Grain & Panicle Yield,Chr11,15.874,15.785,15.962,0.177,2,2,10,,Low
+OsMQTL_Chr11_0455,Grain length to width ratio,Grain & Panicle Yield,Chr11,27.114,27.042,27.186,0.144,2,3,14,OsRecQ1,Low
+OsMQTL_Chr12_0456,Grain length to width ratio,Grain & Panicle Yield,Chr12,4.474,4.402,4.546,0.144,2,3,12,OsGGP; Ostrxm; OsYUC11,Low
+OsMQTL_Chr12_0457,Grain length to width ratio,Grain & Panicle Yield,Chr12,13.136,13.048,13.225,0.177,2,2,9,CSP41b; Os12BGlu38,Low
+OsMQTL_Chr12_0458,Grain length to width ratio,Grain & Panicle Yield,Chr12,21.794,21.722,21.866,0.144,3,3,2,,Moderate
+OsMQTL_Chr12_0459,Grain length to width ratio,Grain & Panicle Yield,Chr12,25.288,25.216,25.360,0.144,3,3,19,OsIAA31,Moderate
+OsMQTL_Chr12_0460,Grain length to width ratio,Grain & Panicle Yield,Chr12,26.601,26.513,26.689,0.177,2,2,24,OsSpo11-4,Low
+OsMQTL_Chr01_0461,Grain number,Grain & Panicle Yield,Chr01,2.293,2.205,2.382,0.177,2,2,24,OsPTR7; OsSKD1; OsSQD2,Low
+OsMQTL_Chr01_0462,Grain number,Grain & Panicle Yield,Chr01,10.643,10.554,10.731,0.177,2,2,12,OsIFL; OsSAM3; TIP2,Low
+OsMQTL_Chr01_0463,Grain number,Grain & Panicle Yield,Chr01,41.265,41.177,41.353,0.177,2,2,22,Gns6; OsCKX4; SNG1,Low
+OsMQTL_Chr03_0464,Grain number,Grain & Panicle Yield,Chr03,3.528,3.439,3.616,0.177,2,3,25,OsBGal1; OsBLH6; TOP3&alpha,Low
+OsMQTL_Chr03_0465,Grain number,Grain & Panicle Yield,Chr03,26.742,26.670,26.814,0.144,2,3,13,OsGRF9; OsVQ13,Low
+OsMQTL_Chr04_0466,Grain number,Grain & Panicle Yield,Chr04,32.501,32.439,32.564,0.125,3,64,14,,Moderate
+OsMQTL_Chr07_0467,Grain number,Grain & Panicle Yield,Chr07,3.491,3.402,3.579,0.177,2,2,22,HDA704; OsAAO; OsSYP131a; WAF1,Low
+OsMQTL_Chr07_0468,Grain number,Grain & Panicle Yield,Chr07,25.876,25.788,25.965,0.177,2,5,19,OsHAM701; OsHMA7; OsSPT4,Low
+OsMQTL_Chr01_0469,Grain width,Grain & Panicle Yield,Chr01,2.540,2.493,2.587,0.094,6,7,12,IWS1,High
+OsMQTL_Chr01_0470,Grain width,Grain & Panicle Yield,Chr01,6.043,5.981,6.106,0.125,3,4,16,OsKAT2; OsTOD1,Moderate
+OsMQTL_Chr01_0471,Grain width,Grain & Panicle Yield,Chr01,11.610,11.554,11.666,0.112,5,6,8,,High
+OsMQTL_Chr01_0472,Grain width,Grain & Panicle Yield,Chr01,22.105,22.050,22.161,0.112,4,5,9,OsbHLH024; OsGLYR2,High
+OsMQTL_Chr01_0473,Grain width,Grain & Panicle Yield,Chr01,33.270,33.207,33.332,0.125,4,4,23,OsbHLH069; OsGH3.1; SDRLK-15; SDRLK-3; SDRLP-11; SDS2,High
+OsMQTL_Chr02_0474,Grain width,Grain & Panicle Yield,Chr02,2.688,2.636,2.739,0.102,5,9,11,OsCCT03; OsMAPK33,High
+OsMQTL_Chr02_0475,Grain width,Grain & Panicle Yield,Chr02,7.269,7.225,7.313,0.088,7,9,10,OsTMT2,High
+OsMQTL_Chr02_0476,Grain width,Grain & Panicle Yield,Chr02,15.098,15.051,15.146,0.094,5,10,6,,High
+OsMQTL_Chr02_0477,Grain width,Grain & Panicle Yield,Chr02,25.119,25.056,25.181,0.125,3,5,14,ARF8; OsPIP2;2; OsPSKR1; OsUBL5,Moderate
+OsMQTL_Chr02_0478,Grain width,Grain & Panicle Yield,Chr02,34.115,34.075,34.155,0.079,9,12,14,,High
+OsMQTL_Chr03_0479,Grain width,Grain & Panicle Yield,Chr03,5.653,5.613,5.692,0.079,5,20,14,CK2alpha3,High
+OsMQTL_Chr03_0480,Grain width,Grain & Panicle Yield,Chr03,14.298,14.250,14.345,0.094,5,9,14,OsCBK; OsHsfB4d,High
+OsMQTL_Chr03_0481,Grain width,Grain & Panicle Yield,Chr03,16.923,16.891,16.955,0.065,12,73,5,OsELF4b; OsELS2,High
+OsMQTL_Chr03_0482,Grain width,Grain & Panicle Yield,Chr03,21.696,21.662,21.729,0.067,8,31,8,OsIMP; RLS3,High
+OsMQTL_Chr03_0483,Grain width,Grain & Panicle Yield,Chr03,30.884,30.828,30.940,0.112,3,5,18,OsHXA701,Moderate
+OsMQTL_Chr04_0484,Grain width,Grain & Panicle Yield,Chr04,2.764,2.701,2.826,0.125,2,8,3,,Low
+OsMQTL_Chr04_0485,Grain width,Grain & Panicle Yield,Chr04,6.752,6.680,6.824,0.144,3,3,3,,Moderate
+OsMQTL_Chr04_0486,Grain width,Grain & Panicle Yield,Chr04,12.097,12.009,12.186,0.177,2,2,4,OsFPFL4,Low
+OsMQTL_Chr04_0487,Grain width,Grain & Panicle Yield,Chr04,20.704,20.632,20.776,0.144,3,7,18,SDRLK-26; SDRLK-51; SDRLK-52,Moderate
+OsMQTL_Chr04_0488,Grain width,Grain & Panicle Yield,Chr04,28.519,28.456,28.581,0.125,4,4,15,MOF1; OsDOF17; OsKRN2,High
+OsMQTL_Chr05_0489,Grain width,Grain & Panicle Yield,Chr05,1.639,1.576,1.701,0.125,3,11,10,OsECS; OsTZF5; OZT1,Moderate
+OsMQTL_Chr05_0490,Grain width,Grain & Panicle Yield,Chr05,4.650,4.603,4.697,0.094,6,25,13,OsBOR4; OsGA3ox1,High
+OsMQTL_Chr05_0491,Grain width,Grain & Panicle Yield,Chr05,5.380,5.354,5.406,0.052,23,97,2,GSE5; OsDER1,High
+OsMQTL_Chr05_0492,Grain width,Grain & Panicle Yield,Chr05,6.466,6.415,6.517,0.102,5,12,8,OsBBX14; OSMADS58,High
+OsMQTL_Chr05_0493,Grain width,Grain & Panicle Yield,Chr05,22.000,21.964,22.036,0.072,7,12,5,,High
+OsMQTL_Chr06_0494,Grain width,Grain & Panicle Yield,Chr06,1.816,1.753,1.878,0.125,4,5,22,EPSPs; OsRAD1; OsTK; Wx,High
+OsMQTL_Chr06_0495,Grain width,Grain & Panicle Yield,Chr06,4.719,4.631,4.808,0.177,2,2,22,OsERF71; OsPTF1,Low
+OsMQTL_Chr06_0496,Grain width,Grain & Panicle Yield,Chr06,8.530,8.457,8.602,0.144,3,4,2,,Moderate
+OsMQTL_Chr06_0497,Grain width,Grain & Panicle Yield,Chr06,26.105,26.043,26.168,0.125,3,5,20,,Moderate
+OsMQTL_Chr07_0498,Grain width,Grain & Panicle Yield,Chr07,4.028,3.966,4.091,0.125,4,4,18,OsNek3,High
+OsMQTL_Chr07_0499,Grain width,Grain & Panicle Yield,Chr07,13.257,13.194,13.319,0.125,4,4,10,OsFAD2-3,High
+OsMQTL_Chr07_0500,Grain width,Grain & Panicle Yield,Chr07,20.030,19.982,20.077,0.094,5,7,9,CYP716A16,High
+OsMQTL_Chr07_0501,Grain width,Grain & Panicle Yield,Chr07,24.225,24.190,24.260,0.069,7,205,9,,High
+OsMQTL_Chr07_0502,Grain width,Grain & Panicle Yield,Chr07,28.338,28.275,28.400,0.125,4,5,21,FZP; OsCW-ZF7; OsObgC1,High
+OsMQTL_Chr08_0503,Grain width,Grain & Panicle Yield,Chr08,4.396,4.334,4.459,0.125,4,4,12,Hd5; ORK1; OsBISERK1; OsPOLP1,High
+OsMQTL_Chr08_0504,Grain width,Grain & Panicle Yield,Chr08,15.703,15.631,15.775,0.144,2,3,12,OsAPS2,Low
+OsMQTL_Chr08_0505,Grain width,Grain & Panicle Yield,Chr08,26.244,26.181,26.306,0.125,4,10,16,,High
+OsMQTL_Chr08_0506,Grain width,Grain & Panicle Yield,Chr08,27.384,27.322,27.447,0.125,4,5,21,BSR2; OsBAG2; OSC4; OsHsfB2b,High
+OsMQTL_Chr09_0507,Grain width,Grain & Panicle Yield,Chr09,0.459,0.370,0.547,0.177,2,2,12,OsRAD51D,Low
+OsMQTL_Chr09_0508,Grain width,Grain & Panicle Yield,Chr09,1.618,1.546,1.690,0.144,3,4,5,,Moderate
+OsMQTL_Chr09_0509,Grain width,Grain & Panicle Yield,Chr09,8.156,8.093,8.218,0.125,3,5,7,OsERF109,Moderate
+OsMQTL_Chr09_0510,Grain width,Grain & Panicle Yield,Chr09,11.711,11.623,11.799,0.177,2,2,10,,Low
+OsMQTL_Chr09_0511,Grain width,Grain & Panicle Yield,Chr09,17.460,17.388,17.532,0.144,3,3,25,,Moderate
+OsMQTL_Chr10_0512,Grain width,Grain & Panicle Yield,Chr10,2.237,2.181,2.293,0.112,2,10,19,Gnk2RLK-7; Gnk2RLK-8,Low
+OsMQTL_Chr10_0513,Grain width,Grain & Panicle Yield,Chr10,7.075,7.019,7.131,0.112,3,8,3,,Moderate
+OsMQTL_Chr10_0514,Grain width,Grain & Panicle Yield,Chr10,10.984,10.922,11.047,0.125,3,10,10,,Moderate
+OsMQTL_Chr10_0515,Grain width,Grain & Panicle Yield,Chr10,14.867,14.816,14.918,0.102,6,9,7,TCD10,High
+OsMQTL_Chr10_0516,Grain width,Grain & Panicle Yield,Chr10,19.633,19.586,19.680,0.094,6,10,13,OsAct2,High
+OsMQTL_Chr11_0517,Grain width,Grain & Panicle Yield,Chr11,3.228,3.140,3.316,0.177,2,2,19,ASR5; OsRLCK311; OsRML1,Low
+OsMQTL_Chr11_0518,Grain width,Grain & Panicle Yield,Chr11,6.623,6.560,6.685,0.125,4,5,14,Os11gRGA5,High
+OsMQTL_Chr11_0519,Grain width,Grain & Panicle Yield,Chr11,8.210,8.121,8.298,0.177,2,4,8,,Low
+OsMQTL_Chr11_0520,Grain width,Grain & Panicle Yield,Chr11,16.860,16.772,16.949,0.177,2,2,14,,Low
+OsMQTL_Chr11_0521,Grain width,Grain & Panicle Yield,Chr11,22.231,22.169,22.294,0.125,4,5,14,XA10; Xa10-Ni,High
+OsMQTL_Chr12_0522,Grain width,Grain & Panicle Yield,Chr12,1.971,1.909,2.034,0.125,3,4,22,OsCPD2,Moderate
+OsMQTL_Chr12_0523,Grain width,Grain & Panicle Yield,Chr12,17.744,17.671,17.816,0.144,2,3,9,,Low
+OsMQTL_Chr12_0524,Grain width,Grain & Panicle Yield,Chr12,25.456,25.400,25.512,0.112,4,6,7,,High
+OsMQTL_Chr01_0525,Grain yield trait,Grain & Panicle Yield,Chr01,2.679,2.623,2.735,0.112,4,8,19,H2B; MT2A; OsMT2d; Pit,High
+OsMQTL_Chr01_0526,Grain yield trait,Grain & Panicle Yield,Chr01,9.943,9.887,9.999,0.112,3,9,11,Os-eIF6;2; OsCam3; OsHBP1b,Moderate
+OsMQTL_Chr01_0527,Grain yield trait,Grain & Panicle Yield,Chr01,16.935,16.863,17.007,0.144,2,4,3,,Low
+OsMQTL_Chr01_0528,Grain yield trait,Grain & Panicle Yield,Chr01,23.990,23.946,24.035,0.088,6,10,9,OsLUGL,High
+OsMQTL_Chr01_0529,Grain yield trait,Grain & Panicle Yield,Chr01,39.889,39.816,39.961,0.144,2,4,30,OsSBP,Low
+OsMQTL_Chr02_0530,Grain yield trait,Grain & Panicle Yield,Chr02,4.815,4.753,4.878,0.125,3,7,25,GH2; MTD1,Moderate
+OsMQTL_Chr02_0531,Grain yield trait,Grain & Panicle Yield,Chr02,11.354,11.292,11.417,0.125,4,5,11,,High
+OsMQTL_Chr02_0532,Grain yield trait,Grain & Panicle Yield,Chr02,28.514,28.442,28.586,0.144,2,5,19,,Low
+OsMQTL_Chr02_0533,Grain yield trait,Grain & Panicle Yield,Chr02,34.041,33.985,34.097,0.112,4,12,16,OsPP2C27; OsSGO1,High
+OsMQTL_Chr03_0534,Grain yield trait,Grain & Panicle Yield,Chr03,1.403,1.347,1.459,0.112,4,7,14,DSM2; OsHB22; OsMLD1,High
+OsMQTL_Chr03_0535,Grain yield trait,Grain & Panicle Yield,Chr03,7.970,7.907,8.032,0.125,3,5,15,OsHAP5C,Moderate
+OsMQTL_Chr03_0536,Grain yield trait,Grain & Panicle Yield,Chr03,14.988,14.900,15.077,0.177,2,3,16,OsIRO3,Low
+OsMQTL_Chr03_0537,Grain yield trait,Grain & Panicle Yield,Chr03,21.073,21.001,21.145,0.144,2,4,18,OsACBP3; OsHAK16; OsHAK21; OsiBBC1; OsPAR1,Low
+OsMQTL_Chr03_0538,Grain yield trait,Grain & Panicle Yield,Chr03,30.529,30.466,30.591,0.125,4,4,16,OsCML4; OsIAA13,High
+OsMQTL_Chr04_0539,Grain yield trait,Grain & Panicle Yield,Chr04,1.243,1.187,1.299,0.112,3,10,6,,Moderate
+OsMQTL_Chr04_0540,Grain yield trait,Grain & Panicle Yield,Chr04,22.518,22.455,22.580,0.125,4,4,12,OsCRY1b; RH3.2A,High
+OsMQTL_Chr04_0541,Grain yield trait,Grain & Panicle Yield,Chr04,31.314,31.263,31.365,0.102,5,6,15,,High
+OsMQTL_Chr05_0542,Grain yield trait,Grain & Panicle Yield,Chr05,2.218,2.162,2.274,0.112,3,9,15,APG; OsAP1; OsLti6b; OsWRKY5,Moderate
+OsMQTL_Chr05_0543,Grain yield trait,Grain & Panicle Yield,Chr05,6.051,6.000,6.102,0.102,3,9,6,OsZIP7a,Moderate
+OsMQTL_Chr05_0544,Grain yield trait,Grain & Panicle Yield,Chr05,17.740,17.668,17.812,0.144,2,6,18,OsFTIP7,Low
+OsMQTL_Chr05_0545,Grain yield trait,Grain & Panicle Yield,Chr05,25.955,25.904,26.006,0.102,5,6,9,,High
+OsMQTL_Chr06_0546,Grain yield trait,Grain & Panicle Yield,Chr06,4.716,4.669,4.763,0.094,3,9,11,OsERF71; OsPTF1,Moderate
+OsMQTL_Chr06_0547,Grain yield trait,Grain & Panicle Yield,Chr06,20.390,20.328,20.453,0.125,2,7,8,OsRLCK206,Low
+OsMQTL_Chr06_0548,Grain yield trait,Grain & Panicle Yield,Chr06,23.328,23.277,23.379,0.102,4,8,13,OsAt10; OsKMD2; OsUGT4,High
+OsMQTL_Chr06_0549,Grain yield trait,Grain & Panicle Yield,Chr06,28.015,27.959,28.071,0.112,2,7,12,LIN1; OMTN4; ONG2; OsNRAMP3,Low
+OsMQTL_Chr07_0550,Grain yield trait,Grain & Panicle Yield,Chr07,0.167,0.079,0.256,0.177,2,2,19,OsGA2ox5; SRL1,Low
+OsMQTL_Chr07_0551,Grain yield trait,Grain & Panicle Yield,Chr07,10.395,10.333,10.458,0.125,3,4,4,,Moderate
+OsMQTL_Chr07_0552,Grain yield trait,Grain & Panicle Yield,Chr07,12.889,12.817,12.961,0.144,2,3,9,OsGBSSII; OsPKS2,Low
+OsMQTL_Chr07_0553,Grain yield trait,Grain & Panicle Yield,Chr07,15.545,15.489,15.601,0.112,3,5,5,OsCYP89G1,Moderate
+OsMQTL_Chr07_0554,Grain yield trait,Grain & Panicle Yield,Chr07,21.858,21.770,21.946,0.177,2,2,22,SDRLK-39; SDRLK-40; SDRLK-6; Udt1,Low
+OsMQTL_Chr08_0555,Grain yield trait,Grain & Panicle Yield,Chr08,0.696,0.623,0.768,0.144,3,4,28,OsACE2; OsFKII; OsGSE; OsMADS26,Moderate
+OsMQTL_Chr08_0556,Grain yield trait,Grain & Panicle Yield,Chr08,2.019,1.956,2.081,0.125,3,4,19,OsFIE2,Moderate
+OsMQTL_Chr08_0557,Grain yield trait,Grain & Panicle Yield,Chr08,5.158,5.095,5.220,0.125,2,5,8,OsGPT; Roc1,Low
+OsMQTL_Chr08_0558,Grain yield trait,Grain & Panicle Yield,Chr08,15.914,15.842,15.986,0.144,3,4,2,,Moderate
+OsMQTL_Chr08_0559,Grain yield trait,Grain & Panicle Yield,Chr08,26.786,26.698,26.875,0.177,2,2,22,Os8N3; OsCOL15,Low
+OsMQTL_Chr09_0560,Grain yield trait,Grain & Panicle Yield,Chr09,6.499,6.427,6.572,0.144,2,3,3,,Low
+OsMQTL_Chr09_0561,Grain yield trait,Grain & Panicle Yield,Chr09,17.798,17.709,17.886,0.177,2,2,21,ISA3; OsGSTU17,Low
+OsMQTL_Chr09_0562,Grain yield trait,Grain & Panicle Yield,Chr09,21.112,21.040,21.184,0.144,2,4,22,OsRNS4,Low
+OsMQTL_Chr10_0563,Grain yield trait,Grain & Panicle Yield,Chr10,1.024,0.936,1.113,0.177,2,2,15,BBR; OsGBP3,Low
+OsMQTL_Chr10_0564,Grain yield trait,Grain & Panicle Yield,Chr10,5.206,5.118,5.295,0.177,2,2,11,,Low
+OsMQTL_Chr10_0565,Grain yield trait,Grain & Panicle Yield,Chr10,11.078,11.006,11.150,0.144,3,3,11,OsMST,Moderate
+OsMQTL_Chr11_0566,Grain yield trait,Grain & Panicle Yield,Chr11,10.473,10.410,10.535,0.125,3,4,1,,Moderate
+OsMQTL_Chr11_0567,Grain yield trait,Grain & Panicle Yield,Chr11,17.609,17.547,17.672,0.125,4,5,8,OsSAE1a,High
+OsMQTL_Chr11_0568,Grain yield trait,Grain & Panicle Yield,Chr11,26.354,26.282,26.426,0.144,3,3,16,OsMADS68; OsPEX1,Moderate
+OsMQTL_Chr12_0569,Grain yield trait,Grain & Panicle Yield,Chr12,8.044,7.956,8.132,0.177,2,4,12,FLO11; OsKIX_11,Low
+OsMQTL_Chr12_0570,Grain yield trait,Grain & Panicle Yield,Chr12,18.481,18.409,18.553,0.144,2,4,2,OsKS10,Low
+OsMQTL_Chr01_0571,Harvest index,Agronomic & Physiological,Chr01,1.138,1.049,1.226,0.177,2,2,21,OsHRC; OsSUI1,Low
+OsMQTL_Chr01_0572,Harvest index,Agronomic & Physiological,Chr01,4.419,4.331,4.508,0.177,2,3,23,OsGI; OsHSP18.2; OsNF-YC13; OsWRKY102,Low
+OsMQTL_Chr01_0573,Harvest index,Agronomic & Physiological,Chr01,6.700,6.627,6.772,0.144,2,3,19,OsALMT4; OsJAR2; OsSRLK; SDRLK-67,Low
+OsMQTL_Chr01_0574,Harvest index,Agronomic & Physiological,Chr01,29.537,29.465,29.609,0.144,2,11,25,Orysa;NAP1;3; OsCBL10; OsPAO1; OsRBAP1; OsRTH1,Low
+OsMQTL_Chr02_0575,Harvest index,Agronomic & Physiological,Chr02,25.177,25.105,25.249,0.144,2,3,25,ARF8; OsDEF7; OsGA2ox9; OsPIP2;2; OsPSKR1; OsUBL5,Low
+OsMQTL_Chr02_0576,Harvest index,Agronomic & Physiological,Chr02,32.497,32.408,32.585,0.177,2,3,22,COP1; Gns1; OsACO3; OsNIA1; OsPFA-DSP2; OsSPT5-2,Low
+OsMQTL_Chr03_0577,Harvest index,Agronomic & Physiological,Chr03,2.658,2.569,2.746,0.177,2,2,19,CRL1; OsCRL1; OsMTA3; OsPAO; Z3,Low
+OsMQTL_Chr03_0578,Harvest index,Agronomic & Physiological,Chr03,32.577,32.504,32.649,0.144,2,3,25,DST; FNR; GLO1,Low
+OsMQTL_Chr06_0579,Harvest index,Agronomic & Physiological,Chr06,13.791,13.719,13.863,0.144,3,3,8,OsCUC1; OsNAAT4,Moderate
+OsMQTL_Chr11_0580,Harvest index,Agronomic & Physiological,Chr11,10.266,10.178,10.355,0.177,2,7,8,,Low
+OsMQTL_Chr11_0581,Harvest index,Agronomic & Physiological,Chr11,23.722,23.650,23.794,0.144,2,3,2,,Low
+OsMQTL_Chr01_0582,Heading date,Heading & Maturity,Chr01,4.037,4.009,4.064,0.055,10,33,3,OsPDR6,High
+OsMQTL_Chr01_0583,Heading date,Heading & Maturity,Chr01,12.489,12.456,12.523,0.067,5,33,3,,High
+OsMQTL_Chr01_0584,Heading date,Heading & Maturity,Chr01,21.340,21.313,21.367,0.053,9,33,3,,High
+OsMQTL_Chr01_0585,Heading date,Heading & Maturity,Chr01,32.390,32.356,32.423,0.067,7,21,8,NH2; RNAhA,High
+OsMQTL_Chr01_0586,Heading date,Heading & Maturity,Chr01,39.779,39.747,39.811,0.065,6,23,8,OsTRX2,High
+OsMQTL_Chr02_0587,Heading date,Heading & Maturity,Chr02,3.360,3.328,3.392,0.065,7,26,10,rubq2,High
+OsMQTL_Chr02_0588,Heading date,Heading & Maturity,Chr02,11.143,11.110,11.177,0.067,6,20,8,OsFDML1,High
+OsMQTL_Chr02_0589,Heading date,Heading & Maturity,Chr02,19.350,19.303,19.398,0.094,2,12,17,OsBEIIb; OsCTR2; OsHSFA3,Low
+OsMQTL_Chr02_0590,Heading date,Heading & Maturity,Chr02,25.078,25.045,25.111,0.067,8,29,6,CNGC,High
+OsMQTL_Chr02_0591,Heading date,Heading & Maturity,Chr02,31.495,31.455,31.534,0.079,3,18,16,OsLAC10; OsSK1,Moderate
+OsMQTL_Chr03_0592,Heading date,Heading & Maturity,Chr03,2.892,2.858,2.925,0.067,9,27,11,TCD3,High
+OsMQTL_Chr03_0593,Heading date,Heading & Maturity,Chr03,10.014,9.976,10.052,0.075,4,21,14,OsSnRK1C,High
+OsMQTL_Chr03_0594,Heading date,Heading & Maturity,Chr03,17.608,17.566,17.650,0.083,2,16,10,SDRLP-8,Low
+OsMQTL_Chr03_0595,Heading date,Heading & Maturity,Chr03,25.545,25.510,25.579,0.069,6,20,12,NOL; OsLIP5,High
+OsMQTL_Chr03_0596,Heading date,Heading & Maturity,Chr03,32.817,32.784,32.849,0.065,9,28,11,,High
+OsMQTL_Chr04_0597,Heading date,Heading & Maturity,Chr04,3.321,3.292,3.350,0.057,8,49,2,,High
+OsMQTL_Chr04_0598,Heading date,Heading & Maturity,Chr04,9.571,9.529,9.612,0.083,5,13,3,,High
+OsMQTL_Chr04_0599,Heading date,Heading & Maturity,Chr04,17.683,17.658,17.708,0.050,9,58,1,,High
+OsMQTL_Chr04_0600,Heading date,Heading & Maturity,Chr04,25.480,25.445,25.514,0.069,5,22,7,OsAMT1;1; SHO1,High
+OsMQTL_Chr04_0601,Heading date,Heading & Maturity,Chr04,32.308,32.278,32.337,0.059,7,23,9,OsBIDK1; OsRLCK166,High
+OsMQTL_Chr05_0602,Heading date,Heading & Maturity,Chr05,1.616,1.574,1.657,0.083,4,25,2,,High
+OsMQTL_Chr05_0603,Heading date,Heading & Maturity,Chr05,6.676,6.636,6.715,0.079,6,14,11,GSK2; OsSPF1,High
+OsMQTL_Chr05_0604,Heading date,Heading & Maturity,Chr05,14.055,13.992,14.117,0.125,2,5,1,,Low
+OsMQTL_Chr05_0605,Heading date,Heading & Maturity,Chr05,20.251,20.215,20.287,0.072,6,15,8,,High
+OsMQTL_Chr05_0606,Heading date,Heading & Maturity,Chr05,27.213,27.168,27.257,0.088,5,13,15,OsPDCD5; OsPEAMT2; Stn7,High
+OsMQTL_Chr06_0607,Heading date,Heading & Maturity,Chr06,2.833,2.804,2.863,0.059,10,53,10,OsMPK1,High
+OsMQTL_Chr06_0608,Heading date,Heading & Maturity,Chr06,8.402,8.373,8.430,0.057,13,43,3,,High
+OsMQTL_Chr06_0609,Heading date,Heading & Maturity,Chr06,12.437,12.405,12.468,0.062,9,27,10,Os6BGlu24,High
+OsMQTL_Chr06_0610,Heading date,Heading & Maturity,Chr06,20.895,20.868,20.922,0.055,7,34,5,MAK7; OsRab11,High
+OsMQTL_Chr06_0611,Heading date,Heading & Maturity,Chr06,28.141,28.110,28.171,0.061,8,29,7,DEP3; OsARF17,High
+OsMQTL_Chr07_0612,Heading date,Heading & Maturity,Chr07,2.902,2.871,2.933,0.062,6,34,4,OsNCED4,High
+OsMQTL_Chr07_0613,Heading date,Heading & Maturity,Chr07,9.204,9.178,9.230,0.052,11,59,2,NAL8,High
+OsMQTL_Chr07_0614,Heading date,Heading & Maturity,Chr07,14.968,14.938,14.998,0.061,8,32,2,,High
+OsMQTL_Chr07_0615,Heading date,Heading & Maturity,Chr07,21.893,21.866,21.920,0.055,10,39,9,SDRLK-40; SDRLK-6,High
+OsMQTL_Chr07_0616,Heading date,Heading & Maturity,Chr07,28.345,28.314,28.376,0.062,8,47,12,OsCW-ZF7,High
+OsMQTL_Chr08_0617,Heading date,Heading & Maturity,Chr08,2.765,2.730,2.799,0.069,6,29,4,,High
+OsMQTL_Chr08_0618,Heading date,Heading & Maturity,Chr08,5.600,5.556,5.644,0.088,6,16,15,OsNF-YA7,High
+OsMQTL_Chr08_0619,Heading date,Heading & Maturity,Chr08,10.304,10.270,10.337,0.067,6,24,8,,High
+OsMQTL_Chr08_0620,Heading date,Heading & Maturity,Chr08,18.627,18.583,18.671,0.088,3,21,4,,Moderate
+OsMQTL_Chr08_0621,Heading date,Heading & Maturity,Chr08,25.368,25.335,25.402,0.067,4,24,12,OsCUC3,High
+OsMQTL_Chr09_0622,Heading date,Heading & Maturity,Chr09,3.169,3.131,3.206,0.075,5,14,6,,High
+OsMQTL_Chr09_0623,Heading date,Heading & Maturity,Chr09,7.934,7.892,7.975,0.083,5,14,6,OsEMF2b; OsMED25,High
+OsMQTL_Chr09_0624,Heading date,Heading & Maturity,Chr09,10.843,10.803,10.882,0.079,6,18,7,OsCAB1R,High
+OsMQTL_Chr09_0625,Heading date,Heading & Maturity,Chr09,15.098,15.059,15.138,0.079,6,21,8,,High
+OsMQTL_Chr09_0626,Heading date,Heading & Maturity,Chr09,20.517,20.480,20.555,0.075,6,18,10,OsBAG1; YY1,High
+OsMQTL_Chr10_0627,Heading date,Heading & Maturity,Chr10,0.993,0.956,1.031,0.075,7,22,4,BBR; OsGBP3,High
+OsMQTL_Chr10_0628,Heading date,Heading & Maturity,Chr10,4.642,4.595,4.689,0.094,6,8,9,CPD; OsEE1,High
+OsMQTL_Chr10_0629,Heading date,Heading & Maturity,Chr10,10.264,10.228,10.300,0.072,4,16,6,,High
+OsMQTL_Chr10_0630,Heading date,Heading & Maturity,Chr10,16.791,16.746,16.835,0.088,5,22,8,DEL1,High
+OsMQTL_Chr10_0631,Heading date,Heading & Maturity,Chr10,20.858,20.811,20.905,0.094,5,11,13,OsEXPA30; OsMADS56; OsSCE1,High
+OsMQTL_Chr11_0632,Heading date,Heading & Maturity,Chr11,3.350,3.315,3.385,0.069,7,21,10,OsAUX5; OsRLCK311,High
+OsMQTL_Chr11_0633,Heading date,Heading & Maturity,Chr11,8.100,8.066,8.133,0.067,8,22,10,NLS1; RBS1,High
+OsMQTL_Chr11_0634,Heading date,Heading & Maturity,Chr11,15.089,15.053,15.125,0.072,5,16,3,,High
+OsMQTL_Chr11_0635,Heading date,Heading & Maturity,Chr11,21.961,21.927,21.996,0.069,5,32,4,OsEPFL7,High
+OsMQTL_Chr11_0636,Heading date,Heading & Maturity,Chr11,26.548,26.520,26.577,0.057,9,40,7,ER-ANT1,High
+OsMQTL_Chr12_0637,Heading date,Heading & Maturity,Chr12,2.479,2.439,2.518,0.079,7,12,7,CYP94C2b,High
+OsMQTL_Chr12_0638,Heading date,Heading & Maturity,Chr12,7.264,7.223,7.306,0.083,5,14,5,,High
+OsMQTL_Chr12_0639,Heading date,Heading & Maturity,Chr12,12.554,12.506,12.601,0.094,4,8,3,,High
+OsMQTL_Chr12_0640,Heading date,Heading & Maturity,Chr12,17.795,17.757,17.833,0.075,6,21,7,,High
+OsMQTL_Chr12_0641,Heading date,Heading & Maturity,Chr12,24.564,24.524,24.603,0.079,6,18,3,,High
+OsMQTL_Chr09_0642,Hull color,Agronomic & Physiological,Chr09,6.812,6.740,6.884,0.144,3,7,4,IBF1,Moderate
+OsMQTL_Chr02_0643,Iron concentration,Grain Quality & Nutrition,Chr02,8.995,8.923,9.067,0.144,2,3,13,ASL2; EP3,Low
+OsMQTL_Chr02_0644,Iron concentration,Grain Quality & Nutrition,Chr02,32.087,32.015,32.159,0.144,2,9,22,KRP1; OsFKBP12; OsMADS22; SGL1; TGW2,Low
+OsMQTL_Chr03_0645,Iron concentration,Grain Quality & Nutrition,Chr03,13.133,13.045,13.222,0.177,2,3,20,OsDVR; OsP; OsSRFP1; SodCc7,Low
+OsMQTL_Chr03_0646,Iron concentration,Grain Quality & Nutrition,Chr03,16.366,16.294,16.438,0.144,2,6,10,OsJAZ6,Low
+OsMQTL_Chr03_0647,Iron concentration,Grain Quality & Nutrition,Chr03,25.651,25.563,25.740,0.177,2,7,18,OsCCX2; OsIPMDH; OsLIP5; OsNUS1; OsPUB24; OsTBP2,Low
+OsMQTL_Chr05_0648,Iron concentration,Grain Quality & Nutrition,Chr05,6.924,6.852,6.996,0.144,2,3,16,OsCYP51G3,Low
+OsMQTL_Chr06_0649,Iron concentration,Grain Quality & Nutrition,Chr06,7.758,7.685,7.830,0.144,2,4,13,OsGORK,Low
+OsMQTL_Chr06_0650,Iron concentration,Grain Quality & Nutrition,Chr06,25.803,25.715,25.892,0.177,2,2,15,,Low
+OsMQTL_Chr07_0651,Iron concentration,Grain Quality & Nutrition,Chr07,28.261,28.172,28.349,0.177,2,2,30,FZP; Gnk2RLK-6; OsCOL13; OsCW-ZF7; OsGZF1; OsObgC1,Low
+OsMQTL_Chr10_0652,Iron concentration,Grain Quality & Nutrition,Chr10,21.008,20.936,21.080,0.144,2,11,21,OsAP77; OsTMT1; SPK,Low
+OsMQTL_Chr11_0653,Iron concentration,Grain Quality & Nutrition,Chr11,3.063,2.991,3.135,0.144,2,3,14,nuRIP; OsACTIN2; SAB18,Low
+OsMQTL_Chr11_0654,Iron concentration,Grain Quality & Nutrition,Chr11,8.351,8.279,8.423,0.144,3,3,6,,Moderate
+OsMQTL_Chr11_0655,Iron concentration,Grain Quality & Nutrition,Chr11,18.750,18.661,18.838,0.177,2,2,7,OsCPL3,Low
+OsMQTL_Chr11_0656,Iron concentration,Grain Quality & Nutrition,Chr11,24.434,24.362,24.506,0.144,2,6,7,,Low
+OsMQTL_Chr12_0657,Iron concentration,Grain Quality & Nutrition,Chr12,22.362,22.290,22.434,0.144,2,3,8,PPS1,Low
+OsMQTL_Chr01_0658,Leaf bronzing score,Leaf & Photosynthesis,Chr01,5.312,5.256,5.368,0.112,2,15,11,Gn1a; OsRDR3,Low
+OsMQTL_Chr01_0659,Leaf bronzing score,Leaf & Photosynthesis,Chr01,15.967,15.905,16.030,0.125,2,8,9,AL1; OsPR1b,Low
+OsMQTL_Chr01_0660,Leaf bronzing score,Leaf & Photosynthesis,Chr01,28.268,28.212,28.324,0.112,4,13,20,OsMAP65-3.1; RGN1,High
+OsMQTL_Chr01_0661,Leaf bronzing score,Leaf & Photosynthesis,Chr01,37.273,37.210,37.335,0.125,3,5,20,ENAC1; OsHORZ1,Moderate
+OsMQTL_Chr01_0662,Leaf bronzing score,Leaf & Photosynthesis,Chr01,40.680,40.624,40.736,0.112,2,20,12,OsARF2; OsbHLH001; OsGT47A; OsIRX10; OsSCD2; SDG714,Low
+OsMQTL_Chr02_0663,Leaf bronzing score,Leaf & Photosynthesis,Chr02,7.920,7.848,7.992,0.144,3,4,5,OsPrx30,Moderate
+OsMQTL_Chr03_0664,Leaf bronzing score,Leaf & Photosynthesis,Chr03,11.325,11.263,11.388,0.125,3,14,7,OsGolS1; Osmyb2; OsNIN1,Moderate
+OsMQTL_Chr03_0665,Leaf bronzing score,Leaf & Photosynthesis,Chr03,23.916,23.827,24.004,0.177,2,3,17,,Low
+OsMQTL_Chr03_0666,Leaf bronzing score,Leaf & Photosynthesis,Chr03,27.632,27.560,27.705,0.144,2,4,11,OsHIPL1,Low
+OsMQTL_Chr11_0667,Leaf bronzing score,Leaf & Photosynthesis,Chr11,1.940,1.868,2.012,0.144,2,4,21,OsBOP2; OsCPD1; OsGRAS39; OsIPMS1,Low
+OsMQTL_Chr11_0668,Leaf bronzing score,Leaf & Photosynthesis,Chr11,23.261,23.189,23.333,0.144,2,4,11,ILI2,Low
+OsMQTL_Chr02_0669,Leaf width,Leaf & Photosynthesis,Chr02,7.070,6.998,7.142,0.144,2,3,17,OsO3L3,Low
+OsMQTL_Chr02_0670,Leaf width,Leaf & Photosynthesis,Chr02,32.235,32.146,32.323,0.177,2,2,27,Amy1C; AmyI-1; FLS; OsbZIP23; SDRLK-59; TGW2,Low
+OsMQTL_Chr04_0671,Leaf width,Leaf & Photosynthesis,Chr04,31.161,31.105,31.217,0.112,4,37,14,NAL1; Osl2,High
+OsMQTL_Chr06_0672,Leaf width,Leaf & Photosynthesis,Chr06,14.296,14.207,14.384,0.177,2,2,4,,Low
+OsMQTL_Chr06_0673,Leaf width,Leaf & Photosynthesis,Chr06,24.123,24.051,24.196,0.144,3,3,16,OsABCG15; OsLP1; Osnop,Moderate
+OsMQTL_Chr12_0674,Leaf width,Leaf & Photosynthesis,Chr12,19.808,19.736,19.880,0.144,3,3,9,OsYUCCA5,Moderate
+OsMQTL_Chr03_0675,Length of secondary branch,Agronomic & Physiological,Chr03,2.124,2.062,2.187,0.125,2,6,20,,Low
+OsMQTL_Chr01_0676,Mesocotyl length,Agronomic & Physiological,Chr01,2.280,2.208,2.352,0.144,2,4,16,OsPTR7; OsSKD1; OsSQD2,Low
+OsMQTL_Chr01_0677,Mesocotyl length,Agronomic & Physiological,Chr01,15.973,15.901,16.045,0.144,3,6,9,AL1; OsPR1b,Moderate
+OsMQTL_Chr01_0678,Mesocotyl length,Agronomic & Physiological,Chr01,18.517,18.445,18.589,0.144,2,10,8,,Low
+OsMQTL_Chr01_0679,Mesocotyl length,Agronomic & Physiological,Chr01,39.596,39.533,39.658,0.125,3,5,17,HDT702; OsBT; OsDCL3a; OsProT1,Moderate
+OsMQTL_Chr03_0680,Mesocotyl length,Agronomic & Physiological,Chr03,34.279,34.191,34.367,0.177,2,2,30,OsALKBH1; OsIDS1; OsPHY2; SPIN1,Low
+OsMQTL_Chr04_0681,Mesocotyl length,Agronomic & Physiological,Chr04,9.186,9.114,9.258,0.144,2,3,0,,Low
+OsMQTL_Chr04_0682,Mesocotyl length,Agronomic & Physiological,Chr04,11.803,11.731,11.875,0.144,2,6,9,,Low
+OsMQTL_Chr04_0683,Mesocotyl length,Agronomic & Physiological,Chr04,31.596,31.523,31.668,0.144,2,7,21,GSD1; OsNUC1; RGAa; RGAc; RGAe; RGAg,Low
+OsMQTL_Chr04_0684,Mesocotyl length,Agronomic & Physiological,Chr04,35.122,35.033,35.210,0.177,2,2,22,OsDjC46; OsRLR4,Low
+OsMQTL_Chr05_0685,Mesocotyl length,Agronomic & Physiological,Chr05,4.017,3.929,4.105,0.177,2,2,10,SDRLK-35; SDRLK-36; SDRLP-9,Low
+OsMQTL_Chr05_0686,Mesocotyl length,Agronomic & Physiological,Chr05,24.229,24.157,24.302,0.144,2,3,25,OsC3H1; OsHAPL1,Low
+OsMQTL_Chr06_0687,Mesocotyl length,Agronomic & Physiological,Chr06,8.641,8.553,8.730,0.177,2,2,7,OsCOL16,Low
+OsMQTL_Chr06_0688,Mesocotyl length,Agronomic & Physiological,Chr06,24.641,24.552,24.729,0.177,2,2,8,OsbZIP49; OsFTIP1,Low
+OsMQTL_Chr06_0689,Mesocotyl length,Agronomic & Physiological,Chr06,26.696,26.608,26.784,0.177,2,4,24,OsGL1-3; OsRpoTp,Low
+OsMQTL_Chr08_0690,Mesocotyl length,Agronomic & Physiological,Chr08,9.653,9.581,9.726,0.144,2,6,3,,Low
+OsMQTL_Chr09_0691,Mesocotyl length,Agronomic & Physiological,Chr09,2.039,1.967,2.111,0.144,2,5,6,,Low
+OsMQTL_Chr09_0692,Mesocotyl length,Agronomic & Physiological,Chr09,6.451,6.362,6.539,0.177,2,5,7,OsNHX5; Sub1B; Sub1C,Low
+OsMQTL_Chr09_0693,Mesocotyl length,Agronomic & Physiological,Chr09,15.418,15.346,15.490,0.144,2,7,26,OsSAP; SAMDC1,Low
+OsMQTL_Chr11_0694,Mesocotyl length,Agronomic & Physiological,Chr11,4.251,4.178,4.323,0.144,2,4,11,OsAsp1; OsNAC5; OsSWI3C,Low
+OsMQTL_Chr11_0695,Mesocotyl length,Agronomic & Physiological,Chr11,25.382,25.310,25.454,0.144,3,3,9,,Moderate
+OsMQTL_Chr01_0696,Panicle length,Grain & Panicle Yield,Chr01,4.544,4.502,4.585,0.083,6,18,11,OsWRKY10,High
+OsMQTL_Chr01_0697,Panicle length,Grain & Panicle Yield,Chr01,14.918,14.874,14.963,0.088,6,10,7,,High
+OsMQTL_Chr01_0698,Panicle length,Grain & Panicle Yield,Chr01,25.526,25.482,25.571,0.088,5,9,8,OsPDF1B2,High
+OsMQTL_Chr01_0699,Panicle length,Grain & Panicle Yield,Chr01,32.149,32.113,32.185,0.072,7,20,13,OsCM,High
+OsMQTL_Chr01_0700,Panicle length,Grain & Panicle Yield,Chr01,39.896,39.849,39.943,0.094,7,12,17,,High
+OsMQTL_Chr02_0701,Panicle length,Grain & Panicle Yield,Chr02,4.836,4.785,4.887,0.102,5,6,19,GH2; MTD1,High
+OsMQTL_Chr02_0702,Panicle length,Grain & Panicle Yield,Chr02,11.677,11.626,11.728,0.102,5,8,7,,High
+OsMQTL_Chr02_0703,Panicle length,Grain & Panicle Yield,Chr02,17.720,17.658,17.783,0.125,2,5,4,,Low
+OsMQTL_Chr02_0704,Panicle length,Grain & Panicle Yield,Chr02,23.400,23.353,23.448,0.094,6,8,6,,High
+OsMQTL_Chr02_0705,Panicle length,Grain & Panicle Yield,Chr02,30.454,30.398,30.509,0.112,4,6,19,Ghd2; OsMADS57,High
+OsMQTL_Chr03_0706,Panicle length,Grain & Panicle Yield,Chr03,2.112,2.056,2.168,0.112,2,14,20,,Low
+OsMQTL_Chr03_0707,Panicle length,Grain & Panicle Yield,Chr03,6.766,6.693,6.838,0.144,3,3,15,OsBRR1; OsDWARF4,Moderate
+OsMQTL_Chr03_0708,Panicle length,Grain & Panicle Yield,Chr03,13.076,13.020,13.132,0.112,3,6,14,OsSRFP1; WIN1,Moderate
+OsMQTL_Chr03_0709,Panicle length,Grain & Panicle Yield,Chr03,20.763,20.700,20.825,0.125,2,4,6,PEZ1,Low
+OsMQTL_Chr03_0710,Panicle length,Grain & Panicle Yield,Chr03,32.602,32.546,32.658,0.112,4,6,20,DST; FNR; GLO1,High
+OsMQTL_Chr04_0711,Panicle length,Grain & Panicle Yield,Chr04,3.243,3.199,3.287,0.088,5,12,2,,High
+OsMQTL_Chr04_0712,Panicle length,Grain & Panicle Yield,Chr04,13.669,13.597,13.741,0.144,2,3,7,OsMADS25; OsNPH1b,Low
+OsMQTL_Chr04_0713,Panicle length,Grain & Panicle Yield,Chr04,22.092,22.030,22.155,0.125,4,7,16,NSG; OsCaM,High
+OsMQTL_Chr04_0714,Panicle length,Grain & Panicle Yield,Chr04,29.540,29.492,29.587,0.094,5,11,20,GLR3.1; OsCDPK7; OsMYB511,High
+OsMQTL_Chr04_0715,Panicle length,Grain & Panicle Yield,Chr04,32.737,32.686,32.788,0.102,5,11,16,,High
+OsMQTL_Chr05_0716,Panicle length,Grain & Panicle Yield,Chr05,4.147,4.096,4.198,0.102,6,6,18,BC10; OsTAR1,High
+OsMQTL_Chr05_0717,Panicle length,Grain & Panicle Yield,Chr05,10.752,10.664,10.841,0.177,2,2,8,,Low
+OsMQTL_Chr05_0718,Panicle length,Grain & Panicle Yield,Chr05,19.558,19.507,19.609,0.102,5,12,6,,High
+OsMQTL_Chr05_0719,Panicle length,Grain & Panicle Yield,Chr05,22.262,22.190,22.335,0.144,2,9,14,OsRopGEF10,Low
+OsMQTL_Chr05_0720,Panicle length,Grain & Panicle Yield,Chr05,28.050,27.998,28.101,0.102,2,12,18,DWL2; OsETTIN1; OsSND2,Low
+OsMQTL_Chr06_0721,Panicle length,Grain & Panicle Yield,Chr06,5.322,5.266,5.378,0.112,4,9,15,OsC1,High
+OsMQTL_Chr06_0722,Panicle length,Grain & Panicle Yield,Chr06,13.098,13.042,13.154,0.112,3,7,6,Pi25,Moderate
+OsMQTL_Chr06_0723,Panicle length,Grain & Panicle Yield,Chr06,20.086,20.024,20.149,0.125,3,5,15,,Moderate
+OsMQTL_Chr06_0724,Panicle length,Grain & Panicle Yield,Chr06,22.341,22.278,22.403,0.125,3,4,16,MAK8; OsPP2A-1; SDRLK-5; SDRLK-72,Moderate
+OsMQTL_Chr06_0725,Panicle length,Grain & Panicle Yield,Chr06,26.788,26.737,26.840,0.102,3,9,10,MHZ1; OsGL1-3,Moderate
+OsMQTL_Chr07_0726,Panicle length,Grain & Panicle Yield,Chr07,6.372,6.325,6.419,0.094,4,7,3,,High
+OsMQTL_Chr07_0727,Panicle length,Grain & Panicle Yield,Chr07,14.708,14.620,14.797,0.177,2,2,10,OsPHR2; OsYUCCA6; SLES; TDC2,Low
+OsMQTL_Chr07_0728,Panicle length,Grain & Panicle Yield,Chr07,18.422,18.371,18.473,0.102,5,7,8,,High
+OsMQTL_Chr07_0729,Panicle length,Grain & Panicle Yield,Chr07,24.904,24.848,24.960,0.112,3,16,9,,Moderate
+OsMQTL_Chr07_0730,Panicle length,Grain & Panicle Yield,Chr07,28.585,28.529,28.640,0.112,5,6,11,PME40,High
+OsMQTL_Chr08_0731,Panicle length,Grain & Panicle Yield,Chr08,2.009,1.947,2.072,0.125,3,4,16,,Moderate
+OsMQTL_Chr08_0732,Panicle length,Grain & Panicle Yield,Chr08,4.079,4.032,4.127,0.094,6,9,9,,High
+OsMQTL_Chr08_0733,Panicle length,Grain & Panicle Yield,Chr08,5.536,5.473,5.598,0.125,4,6,13,OsNF-YA7,High
+OsMQTL_Chr08_0734,Panicle length,Grain & Panicle Yield,Chr08,18.475,18.431,18.520,0.088,5,10,7,,High
+OsMQTL_Chr08_0735,Panicle length,Grain & Panicle Yield,Chr08,25.698,25.642,25.753,0.112,4,6,19,OsMAP; SKIN2; ZOS8-11,High
+OsMQTL_Chr09_0736,Panicle length,Grain & Panicle Yield,Chr09,6.699,6.637,6.762,0.125,2,4,1,,Low
+OsMQTL_Chr09_0737,Panicle length,Grain & Panicle Yield,Chr09,14.190,14.102,14.278,0.177,2,2,12,PF1,Low
+OsMQTL_Chr09_0738,Panicle length,Grain & Panicle Yield,Chr09,16.283,16.210,16.355,0.144,3,3,19,DRO1; OsALDH7; OsJAZ8,Moderate
+OsMQTL_Chr10_0739,Panicle length,Grain & Panicle Yield,Chr10,1.125,1.052,1.197,0.144,2,4,16,,Low
+OsMQTL_Chr10_0740,Panicle length,Grain & Panicle Yield,Chr10,9.197,9.146,9.248,0.102,6,7,4,,High
+OsMQTL_Chr10_0741,Panicle length,Grain & Panicle Yield,Chr10,15.448,15.385,15.510,0.125,4,4,18,OsTBP2.2,High
+OsMQTL_Chr10_0742,Panicle length,Grain & Panicle Yield,Chr10,19.212,19.149,19.274,0.125,4,4,19,OsGluTR,High
+OsMQTL_Chr10_0743,Panicle length,Grain & Panicle Yield,Chr10,21.422,21.371,21.473,0.102,3,10,17,BSR-K1; Lsi3; NRRB; OSIPA,Moderate
+OsMQTL_Chr11_0744,Panicle length,Grain & Panicle Yield,Chr11,4.635,4.579,4.691,0.112,4,10,8,,High
+OsMQTL_Chr11_0745,Panicle length,Grain & Panicle Yield,Chr11,8.343,8.292,8.394,0.102,4,8,3,,High
+OsMQTL_Chr11_0746,Panicle length,Grain & Panicle Yield,Chr11,17.085,17.029,17.141,0.112,3,10,14,Os6PGDH2; OsDEP,Moderate
+OsMQTL_Chr11_0747,Panicle length,Grain & Panicle Yield,Chr11,21.055,21.004,21.106,0.102,5,9,8,,High
+OsMQTL_Chr11_0748,Panicle length,Grain & Panicle Yield,Chr11,27.290,27.234,27.346,0.112,5,6,11,,High
+OsMQTL_Chr12_0749,Panicle length,Grain & Panicle Yield,Chr12,4.948,4.876,5.020,0.144,3,3,6,OsAAP4; OsPRAGL,Moderate
+OsMQTL_Chr12_0750,Panicle length,Grain & Panicle Yield,Chr12,10.882,10.810,10.954,0.144,3,3,9,Pita2,Moderate
+OsMQTL_Chr12_0751,Panicle length,Grain & Panicle Yield,Chr12,16.376,16.313,16.438,0.125,3,6,4,,Moderate
+OsMQTL_Chr12_0752,Panicle length,Grain & Panicle Yield,Chr12,21.784,21.695,21.872,0.177,2,2,6,,Low
+OsMQTL_Chr12_0753,Panicle length,Grain & Panicle Yield,Chr12,26.715,26.642,26.787,0.144,2,3,20,OsOASTL-A2; PSY2,Low
+OsMQTL_Chr01_0754,Panicle number,Grain & Panicle Yield,Chr01,4.148,4.106,4.190,0.083,6,12,12,SSG4,High
+OsMQTL_Chr01_0755,Panicle number,Grain & Panicle Yield,Chr01,11.499,11.448,11.550,0.102,2,18,8,OsHKT1;5,Low
+OsMQTL_Chr01_0756,Panicle number,Grain & Panicle Yield,Chr01,19.278,19.230,19.325,0.094,4,10,9,HKT3; SEM1,High
+OsMQTL_Chr01_0757,Panicle number,Grain & Panicle Yield,Chr01,29.088,29.047,29.130,0.083,6,13,9,Os1500; OsBBD1; SLP1,High
+OsMQTL_Chr01_0758,Panicle number,Grain & Panicle Yield,Chr01,40.128,40.084,40.172,0.088,5,10,13,OsFRDL4; OsSSI2; sps1,High
+OsMQTL_Chr02_0759,Panicle number,Grain & Panicle Yield,Chr02,4.266,4.228,4.303,0.075,7,25,8,Os4CL3,High
+OsMQTL_Chr02_0760,Panicle number,Grain & Panicle Yield,Chr02,9.915,9.859,9.971,0.112,4,5,11,OsYUC12,High
+OsMQTL_Chr02_0761,Panicle number,Grain & Panicle Yield,Chr02,14.825,14.783,14.867,0.083,4,9,2,,High
+OsMQTL_Chr02_0762,Panicle number,Grain & Panicle Yield,Chr02,23.753,23.708,23.797,0.088,6,11,16,OsDG2; OsNIC; RSS1,High
+OsMQTL_Chr02_0763,Panicle number,Grain & Panicle Yield,Chr02,32.763,32.723,32.802,0.079,7,14,8,K16; MTP8.2,High
+OsMQTL_Chr03_0764,Panicle number,Grain & Panicle Yield,Chr03,3.974,3.929,4.018,0.088,5,17,12,,High
+OsMQTL_Chr03_0765,Panicle number,Grain & Panicle Yield,Chr03,15.393,15.338,15.449,0.112,4,5,7,OsTT1,High
+OsMQTL_Chr03_0766,Panicle number,Grain & Panicle Yield,Chr03,24.307,24.251,24.363,0.112,4,5,7,RGG1,High
+OsMQTL_Chr03_0767,Panicle number,Grain & Panicle Yield,Chr03,28.735,28.695,28.775,0.079,9,11,13,OsPI4K1,High
+OsMQTL_Chr03_0768,Panicle number,Grain & Panicle Yield,Chr03,34.123,34.082,34.165,0.083,7,19,6,,High
+OsMQTL_Chr04_0769,Panicle number,Grain & Panicle Yield,Chr04,4.383,4.321,4.446,0.125,4,4,13,ART2,High
+OsMQTL_Chr04_0770,Panicle number,Grain & Panicle Yield,Chr04,15.037,14.981,15.093,0.112,3,5,3,,Moderate
+OsMQTL_Chr04_0771,Panicle number,Grain & Panicle Yield,Chr04,22.160,22.121,22.200,0.079,7,11,11,NSG; OsARGOS; OsCaM; OsSKOR,High
+OsMQTL_Chr04_0772,Panicle number,Grain & Panicle Yield,Chr04,28.486,28.430,28.542,0.112,4,6,10,MOF1; OsAGO1b; OsDOF17,High
+OsMQTL_Chr04_0773,Panicle number,Grain & Panicle Yield,Chr04,31.529,31.494,31.563,0.069,9,43,11,GSD1; OsABCC1; OsNUC1; RGAa,High
+OsMQTL_Chr05_0774,Panicle number,Grain & Panicle Yield,Chr05,4.208,4.157,4.259,0.102,4,8,18,BC10,High
+OsMQTL_Chr05_0775,Panicle number,Grain & Panicle Yield,Chr05,14.634,14.562,14.706,0.144,3,3,11,OsZIP11,Moderate
+OsMQTL_Chr05_0776,Panicle number,Grain & Panicle Yield,Chr05,18.056,18.005,18.107,0.102,3,11,10,OsCKX9; OsEGL1; OsHXK10,Moderate
+OsMQTL_Chr05_0777,Panicle number,Grain & Panicle Yield,Chr05,23.722,23.666,23.778,0.112,3,5,11,EUI1; PILS6b,Moderate
+OsMQTL_Chr05_0778,Panicle number,Grain & Panicle Yield,Chr05,27.570,27.514,27.626,0.112,4,14,15,BK-PP2A; OsMATE2; OsMYB55; OsNADH-GOGAT2; OsSYP71; SUI2,High
+OsMQTL_Chr06_0779,Panicle number,Grain & Panicle Yield,Chr06,2.081,2.025,2.136,0.112,5,19,18,DDF1; OsHOX28,High
+OsMQTL_Chr06_0780,Panicle number,Grain & Panicle Yield,Chr06,9.503,9.452,9.554,0.102,5,8,0,,High
+OsMQTL_Chr06_0781,Panicle number,Grain & Panicle Yield,Chr06,13.528,13.466,13.591,0.125,2,5,9,,Low
+OsMQTL_Chr06_0782,Panicle number,Grain & Panicle Yield,Chr06,20.744,20.693,20.795,0.102,5,6,14,OsGSK4,High
+OsMQTL_Chr06_0783,Panicle number,Grain & Panicle Yield,Chr06,27.476,27.420,27.532,0.112,4,7,13,APO1; OsHMA9,High
+OsMQTL_Chr07_0784,Panicle number,Grain & Panicle Yield,Chr07,2.928,2.872,2.983,0.112,5,5,8,OsNCED4,High
+OsMQTL_Chr07_0785,Panicle number,Grain & Panicle Yield,Chr07,14.178,14.127,14.229,0.102,4,6,2,,High
+OsMQTL_Chr07_0786,Panicle number,Grain & Panicle Yield,Chr07,19.460,19.397,19.522,0.125,3,5,16,,Moderate
+OsMQTL_Chr07_0787,Panicle number,Grain & Panicle Yield,Chr07,22.307,22.234,22.379,0.144,2,3,22,CP29; NYC4; OsENT2; OsMST6; OsMYB7; OsVST2,Low
+OsMQTL_Chr07_0788,Panicle number,Grain & Panicle Yield,Chr07,26.087,26.036,26.138,0.102,4,7,10,OsbHLH1; OsORC6,High
+OsMQTL_Chr08_0789,Panicle number,Grain & Panicle Yield,Chr08,4.255,4.208,4.302,0.094,5,10,8,,High
+OsMQTL_Chr08_0790,Panicle number,Grain & Panicle Yield,Chr08,9.524,9.462,9.587,0.125,4,4,6,,High
+OsMQTL_Chr08_0791,Panicle number,Grain & Panicle Yield,Chr08,16.309,16.247,16.372,0.125,3,4,7,,Moderate
+OsMQTL_Chr08_0792,Panicle number,Grain & Panicle Yield,Chr08,20.427,20.388,20.467,0.079,7,39,11,,High
+OsMQTL_Chr08_0793,Panicle number,Grain & Panicle Yield,Chr08,26.056,25.984,26.128,0.144,2,7,18,OsKIX_9; OsMBTB32; rpL32_8.1,Low
+OsMQTL_Chr09_0794,Panicle number,Grain & Panicle Yield,Chr09,5.366,5.303,5.428,0.125,4,4,6,,High
+OsMQTL_Chr09_0795,Panicle number,Grain & Panicle Yield,Chr09,9.558,9.495,9.620,0.125,3,6,13,OLE4; OsSIPP2C1,Moderate
+OsMQTL_Chr09_0796,Panicle number,Grain & Panicle Yield,Chr09,12.431,12.369,12.494,0.125,4,4,11,,High
+OsMQTL_Chr09_0797,Panicle number,Grain & Panicle Yield,Chr09,16.536,16.448,16.624,0.177,2,2,23,OsBRXL5; OsDDM1a,Low
+OsMQTL_Chr09_0798,Panicle number,Grain & Panicle Yield,Chr09,20.359,20.312,20.406,0.094,5,12,22,OsbZIP76; OsDREB1A; OsDREB1B; OsGEN-L; OsSPX-MFS4,High
+OsMQTL_Chr10_0799,Panicle number,Grain & Panicle Yield,Chr10,1.118,1.055,1.180,0.125,3,20,13,,Moderate
+OsMQTL_Chr10_0800,Panicle number,Grain & Panicle Yield,Chr10,3.196,3.140,3.252,0.112,4,16,0,,High
+OsMQTL_Chr10_0801,Panicle number,Grain & Panicle Yield,Chr10,8.624,8.552,8.696,0.144,2,4,6,OsCYP84A,Low
+OsMQTL_Chr10_0802,Panicle number,Grain & Panicle Yield,Chr10,11.855,11.799,11.910,0.112,3,7,9,,Moderate
+OsMQTL_Chr10_0803,Panicle number,Grain & Panicle Yield,Chr10,18.735,18.672,18.797,0.125,4,9,20,OsABCG26; OsTIP3;1,High
+OsMQTL_Chr11_0804,Panicle number,Grain & Panicle Yield,Chr11,3.386,3.342,3.430,0.088,6,10,12,OsAUX5,High
+OsMQTL_Chr11_0805,Panicle number,Grain & Panicle Yield,Chr11,9.342,9.286,9.398,0.112,4,5,4,,High
+OsMQTL_Chr11_0806,Panicle number,Grain & Panicle Yield,Chr11,13.547,13.458,13.635,0.177,2,3,8,,Low
+OsMQTL_Chr11_0807,Panicle number,Grain & Panicle Yield,Chr11,22.702,22.660,22.743,0.083,5,12,6,FON2,High
+OsMQTL_Chr11_0808,Panicle number,Grain & Panicle Yield,Chr11,27.986,27.935,28.037,0.102,3,14,6,OsPCBP; Pikp-2; Xa47,Moderate
+OsMQTL_Chr12_0809,Panicle number,Grain & Panicle Yield,Chr12,1.126,1.053,1.198,0.144,2,3,16,ONAC131; ONAC300,Low
+OsMQTL_Chr12_0810,Panicle number,Grain & Panicle Yield,Chr12,5.319,5.263,5.374,0.112,5,5,1,,High
+OsMQTL_Chr12_0811,Panicle number,Grain & Panicle Yield,Chr12,8.660,8.597,8.722,0.125,2,5,6,,Low
+OsMQTL_Chr12_0812,Panicle number,Grain & Panicle Yield,Chr12,17.404,17.357,17.452,0.094,6,12,5,,High
+OsMQTL_Chr12_0813,Panicle number,Grain & Panicle Yield,Chr12,24.538,24.466,24.610,0.144,3,10,8,GL12,Moderate
+OsMQTL_Chr01_0814,Pericarp color,Grain Quality & Nutrition,Chr01,15.397,15.324,15.469,0.144,2,6,17,OsAns,Low
+OsMQTL_Chr01_0815,Pericarp color,Grain Quality & Nutrition,Chr01,24.575,24.519,24.631,0.112,3,10,15,OsNAA15,Moderate
+OsMQTL_Chr01_0816,Pericarp color,Grain Quality & Nutrition,Chr01,27.576,27.504,27.649,0.144,2,3,9,OsETT2,Low
+OsMQTL_Chr01_0817,Pericarp color,Grain Quality & Nutrition,Chr01,34.312,34.240,34.385,0.144,2,3,11,OsLRR1; OsTGA2,Low
+OsMQTL_Chr02_0818,Pericarp color,Grain Quality & Nutrition,Chr02,14.897,14.808,14.985,0.177,2,2,7,,Low
+OsMQTL_Chr02_0819,Pericarp color,Grain Quality & Nutrition,Chr02,26.180,26.108,26.252,0.144,3,4,14,CTD2; OsGDH3; OsHOX24; OsOr; OsYSL15; OsYSL2,Moderate
+OsMQTL_Chr03_0820,Pericarp color,Grain Quality & Nutrition,Chr03,6.178,6.116,6.241,0.125,3,4,18,OsFRDL1; OsMST4,Moderate
+OsMQTL_Chr03_0821,Pericarp color,Grain Quality & Nutrition,Chr03,13.608,13.519,13.696,0.177,2,3,16,OsDIS1,Low
+OsMQTL_Chr03_0822,Pericarp color,Grain Quality & Nutrition,Chr03,24.513,24.451,24.576,0.125,2,64,13,OsLSD2; OsPIL12,Low
+OsMQTL_Chr03_0823,Pericarp color,Grain Quality & Nutrition,Chr03,32.309,32.247,32.372,0.125,2,12,14,OsADF2; OsCBSIMPDH1; OsPS1-F,Low
+OsMQTL_Chr04_0824,Pericarp color,Grain Quality & Nutrition,Chr04,12.921,12.833,13.010,0.177,2,2,11,,Low
+OsMQTL_Chr04_0825,Pericarp color,Grain Quality & Nutrition,Chr04,19.731,19.675,19.787,0.112,3,5,10,,Moderate
+OsMQTL_Chr04_0826,Pericarp color,Grain Quality & Nutrition,Chr04,27.714,27.642,27.786,0.144,2,3,25,OsEXPB5; OsR3L1; OsSCL6-IIc,Low
+OsMQTL_Chr06_0827,Pericarp color,Grain Quality & Nutrition,Chr06,4.939,4.877,5.002,0.125,3,4,10,OsARF16; OsKASI,Moderate
+OsMQTL_Chr07_0828,Pericarp color,Grain Quality & Nutrition,Chr07,6.250,6.214,6.287,0.072,9,31,8,RAG1; RAG2,High
+OsMQTL_Chr07_0829,Pericarp color,Grain Quality & Nutrition,Chr07,10.326,10.254,10.398,0.144,2,3,10,,Low
+OsMQTL_Chr07_0830,Pericarp color,Grain Quality & Nutrition,Chr07,16.240,16.151,16.328,0.177,2,2,15,OsSG1,Low
+OsMQTL_Chr08_0831,Pericarp color,Grain Quality & Nutrition,Chr08,4.438,4.382,4.494,0.112,3,5,7,ORK1; OsPOLP1,Moderate
+OsMQTL_Chr08_0832,Pericarp color,Grain Quality & Nutrition,Chr08,12.510,12.454,12.566,0.112,5,5,2,,High
+OsMQTL_Chr08_0833,Pericarp color,Grain Quality & Nutrition,Chr08,19.154,19.091,19.216,0.125,2,6,9,,Low
+OsMQTL_Chr10_0834,Pericarp color,Grain Quality & Nutrition,Chr10,1.822,1.733,1.910,0.177,2,2,24,OsFbx352,Low
+OsMQTL_Chr10_0835,Pericarp color,Grain Quality & Nutrition,Chr10,5.615,5.526,5.703,0.177,2,5,13,OsLSR; OsWAK112d,Low
+OsMQTL_Chr10_0836,Pericarp color,Grain Quality & Nutrition,Chr10,15.233,15.161,15.305,0.144,2,19,15,,Low
+OsMQTL_Chr10_0837,Pericarp color,Grain Quality & Nutrition,Chr10,19.289,19.201,19.378,0.177,2,2,21,OsLTPL159,Low
+OsMQTL_Chr01_0838,Plant height,Plant Architecture & Height,Chr01,3.573,3.543,3.604,0.061,7,26,6,FIB; OsRA2,High
+OsMQTL_Chr01_0839,Plant height,Plant Architecture & Height,Chr01,15.087,15.049,15.124,0.075,5,16,6,,High
+OsMQTL_Chr01_0840,Plant height,Plant Architecture & Height,Chr01,25.181,25.148,25.214,0.067,7,19,5,OsMPK10,High
+OsMQTL_Chr01_0841,Plant height,Plant Architecture & Height,Chr01,33.466,33.441,33.491,0.050,11,39,12,OSTF1,High
+OsMQTL_Chr01_0842,Plant height,Plant Architecture & Height,Chr01,38.799,38.777,38.821,0.050,21,59,4,,High
+OsMQTL_Chr02_0843,Plant height,Plant Architecture & Height,Chr02,4.383,4.343,4.422,0.079,7,14,9,,High
+OsMQTL_Chr02_0844,Plant height,Plant Architecture & Height,Chr02,9.151,9.113,9.189,0.075,7,23,3,OsUBC5b,High
+OsMQTL_Chr02_0845,Plant height,Plant Architecture & Height,Chr02,18.540,18.468,18.612,0.144,3,4,16,OsGDPD2,Moderate
+OsMQTL_Chr02_0846,Plant height,Plant Architecture & Height,Chr02,24.336,24.299,24.374,0.075,8,14,4,LP2,High
+OsMQTL_Chr02_0847,Plant height,Plant Architecture & Height,Chr02,31.382,31.342,31.421,0.079,7,10,3,,High
+OsMQTL_Chr03_0848,Plant height,Plant Architecture & Height,Chr03,1.131,1.080,1.182,0.102,5,16,13,RIM1,High
+OsMQTL_Chr03_0849,Plant height,Plant Architecture & Height,Chr03,4.041,3.978,4.103,0.125,3,8,21,BG1,Moderate
+OsMQTL_Chr03_0850,Plant height,Plant Architecture & Height,Chr03,7.421,7.358,7.483,0.125,3,4,12,OsPE; OsUPS,Moderate
+OsMQTL_Chr03_0851,Plant height,Plant Architecture & Height,Chr03,17.425,17.373,17.476,0.102,4,9,10,Awn3-1; RCH10; SLG7-L1,High
+OsMQTL_Chr03_0852,Plant height,Plant Architecture & Height,Chr03,32.477,32.426,32.528,0.102,4,6,12,OsPIL13,High
+OsMQTL_Chr04_0853,Plant height,Plant Architecture & Height,Chr04,3.038,3.001,3.076,0.075,10,17,1,,High
+OsMQTL_Chr04_0854,Plant height,Plant Architecture & Height,Chr04,11.505,11.458,11.552,0.094,5,8,6,,High
+OsMQTL_Chr04_0855,Plant height,Plant Architecture & Height,Chr04,17.525,17.478,17.572,0.094,6,14,3,,High
+OsMQTL_Chr04_0856,Plant height,Plant Architecture & Height,Chr04,22.188,22.137,22.239,0.102,5,8,19,NSG; OsARGOS; OsCaM; OsSKOR,High
+OsMQTL_Chr04_0857,Plant height,Plant Architecture & Height,Chr04,31.229,31.191,31.267,0.075,6,16,17,NAL1; OsAGO2,High
+OsMQTL_Chr05_0858,Plant height,Plant Architecture & Height,Chr05,2.178,2.106,2.251,0.144,3,3,18,APG; OsAP1; OsCIPK17; OsLti6b; OsWRKY5,Moderate
+OsMQTL_Chr05_0859,Plant height,Plant Architecture & Height,Chr05,5.879,5.831,5.926,0.094,7,9,6,,High
+OsMQTL_Chr05_0860,Plant height,Plant Architecture & Height,Chr05,12.770,12.698,12.842,0.144,3,3,2,,Moderate
+OsMQTL_Chr05_0861,Plant height,Plant Architecture & Height,Chr05,17.851,17.804,17.898,0.094,6,8,9,OsCW-ZF5; OsFTIP7,High
+OsMQTL_Chr05_0862,Plant height,Plant Architecture & Height,Chr05,26.354,26.303,26.405,0.102,5,6,16,OsS40-1; OsS40-14; SnRK1A; Spl7,High
+OsMQTL_Chr06_0863,Plant height,Plant Architecture & Height,Chr06,2.733,2.692,2.775,0.083,5,13,15,OsHOL2,High
+OsMQTL_Chr06_0864,Plant height,Plant Architecture & Height,Chr06,8.740,8.706,8.773,0.067,9,27,13,OsAS2; OsCOL16,High
+OsMQTL_Chr06_0865,Plant height,Plant Architecture & Height,Chr06,15.748,15.710,15.786,0.075,6,13,10,OsMSRB1.1; OsPHS1,High
+OsMQTL_Chr06_0866,Plant height,Plant Architecture & Height,Chr06,21.800,21.762,21.837,0.075,9,15,7,,High
+OsMQTL_Chr06_0867,Plant height,Plant Architecture & Height,Chr06,26.901,26.861,26.940,0.079,9,10,4,,High
+OsMQTL_Chr07_0868,Plant height,Plant Architecture & Height,Chr07,1.899,1.855,1.944,0.088,5,10,7,,High
+OsMQTL_Chr07_0869,Plant height,Plant Architecture & Height,Chr07,8.962,8.920,9.004,0.083,5,11,6,OsNRAMP1,High
+OsMQTL_Chr07_0870,Plant height,Plant Architecture & Height,Chr07,16.883,16.832,16.934,0.102,5,7,9,AGO18; IRE1; NRP1,High
+OsMQTL_Chr07_0871,Plant height,Plant Architecture & Height,Chr07,20.467,20.430,20.505,0.075,6,11,3,,High
+OsMQTL_Chr07_0872,Plant height,Plant Architecture & Height,Chr07,26.962,26.923,27.002,0.079,6,13,10,,High
+OsMQTL_Chr08_0873,Plant height,Plant Architecture & Height,Chr08,3.017,2.973,3.061,0.088,6,8,15,OsNIP3;2; OsNIP3;3,High
+OsMQTL_Chr08_0874,Plant height,Plant Architecture & Height,Chr08,8.422,8.378,8.466,0.088,5,11,9,,High
+OsMQTL_Chr08_0875,Plant height,Plant Architecture & Height,Chr08,18.362,18.320,18.404,0.083,5,10,5,,High
+OsMQTL_Chr08_0876,Plant height,Plant Architecture & Height,Chr08,25.886,25.849,25.924,0.075,7,13,12,OsARF21; OsISA1,High
+OsMQTL_Chr09_0877,Plant height,Plant Architecture & Height,Chr09,1.639,1.583,1.695,0.112,3,6,3,,Moderate
+OsMQTL_Chr09_0878,Plant height,Plant Architecture & Height,Chr09,5.415,5.359,5.471,0.112,5,6,7,,High
+OsMQTL_Chr09_0879,Plant height,Plant Architecture & Height,Chr09,10.467,10.425,10.508,0.083,6,9,3,,High
+OsMQTL_Chr09_0880,Plant height,Plant Architecture & Height,Chr09,15.204,15.159,15.248,0.088,5,9,10,,High
+OsMQTL_Chr09_0881,Plant height,Plant Architecture & Height,Chr09,20.580,20.524,20.636,0.112,3,7,17,OsUGE3; YY1,Moderate
+OsMQTL_Chr10_0882,Plant height,Plant Architecture & Height,Chr10,1.495,1.439,1.551,0.112,4,9,9,OsSNDP1,High
+OsMQTL_Chr10_0883,Plant height,Plant Architecture & Height,Chr10,6.350,6.303,6.397,0.094,5,7,4,,High
+OsMQTL_Chr10_0884,Plant height,Plant Architecture & Height,Chr10,10.874,10.812,10.937,0.125,3,10,4,OsrbcL1,Moderate
+OsMQTL_Chr10_0885,Plant height,Plant Architecture & Height,Chr10,14.967,14.905,15.030,0.125,3,5,18,,Moderate
+OsMQTL_Chr10_0886,Plant height,Plant Architecture & Height,Chr10,20.949,20.893,21.005,0.112,4,5,15,OsAP77,High
+OsMQTL_Chr11_0887,Plant height,Plant Architecture & Height,Chr11,3.213,3.177,3.249,0.072,6,23,5,,High
+OsMQTL_Chr11_0888,Plant height,Plant Architecture & Height,Chr11,8.717,8.683,8.752,0.069,8,14,1,,High
+OsMQTL_Chr11_0889,Plant height,Plant Architecture & Height,Chr11,15.829,15.797,15.861,0.065,8,19,5,,High
+OsMQTL_Chr11_0890,Plant height,Plant Architecture & Height,Chr11,21.083,21.051,21.115,0.065,10,19,4,,High
+OsMQTL_Chr11_0891,Plant height,Plant Architecture & Height,Chr11,27.229,27.193,27.265,0.072,7,21,11,OsPM27; TIPS-11-9,High
+OsMQTL_Chr12_0892,Plant height,Plant Architecture & Height,Chr12,4.262,4.220,4.303,0.083,8,9,4,,High
+OsMQTL_Chr12_0893,Plant height,Plant Architecture & Height,Chr12,13.273,13.226,13.321,0.094,4,11,0,,High
+OsMQTL_Chr12_0894,Plant height,Plant Architecture & Height,Chr12,17.562,17.524,17.600,0.075,8,11,3,OsARF24,High
+OsMQTL_Chr12_0895,Plant height,Plant Architecture & Height,Chr12,19.888,19.841,19.935,0.094,7,9,9,SAB23,High
+OsMQTL_Chr12_0896,Plant height,Plant Architecture & Height,Chr12,24.664,24.616,24.711,0.094,5,7,10,HSA1a; OsAPT1; SLG1,High
+OsMQTL_Chr06_0897,Potassium concentration,Root & Nutrient Efficiency,Chr06,9.865,9.777,9.954,0.177,2,2,8,,Low
+OsMQTL_Chr11_0898,Potassium concentration,Root & Nutrient Efficiency,Chr11,16.091,16.019,16.163,0.144,3,14,4,,Moderate
+OsMQTL_Chr01_0899,Primary branch number,Agronomic & Physiological,Chr01,23.707,23.644,23.769,0.125,2,9,12,CYP72A31,Low
+OsMQTL_Chr01_0900,Primary branch number,Agronomic & Physiological,Chr01,31.925,31.863,31.988,0.125,2,11,17,OsCIPK12; OsCIPK30; Osppc3,Low
+OsMQTL_Chr01_0901,Primary branch number,Agronomic & Physiological,Chr01,39.018,38.956,39.081,0.125,2,23,18,CDKB1;1; FSM; Os1BGlu4; OsFH1; OsRAD21-1; OsRNS2; OsRNS6; Osspr1,Low
+OsMQTL_Chr02_0902,Primary branch number,Agronomic & Physiological,Chr02,5.324,5.252,5.396,0.144,2,3,18,OsLOX5; OsSRK; ZFP185,Low
+OsMQTL_Chr02_0903,Primary branch number,Agronomic & Physiological,Chr02,14.713,14.662,14.764,0.102,2,7,1,TAC4,Low
+OsMQTL_Chr02_0904,Primary branch number,Agronomic & Physiological,Chr02,18.653,18.581,18.725,0.144,2,6,10,CFL1,Low
+OsMQTL_Chr02_0905,Primary branch number,Agronomic & Physiological,Chr02,25.478,25.426,25.529,0.102,4,11,16,OsCLP3; OsNIT1; OsNIT2,High
+OsMQTL_Chr02_0906,Primary branch number,Agronomic & Physiological,Chr02,34.124,34.052,34.196,0.144,2,3,21,,Low
+OsMQTL_Chr03_0907,Primary branch number,Agronomic & Physiological,Chr03,0.957,0.869,1.045,0.177,2,2,34,cdc2Os-1; HYR; OsCSN1; OsPEX11-1; SHPR,Low
+OsMQTL_Chr03_0908,Primary branch number,Agronomic & Physiological,Chr03,10.079,10.024,10.135,0.112,4,8,11,OsASN1; OsFAD7,High
+OsMQTL_Chr03_0909,Primary branch number,Agronomic & Physiological,Chr03,14.880,14.825,14.936,0.112,2,7,16,,Low
+OsMQTL_Chr03_0910,Primary branch number,Agronomic & Physiological,Chr03,32.248,32.176,32.320,0.144,2,3,13,OsPS1-F; PGI1,Low
+OsMQTL_Chr04_0911,Primary branch number,Agronomic & Physiological,Chr04,11.043,10.971,11.115,0.144,3,3,7,,Moderate
+OsMQTL_Chr04_0912,Primary branch number,Agronomic & Physiological,Chr04,16.353,16.264,16.441,0.177,2,4,6,OsTPS24,Low
+OsMQTL_Chr04_0913,Primary branch number,Agronomic & Physiological,Chr04,20.690,20.601,20.778,0.177,2,3,20,SDRLK-26; SDRLK-51; SDRLK-52,Low
+OsMQTL_Chr04_0914,Primary branch number,Agronomic & Physiological,Chr04,33.062,32.973,33.150,0.177,2,11,27,OCP; OsHIP1; OsWOX4; SHAT1,Low
+OsMQTL_Chr05_0915,Primary branch number,Agronomic & Physiological,Chr05,1.834,1.746,1.923,0.177,2,3,19,,Low
+OsMQTL_Chr05_0916,Primary branch number,Agronomic & Physiological,Chr05,19.034,18.961,19.106,0.144,2,3,11,R2,Low
+OsMQTL_Chr05_0917,Primary branch number,Agronomic & Physiological,Chr05,28.568,28.506,28.631,0.125,3,9,22,OsCHS; OsHAP3C; OsPP2C51; OsRAN2,Moderate
+OsMQTL_Chr06_0918,Primary branch number,Agronomic & Physiological,Chr06,1.124,1.052,1.196,0.144,3,3,21,,Moderate
+OsMQTL_Chr06_0919,Primary branch number,Agronomic & Physiological,Chr06,4.111,4.055,4.166,0.112,3,6,10,GSL5; OHK1; OsDA1; OsRR22,Moderate
+OsMQTL_Chr06_0920,Primary branch number,Agronomic & Physiological,Chr06,20.109,20.037,20.181,0.144,2,5,17,,Low
+OsMQTL_Chr07_0921,Primary branch number,Agronomic & Physiological,Chr07,0.623,0.534,0.711,0.177,2,3,28,OsWRKY29,Low
+OsMQTL_Chr07_0922,Primary branch number,Agronomic & Physiological,Chr07,6.226,6.154,6.299,0.144,3,4,10,RAG1; RAG2,Moderate
+OsMQTL_Chr07_0923,Primary branch number,Agronomic & Physiological,Chr07,20.949,20.861,21.038,0.177,2,2,24,Gnk2RLK-4; OsRLCK233,Low
+OsMQTL_Chr07_0924,Primary branch number,Agronomic & Physiological,Chr07,27.824,27.752,27.896,0.144,3,4,21,OsANN3,Moderate
+OsMQTL_Chr08_0925,Primary branch number,Agronomic & Physiological,Chr08,2.044,1.972,2.116,0.144,2,4,25,OsFIE1; OsFIE2; OsUCL23,Low
+OsMQTL_Chr08_0926,Primary branch number,Agronomic & Physiological,Chr08,8.967,8.895,9.039,0.144,2,4,13,,Low
+OsMQTL_Chr08_0927,Primary branch number,Agronomic & Physiological,Chr08,18.409,18.337,18.481,0.144,3,3,6,,Moderate
+OsMQTL_Chr09_0928,Primary branch number,Agronomic & Physiological,Chr09,0.925,0.837,1.014,0.177,2,3,16,OsCYCD3;1; OsDSSR1; OsNHAD,Low
+OsMQTL_Chr09_0929,Primary branch number,Agronomic & Physiological,Chr09,21.166,21.094,21.238,0.144,3,3,21,APX9; MS5; OsMYB108; OsRNS4,Moderate
+OsMQTL_Chr10_0930,Primary branch number,Agronomic & Physiological,Chr10,3.078,2.989,3.166,0.177,2,2,15,OsPRP1,Low
+OsMQTL_Chr10_0931,Primary branch number,Agronomic & Physiological,Chr10,7.981,7.909,8.053,0.144,2,3,5,,Low
+OsMQTL_Chr10_0932,Primary branch number,Agronomic & Physiological,Chr10,10.902,10.830,10.974,0.144,3,3,7,OsrbcL1,Moderate
+OsMQTL_Chr10_0933,Primary branch number,Agronomic & Physiological,Chr10,18.946,18.884,19.009,0.125,4,6,20,DROT1; OsPORB; Rf1a,High
+OsMQTL_Chr11_0934,Primary branch number,Agronomic & Physiological,Chr11,1.584,1.512,1.656,0.144,3,3,22,SDK2; SDRLK-58; SDRLK-7; TOM1; TOM2,Moderate
+OsMQTL_Chr11_0935,Primary branch number,Agronomic & Physiological,Chr11,5.665,5.576,5.753,0.177,2,2,22,Adh1; OsADH; OsPI4K2; SDK12,Low
+OsMQTL_Chr11_0936,Primary branch number,Agronomic & Physiological,Chr11,22.171,22.108,22.233,0.125,3,5,14,XA10; Xa10-Ni,Moderate
+OsMQTL_Chr11_0937,Primary branch number,Agronomic & Physiological,Chr11,25.798,25.726,25.870,0.144,2,3,7,,Low
+OsMQTL_Chr11_0938,Primary branch number,Agronomic & Physiological,Chr11,28.320,28.248,28.392,0.144,3,3,10,,Moderate
+OsMQTL_Chr12_0939,Primary branch number,Agronomic & Physiological,Chr12,7.589,7.501,7.678,0.177,2,2,10,OsMYB3R1,Low
+OsMQTL_Chr12_0940,Primary branch number,Agronomic & Physiological,Chr12,15.156,15.084,15.228,0.144,2,5,5,,Low
+OsMQTL_Chr12_0941,Primary branch number,Agronomic & Physiological,Chr12,25.400,25.328,25.473,0.144,3,3,9,,Moderate
+OsMQTL_Chr01_0942,Primary internode length,Plant Architecture & Height,Chr01,5.756,5.683,5.828,0.144,2,12,18,OsGSK1,Low
+OsMQTL_Chr01_0943,Primary internode length,Plant Architecture & Height,Chr01,7.613,7.525,7.702,0.177,2,2,22,OsGLK2; OsNIN-like3,Low
+OsMQTL_Chr01_0944,Primary internode length,Plant Architecture & Height,Chr01,12.842,12.770,12.914,0.144,2,9,7,OsGA2ox2,Low
+OsMQTL_Chr01_0945,Primary internode length,Plant Architecture & Height,Chr01,30.365,30.293,30.438,0.144,3,4,31,OsS40-7,Moderate
+OsMQTL_Chr08_0946,Primary internode length,Plant Architecture & Height,Chr08,8.810,8.738,8.882,0.144,2,6,11,Os4CL1,Low
+OsMQTL_Chr08_0947,Primary internode length,Plant Architecture & Height,Chr08,14.081,14.009,14.154,0.144,3,3,5,OsPPT1,Moderate
+OsMQTL_Chr08_0948,Primary internode length,Plant Architecture & Height,Chr08,19.889,19.817,19.961,0.144,2,7,14,OsV5B,Low
+OsMQTL_Chr02_0949,Protein content,Grain Quality & Nutrition,Chr02,23.785,23.713,23.857,0.144,3,3,21,OsDG2; OsNIC; RSS1,Moderate
+OsMQTL_Chr05_0950,Protein content,Grain Quality & Nutrition,Chr05,5.900,5.811,5.988,0.177,2,2,13,JMJ703; OsACS3; OsDGAT; OsPPi-PFK,Low
+OsMQTL_Chr05_0951,Protein content,Grain Quality & Nutrition,Chr05,14.984,14.912,15.056,0.144,2,3,9,OsAGSW1; OsMSD; OsWRKY45,Low
+OsMQTL_Chr06_0952,Protein content,Grain Quality & Nutrition,Chr06,3.153,3.081,3.225,0.144,3,4,22,OsMADS5; OsSSI; OsZAS2,Moderate
+OsMQTL_Chr06_0953,Protein content,Grain Quality & Nutrition,Chr06,24.159,24.071,24.247,0.177,2,2,26,OsABCG15; OsAld-Y; OsLP1; Osnop; OsSNF7,Low
+OsMQTL_Chr07_0954,Protein content,Grain Quality & Nutrition,Chr07,24.563,24.490,24.635,0.144,3,4,15,OsRPK1,Moderate
+OsMQTL_Chr08_0955,Protein content,Grain Quality & Nutrition,Chr08,7.488,7.416,7.560,0.144,3,4,9,OsOSC12,Moderate
+OsMQTL_Chr10_0956,Protein content,Grain Quality & Nutrition,Chr10,7.600,7.528,7.672,0.144,3,3,8,OsFRDL2; OsTDL1B,Moderate
+OsMQTL_Chr11_0957,Protein content,Grain Quality & Nutrition,Chr11,8.462,8.390,8.534,0.144,3,3,11,OsBISAMT1,Moderate
+OsMQTL_Chr12_0958,Protein content,Grain Quality & Nutrition,Chr12,3.668,3.580,3.757,0.177,2,2,21,ART1,Low
+OsMQTL_Chr12_0959,Protein content,Grain Quality & Nutrition,Chr12,22.406,22.334,22.479,0.144,2,3,12,PPS1,Low
+OsMQTL_Chr05_0960,Relative chlorophyll content,Leaf & Photosynthesis,Chr05,13.946,13.857,14.034,0.177,2,3,4,OsDRB1-1,Low
+OsMQTL_Chr01_0961,Relative shoot dry weight,Plant Architecture & Height,Chr01,3.658,3.595,3.720,0.125,2,7,18,,Low
+OsMQTL_Chr01_0962,Relative shoot dry weight,Plant Architecture & Height,Chr01,26.049,25.993,26.105,0.112,2,5,11,OsAAT; OsIMA1; OsMOT1;2; OsSLRL1; OsYUCCA1,Low
+OsMQTL_Chr01_0963,Resistant starch,Grain Quality & Nutrition,Chr01,5.451,5.395,5.507,0.112,2,6,13,OSHB5; OsMTI-3a,Low
+OsMQTL_Chr01_0964,Resistant starch,Grain Quality & Nutrition,Chr01,32.587,32.525,32.650,0.125,2,68,16,OsTFIIF2-2; XB24,Low
+OsMQTL_Chr01_0965,Resistant starch,Grain Quality & Nutrition,Chr01,37.347,37.291,37.403,0.112,2,10,20,ENAC1; OsHORZ1; OsOFP8,Low
+OsMQTL_Chr02_0966,Resistant starch,Grain Quality & Nutrition,Chr02,5.934,5.846,6.022,0.177,2,2,17,CYP734A2,Low
+OsMQTL_Chr02_0967,Resistant starch,Grain Quality & Nutrition,Chr02,10.618,10.555,10.680,0.125,3,5,3,OsSERK4,Moderate
+OsMQTL_Chr02_0968,Resistant starch,Grain Quality & Nutrition,Chr02,22.831,22.769,22.894,0.125,3,5,12,OsOSD1,Moderate
+OsMQTL_Chr05_0969,Resistant starch,Grain Quality & Nutrition,Chr05,6.510,6.438,6.583,0.144,2,5,12,OsBBX14; OSMADS58,Low
+OsMQTL_Chr05_0970,Resistant starch,Grain Quality & Nutrition,Chr05,14.593,14.531,14.656,0.125,2,9,7,OsZIP11,Low
+OsMQTL_Chr06_0971,Resistant starch,Grain Quality & Nutrition,Chr06,2.819,2.763,2.875,0.112,3,41,18,D3; OsHOL2; OsMPK1,Moderate
+OsMQTL_Chr06_0972,Resistant starch,Grain Quality & Nutrition,Chr06,6.237,6.186,6.288,0.102,3,44,12,OsTPP2,Moderate
+OsMQTL_Chr06_0973,Resistant starch,Grain Quality & Nutrition,Chr06,10.692,10.620,10.764,0.144,2,5,11,G11A,Low
+OsMQTL_Chr06_0974,Resistant starch,Grain Quality & Nutrition,Chr06,19.082,19.010,19.154,0.144,2,4,3,,Low
+OsMQTL_Chr06_0975,Resistant starch,Grain Quality & Nutrition,Chr06,26.654,26.603,26.705,0.102,2,7,15,OsRpoTp,Low
+OsMQTL_Chr08_0976,Resistant starch,Grain Quality & Nutrition,Chr08,6.795,6.723,6.867,0.144,2,4,9,,Low
+OsMQTL_Chr08_0977,Resistant starch,Grain Quality & Nutrition,Chr08,21.600,21.528,21.673,0.144,2,8,14,COE1; LFS,Low
+OsMQTL_Chr10_0978,Resistant starch,Grain Quality & Nutrition,Chr10,0.314,0.226,0.402,0.177,2,2,14,OsCMT3a; OsITPK1,Low
+OsMQTL_Chr10_0979,Resistant starch,Grain Quality & Nutrition,Chr10,3.424,3.352,3.496,0.144,2,3,14,OsVAMP714,Low
+OsMQTL_Chr11_0980,Resistant starch,Grain Quality & Nutrition,Chr11,8.953,8.865,9.042,0.177,2,2,12,OsNIN-like4,Low
+OsMQTL_Chr11_0981,Resistant starch,Grain Quality & Nutrition,Chr11,17.798,17.725,17.870,0.144,2,9,6,OsHSD1,Low
+OsMQTL_Chr11_0982,Resistant starch,Grain Quality & Nutrition,Chr11,24.567,24.495,24.639,0.144,2,4,5,,Low
+OsMQTL_Chr01_0983,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr01,3.403,3.352,3.454,0.102,4,9,16,OsBRCA2; OsDREB2A,High
+OsMQTL_Chr01_0984,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr01,12.931,12.883,12.978,0.094,3,9,5,OsGA2ox2,Moderate
+OsMQTL_Chr01_0985,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr01,20.905,20.858,20.952,0.094,3,10,5,OsRZF1,Moderate
+OsMQTL_Chr01_0986,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr01,30.830,30.789,30.872,0.083,4,9,9,OsC3H10; OsOTS3,High
+OsMQTL_Chr01_0987,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr01,38.646,38.599,38.693,0.094,5,15,12,OsIG1; SDRLK-18,High
+OsMQTL_Chr02_0988,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr02,9.004,8.957,9.052,0.094,3,8,7,ASL2; EP3,Moderate
+OsMQTL_Chr02_0989,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr02,18.968,18.921,19.015,0.094,3,8,12,OsBON1,Moderate
+OsMQTL_Chr02_0990,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr02,25.581,25.509,25.653,0.144,3,5,19,OsLMS,Moderate
+OsMQTL_Chr02_0991,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr02,28.941,28.897,28.985,0.088,4,18,13,OSOTP51,High
+OsMQTL_Chr02_0992,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr02,33.461,33.410,33.512,0.102,2,8,18,OsMKK4,Low
+OsMQTL_Chr03_0993,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr03,2.672,2.624,2.719,0.094,4,10,10,OsMTA3; Z3,High
+OsMQTL_Chr03_0994,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr03,11.628,11.577,11.679,0.102,2,8,16,OsWRKY55; v2,Low
+OsMQTL_Chr03_0995,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr03,18.113,18.062,18.164,0.102,4,7,8,OsPPDKA; OsWIH2,High
+OsMQTL_Chr03_0996,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr03,26.515,26.473,26.557,0.083,5,10,5,,High
+OsMQTL_Chr03_0997,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr03,33.267,33.220,33.314,0.094,3,10,15,OsbHLH98; OsMet1-1; OsSIRP2; OsWRKY6,Moderate
+OsMQTL_Chr04_0998,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr04,1.289,1.248,1.331,0.083,4,24,6,,High
+OsMQTL_Chr04_0999,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr04,5.924,5.880,5.969,0.088,4,20,1,,High
+OsMQTL_Chr04_1000,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr04,12.985,12.923,13.048,0.125,2,4,7,,Low
+OsMQTL_Chr04_1001,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr04,19.106,19.058,19.153,0.094,4,12,10,,High
+OsMQTL_Chr04_1002,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr04,31.038,30.994,31.083,0.088,5,13,17,FC1; KS2; OsCER2; OsHyPRP16; OsKS1; OsZIP3,High
+OsMQTL_Chr05_1003,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr05,0.433,0.377,0.489,0.112,5,36,17,Xa5,High
+OsMQTL_Chr05_1004,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr05,2.748,2.701,2.795,0.094,3,7,21,OsNHX2,Moderate
+OsMQTL_Chr05_1005,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr05,8.029,7.978,8.080,0.102,2,8,7,,Low
+OsMQTL_Chr05_1006,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr05,18.010,17.938,18.082,0.144,3,3,19,OsBON3; OsCKX9; OsHXK10,Moderate
+OsMQTL_Chr05_1007,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr05,24.388,24.337,24.439,0.102,2,6,11,MFS1,Low
+OsMQTL_Chr06_1008,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr06,1.766,1.719,1.813,0.094,2,20,14,OsRAD1; OsTK; Wx; YGL18,Low
+OsMQTL_Chr06_1009,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr06,7.123,7.079,7.167,0.088,2,12,14,OsPollambda; YPD1,Low
+OsMQTL_Chr06_1010,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr06,13.034,12.983,13.085,0.102,2,6,6,Pi25,Low
+OsMQTL_Chr06_1011,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr06,17.859,17.815,17.903,0.088,4,14,10,,High
+OsMQTL_Chr06_1012,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr06,25.109,25.058,25.160,0.102,3,15,10,TGW6,Moderate
+OsMQTL_Chr07_1013,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr07,1.886,1.842,1.930,0.088,3,15,8,,Moderate
+OsMQTL_Chr07_1014,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr07,8.025,7.989,8.061,0.072,3,25,9,OsAPL4,Moderate
+OsMQTL_Chr07_1015,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr07,18.088,18.041,18.135,0.094,3,7,8,LIL1,Moderate
+OsMQTL_Chr07_1016,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr07,21.734,21.690,21.778,0.088,4,17,6,,High
+OsMQTL_Chr07_1017,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr07,27.709,27.673,27.745,0.072,3,42,13,ABC1; NTRC; SPIN6,Moderate
+OsMQTL_Chr08_1018,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr08,2.955,2.910,2.999,0.088,6,14,12,OsMYB103L; OsNIP3;2; OsNIP3;3,High
+OsMQTL_Chr08_1019,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr08,5.627,5.576,5.678,0.102,4,9,19,OsBiP5; OsNF-YA7,High
+OsMQTL_Chr08_1020,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr08,9.119,9.075,9.163,0.088,4,14,10,Gm8,High
+OsMQTL_Chr08_1021,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr08,17.383,17.341,17.425,0.083,3,21,2,OsZAS1c,Moderate
+OsMQTL_Chr08_1022,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr08,24.111,24.064,24.159,0.094,3,16,15,,Moderate
+OsMQTL_Chr09_1023,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr09,2.930,2.883,2.978,0.094,3,7,2,,Moderate
+OsMQTL_Chr09_1024,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr09,6.800,6.753,6.847,0.094,3,13,3,,Moderate
+OsMQTL_Chr09_1025,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr09,10.199,10.155,10.243,0.088,5,34,2,,High
+OsMQTL_Chr09_1026,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr09,14.883,14.839,14.927,0.088,2,14,12,,Low
+OsMQTL_Chr09_1027,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr09,21.754,21.682,21.827,0.144,3,8,23,OsNLP4; OsU11; SDK1; SDK11; SDRLK-46; SDRLP-2; SDRLP-7,Moderate
+OsMQTL_Chr10_1028,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr10,1.057,0.984,1.129,0.144,3,4,15,BBR,Moderate
+OsMQTL_Chr10_1029,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr10,9.152,9.105,9.199,0.094,3,9,5,,Moderate
+OsMQTL_Chr10_1030,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr10,15.458,15.386,15.530,0.144,3,3,19,OsTBP2.2,Moderate
+OsMQTL_Chr10_1031,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr10,18.546,18.484,18.609,0.125,3,28,16,,Moderate
+OsMQTL_Chr10_1032,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr10,20.529,20.467,20.592,0.125,4,6,12,Osgstu3; Osgstu4,High
+OsMQTL_Chr11_1033,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr11,5.197,5.160,5.235,0.075,5,18,9,SODX,High
+OsMQTL_Chr11_1034,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr11,14.106,14.065,14.148,0.083,4,11,8,,High
+OsMQTL_Chr11_1035,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr11,22.373,22.331,22.415,0.083,5,19,4,,High
+OsMQTL_Chr11_1036,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr11,25.627,25.592,25.661,0.069,5,126,10,OsNAAT6,High
+OsMQTL_Chr11_1037,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr11,28.023,27.992,28.053,0.061,9,345,4,OsPCBP,High
+OsMQTL_Chr12_1038,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr12,4.776,4.729,4.823,0.094,4,16,6,OsBRXL6,High
+OsMQTL_Chr12_1039,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr12,12.288,12.216,12.360,0.144,2,6,17,,Low
+OsMQTL_Chr12_1040,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr12,16.848,16.808,16.887,0.079,5,186,2,,High
+OsMQTL_Chr12_1041,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr12,21.250,21.206,21.294,0.088,4,11,13,OsVIL2,High
+OsMQTL_Chr12_1042,Rice bacterial blight disease resistance,Biotic Stress Resistance,Chr12,26.650,26.578,26.722,0.144,3,4,20,OsOASTL-A2; OsSpo11-4,Moderate
+OsMQTL_Chr02_1043,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr02,5.584,5.512,5.656,0.144,2,3,19,OsEBF2; OsRPT4,Low
+OsMQTL_Chr02_1044,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr02,17.665,17.576,17.753,0.177,2,2,7,,Low
+OsMQTL_Chr02_1045,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr02,19.949,19.861,20.037,0.177,2,3,19,BAS1; GRY79; LAS; OsE2F1; VQ8,Low
+OsMQTL_Chr02_1046,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr02,25.245,25.182,25.307,0.125,2,4,16,OsDEF7; OsGA2ox9,Low
+OsMQTL_Chr02_1047,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr02,33.994,33.906,34.083,0.177,2,5,27,OsPP2C27; OsSGO1; OsTMN11,Low
+OsMQTL_Chr03_1048,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr03,25.438,25.375,25.500,0.125,3,4,3,,Moderate
+OsMQTL_Chr05_1049,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr05,0.548,0.460,0.637,0.177,2,4,29,OsMT2b; OsRH17; OsRLCK176; RPA1c,Low
+OsMQTL_Chr05_1050,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr05,7.097,7.025,7.169,0.144,2,3,15,OsPYL; OsSWEET3a,Low
+OsMQTL_Chr05_1051,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr05,19.508,19.435,19.580,0.144,2,4,16,ARG1; CHIA1;175,Low
+OsMQTL_Chr08_1052,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr08,26.850,26.762,26.939,0.177,2,2,23,OsCERK1; OsCOL15; OsRBR1; WTG1,Low
+OsMQTL_Chr11_1053,Rice bacterial leaf streak disease resistance,Biotic Stress Resistance,Chr11,6.111,6.039,6.183,0.144,3,5,10,OsPK5,Moderate
+OsMQTL_Chr05_1054,Root biomass,Plant Architecture & Height,Chr05,14.933,14.861,15.006,0.144,3,4,10,OsWRKY45,Moderate
+OsMQTL_Chr02_1055,Root dry weight,Root & Nutrient Efficiency,Chr02,32.462,32.390,32.534,0.144,2,8,14,COP1; OsNIA1,Low
+OsMQTL_Chr06_1056,Root dry weight,Root & Nutrient Efficiency,Chr06,6.913,6.824,7.001,0.177,2,8,19,OsDHAR2; OsFRK3; OsPIN1a,Low
+OsMQTL_Chr06_1057,Root dry weight,Root & Nutrient Efficiency,Chr06,30.466,30.394,30.538,0.144,2,4,22,APIP5; FON1; Hsp90,Low
+OsMQTL_Chr07_1058,Root dry weight,Root & Nutrient Efficiency,Chr07,20.945,20.873,21.017,0.144,3,4,23,Gnk2RLK-4; OsRLCK233,Moderate
+OsMQTL_Chr07_1059,Root dry weight,Root & Nutrient Efficiency,Chr07,28.975,28.886,29.063,0.177,2,2,25,CYP714B1; OsNAC15; rth1,Low
+OsMQTL_Chr09_1060,Root dry weight,Root & Nutrient Efficiency,Chr09,17.755,17.683,17.828,0.144,3,6,16,OsGSTU17; OsZHD1,Moderate
+OsMQTL_Chr12_1061,Root dry weight,Root & Nutrient Efficiency,Chr12,21.127,21.064,21.189,0.125,4,4,2,,High
+OsMQTL_Chr06_1062,Root length,Root & Nutrient Efficiency,Chr06,17.364,17.291,17.436,0.144,3,7,8,MAK6; OsRSL3,Moderate
+OsMQTL_Chr03_1063,Root weight,Root & Nutrient Efficiency,Chr03,2.817,2.728,2.905,0.177,2,2,28,OsAP23; OsCDC48; OsPht1;1; OsPht1;12; OsPht1;2; Se14; TCD3,Low
+OsMQTL_Chr03_1064,Root weight,Root & Nutrient Efficiency,Chr03,15.963,15.874,16.051,0.177,2,2,14,OsHO2,Low
+OsMQTL_Chr01_1065,Salt tolerance,Abiotic Stress Tolerance,Chr01,13.002,12.946,13.058,0.112,2,7,1,,Low
+OsMQTL_Chr01_1066,Salt tolerance,Abiotic Stress Tolerance,Chr01,19.589,19.526,19.651,0.125,2,4,2,,Low
+OsMQTL_Chr01_1067,Salt tolerance,Abiotic Stress Tolerance,Chr01,32.476,32.420,32.532,0.112,3,9,13,COPT1; DRUS2; TCM1; TYDC,Moderate
+OsMQTL_Chr02_1068,Salt tolerance,Abiotic Stress Tolerance,Chr02,2.345,2.273,2.417,0.144,2,3,16,OsFLA2,Low
+OsMQTL_Chr02_1069,Salt tolerance,Abiotic Stress Tolerance,Chr02,8.625,8.562,8.687,0.125,2,6,11,RPBF,Low
+OsMQTL_Chr02_1070,Salt tolerance,Abiotic Stress Tolerance,Chr02,25.164,25.113,25.215,0.102,3,9,20,ARF8; OsDEF7; OsGA2ox9; OsPIP2;2; OsPSKR1; OsUBL5,Moderate
+OsMQTL_Chr02_1071,Salt tolerance,Abiotic Stress Tolerance,Chr02,34.626,34.554,34.698,0.144,2,4,18,BLS1; OsCCR1; OsPHO1;2; OsSEC24; STD1,Low
+OsMQTL_Chr03_1072,Salt tolerance,Abiotic Stress Tolerance,Chr03,6.062,6.015,6.109,0.094,3,8,8,DL; OsLG3b; OsPPR676,Moderate
+OsMQTL_Chr03_1073,Salt tolerance,Abiotic Stress Tolerance,Chr03,19.467,19.420,19.514,0.094,2,24,2,,Low
+OsMQTL_Chr03_1074,Salt tolerance,Abiotic Stress Tolerance,Chr03,26.246,26.190,26.302,0.112,2,6,19,CRL4; NH3; OsIRT1; OsIRT2; OsSWAP70A,Low
+OsMQTL_Chr03_1075,Salt tolerance,Abiotic Stress Tolerance,Chr03,33.969,33.913,34.025,0.112,2,6,18,Chl1; OsABA2,Low
+OsMQTL_Chr04_1076,Salt tolerance,Abiotic Stress Tolerance,Chr04,1.800,1.744,1.856,0.112,2,11,13,OsYUCCA7,Low
+OsMQTL_Chr04_1077,Salt tolerance,Abiotic Stress Tolerance,Chr04,6.101,6.039,6.164,0.125,2,10,3,,Low
+OsMQTL_Chr04_1078,Salt tolerance,Abiotic Stress Tolerance,Chr04,14.039,13.983,14.095,0.112,4,5,13,OsACOS12; OsSUS5,High
+OsMQTL_Chr04_1079,Salt tolerance,Abiotic Stress Tolerance,Chr04,21.550,21.478,21.622,0.144,2,4,11,OsRecQl4; OsZHD8,Low
+OsMQTL_Chr04_1080,Salt tolerance,Abiotic Stress Tolerance,Chr04,31.086,31.035,31.137,0.102,2,7,18,FC1; KS2; OsHyPRP16; OsZIP3,Low
+OsMQTL_Chr05_1081,Salt tolerance,Abiotic Stress Tolerance,Chr05,2.293,2.221,2.365,0.144,3,3,14,APG; OsMYB2P-1; OsY14a,Moderate
+OsMQTL_Chr05_1082,Salt tolerance,Abiotic Stress Tolerance,Chr05,5.926,5.863,5.988,0.125,2,5,10,JMJ703; OsACS3; OsDGAT,Low
+OsMQTL_Chr05_1083,Salt tolerance,Abiotic Stress Tolerance,Chr05,17.726,17.670,17.782,0.112,2,6,13,,Low
+OsMQTL_Chr05_1084,Salt tolerance,Abiotic Stress Tolerance,Chr05,21.963,21.900,22.025,0.125,2,7,13,OsAUX3; SBDCP2,Low
+OsMQTL_Chr06_1085,Salt tolerance,Abiotic Stress Tolerance,Chr06,1.393,1.321,1.465,0.144,2,5,25,OsBAG3; OsBBI1; OsDREB1C; OsFLZ18; OsSLK; RUPO,Low
+OsMQTL_Chr06_1086,Salt tolerance,Abiotic Stress Tolerance,Chr06,9.480,9.418,9.543,0.125,2,5,2,,Low
+OsMQTL_Chr06_1087,Salt tolerance,Abiotic Stress Tolerance,Chr06,27.055,26.992,27.117,0.125,2,5,9,HL6; OsHGGT; OsSPL10,Low
+OsMQTL_Chr07_1088,Salt tolerance,Abiotic Stress Tolerance,Chr07,15.142,15.080,15.205,0.125,2,6,2,,Low
+OsMQTL_Chr07_1089,Salt tolerance,Abiotic Stress Tolerance,Chr07,19.753,19.681,19.825,0.144,2,3,9,OsCDPK2,Low
+OsMQTL_Chr07_1090,Salt tolerance,Abiotic Stress Tolerance,Chr07,22.355,22.283,22.427,0.144,2,9,19,CP29; NYC4; OsMsr9; OsMST6; OsMYB7; OsVST2,Low
+OsMQTL_Chr07_1091,Salt tolerance,Abiotic Stress Tolerance,Chr07,26.736,26.680,26.792,0.112,2,6,16,,Low
+OsMQTL_Chr08_1092,Salt tolerance,Abiotic Stress Tolerance,Chr08,0.874,0.786,0.962,0.177,2,3,14,OsIQD14; OsSWN2; PSS1,Low
+OsMQTL_Chr08_1093,Salt tolerance,Abiotic Stress Tolerance,Chr08,9.055,8.983,9.128,0.144,3,3,14,Gm8; OsMYB36a,Moderate
+OsMQTL_Chr08_1094,Salt tolerance,Abiotic Stress Tolerance,Chr08,19.020,18.964,19.076,0.112,2,8,13,OsHIR1,Low
+OsMQTL_Chr08_1095,Salt tolerance,Abiotic Stress Tolerance,Chr08,26.196,26.133,26.258,0.125,3,6,16,rFKBP64; RL1,Moderate
+OsMQTL_Chr09_1096,Salt tolerance,Abiotic Stress Tolerance,Chr09,5.491,5.428,5.553,0.125,2,5,7,OsRPS2,Low
+OsMQTL_Chr09_1097,Salt tolerance,Abiotic Stress Tolerance,Chr09,11.504,11.432,11.577,0.144,2,7,10,OsD305; OsSIRK1,Low
+OsMQTL_Chr09_1098,Salt tolerance,Abiotic Stress Tolerance,Chr09,17.102,17.029,17.174,0.144,2,3,15,qRT9; SDRLK-65,Low
+OsMQTL_Chr09_1099,Salt tolerance,Abiotic Stress Tolerance,Chr09,20.929,20.866,20.991,0.125,2,5,18,BSR1; OsLon1; OsPDT1; OsPRR95; SGR,Low
+OsMQTL_Chr10_1100,Salt tolerance,Abiotic Stress Tolerance,Chr10,0.560,0.472,0.649,0.177,2,2,7,OsACE1,Low
+OsMQTL_Chr10_1101,Salt tolerance,Abiotic Stress Tolerance,Chr10,4.587,4.525,4.650,0.125,2,10,5,OsEE1,Low
+OsMQTL_Chr10_1102,Salt tolerance,Abiotic Stress Tolerance,Chr10,8.595,8.522,8.667,0.144,2,3,3,,Low
+OsMQTL_Chr10_1103,Salt tolerance,Abiotic Stress Tolerance,Chr10,18.290,18.218,18.362,0.144,2,6,20,OsBTF3; OsCKX3; OsDCL3b; OsPKS1,Low
+OsMQTL_Chr11_1104,Salt tolerance,Abiotic Stress Tolerance,Chr11,2.755,2.692,2.817,0.125,3,4,13,Cyclin-T1;3; OsCCT38,Moderate
+OsMQTL_Chr11_1105,Salt tolerance,Abiotic Stress Tolerance,Chr11,6.425,6.369,6.481,0.112,2,6,12,,Low
+OsMQTL_Chr11_1106,Salt tolerance,Abiotic Stress Tolerance,Chr11,18.078,18.015,18.140,0.125,2,5,8,OsBAG6,Low
+OsMQTL_Chr11_1107,Salt tolerance,Abiotic Stress Tolerance,Chr11,21.881,21.818,21.943,0.125,3,5,14,Pb1,Moderate
+OsMQTL_Chr11_1108,Salt tolerance,Abiotic Stress Tolerance,Chr11,26.040,25.989,26.091,0.102,3,10,5,,Moderate
+OsMQTL_Chr12_1109,Salt tolerance,Abiotic Stress Tolerance,Chr12,1.013,0.925,1.102,0.177,2,3,22,OsSCR; OsSNF7.4,Low
+OsMQTL_Chr12_1110,Salt tolerance,Abiotic Stress Tolerance,Chr12,7.364,7.292,7.436,0.144,2,3,14,OsZIP-1a,Low
+OsMQTL_Chr12_1111,Salt tolerance,Abiotic Stress Tolerance,Chr12,21.968,21.880,22.057,0.177,2,2,6,LDMAR,Low
+OsMQTL_Chr12_1112,Salt tolerance,Abiotic Stress Tolerance,Chr12,26.549,26.477,26.621,0.144,2,4,14,OsSpo11-4; OsYABBY6,Low
+OsMQTL_Chr01_1113,Secondary branch number,Agronomic & Physiological,Chr01,2.089,2.017,2.161,0.144,2,4,23,,Low
+OsMQTL_Chr01_1114,Secondary branch number,Agronomic & Physiological,Chr01,4.886,4.823,4.948,0.125,3,12,11,GW5L; SNAC3,Moderate
+OsMQTL_Chr01_1115,Secondary branch number,Agronomic & Physiological,Chr01,10.377,10.315,10.440,0.125,2,6,9,OsIAA4,Low
+OsMQTL_Chr01_1116,Secondary branch number,Agronomic & Physiological,Chr01,23.286,23.230,23.342,0.112,2,5,15,,Low
+OsMQTL_Chr01_1117,Secondary branch number,Agronomic & Physiological,Chr01,32.707,32.651,32.763,0.112,2,10,16,,Low
+OsMQTL_Chr02_1118,Secondary branch number,Agronomic & Physiological,Chr02,4.387,4.314,4.459,0.144,3,5,22,,Moderate
+OsMQTL_Chr02_1119,Secondary branch number,Agronomic & Physiological,Chr02,17.278,17.206,17.350,0.144,2,10,11,OsRALyase,Low
+OsMQTL_Chr02_1120,Secondary branch number,Agronomic & Physiological,Chr02,24.748,24.660,24.837,0.177,2,2,25,hbd2; HWH1; OsAMT1;2; OsAMT1;3; OsCER1,Low
+OsMQTL_Chr02_1121,Secondary branch number,Agronomic & Physiological,Chr02,33.222,33.150,33.294,0.144,2,5,16,DES4; OsEREBP1; OsLKR,Low
+OsMQTL_Chr03_1122,Secondary branch number,Agronomic & Physiological,Chr03,11.110,11.038,11.182,0.144,2,4,19,,Low
+OsMQTL_Chr03_1123,Secondary branch number,Agronomic & Physiological,Chr03,25.864,25.776,25.953,0.177,2,3,17,OsTUB8,Low
+OsMQTL_Chr03_1124,Secondary branch number,Agronomic & Physiological,Chr03,34.651,34.589,34.714,0.125,3,4,25,OsBSK4; OsDEX1; OspTAC2,Moderate
+OsMQTL_Chr04_1125,Secondary branch number,Agronomic & Physiological,Chr04,2.908,2.845,2.970,0.125,3,5,5,,Moderate
+OsMQTL_Chr04_1126,Secondary branch number,Agronomic & Physiological,Chr04,11.465,11.393,11.537,0.144,3,3,10,,Moderate
+OsMQTL_Chr04_1127,Secondary branch number,Agronomic & Physiological,Chr04,20.917,20.861,20.973,0.112,4,5,16,Asr4; OsFBN5,High
+OsMQTL_Chr04_1128,Secondary branch number,Agronomic & Physiological,Chr04,31.478,31.422,31.533,0.112,4,7,16,Ctb1; GSD1; ONAC083; OsABCC1; OsFLS2,High
+OsMQTL_Chr06_1129,Secondary branch number,Agronomic & Physiological,Chr06,3.183,3.094,3.271,0.177,2,2,24,OsMADS5; OsZAS2,Low
+OsMQTL_Chr06_1130,Secondary branch number,Agronomic & Physiological,Chr06,5.644,5.556,5.733,0.177,2,2,22,LYP6; ORF1; ORF11; ORF3; ORF5; ORF9; OsAREB8,Low
+OsMQTL_Chr06_1131,Secondary branch number,Agronomic & Physiological,Chr06,23.541,23.452,23.629,0.177,2,2,13,OsIAA23; OsPNH1; sped1-D; WSL1,Low
+OsMQTL_Chr07_1132,Secondary branch number,Agronomic & Physiological,Chr07,4.709,4.621,4.798,0.177,2,2,18,MMSDH; OsD-LDH2; OsPHF1; OsRZ2,Low
+OsMQTL_Chr07_1133,Secondary branch number,Agronomic & Physiological,Chr07,22.045,21.956,22.133,0.177,2,2,25,eIF4G; OsCSLF3; SDRLK-41,Low
+OsMQTL_Chr08_1134,Secondary branch number,Agronomic & Physiological,Chr08,1.743,1.670,1.815,0.144,2,3,19,CYP703A3; OsLSD3; YK704,Low
+OsMQTL_Chr08_1135,Secondary branch number,Agronomic & Physiological,Chr08,7.592,7.519,7.664,0.144,2,3,13,OsARE1; OsOSC12; ZL16,Low
+OsMQTL_Chr09_1136,Secondary branch number,Agronomic & Physiological,Chr09,1.364,1.276,1.452,0.177,2,2,6,MADS78,Low
+OsMQTL_Chr09_1137,Secondary branch number,Agronomic & Physiological,Chr09,18.456,18.367,18.544,0.177,2,2,32,OsWRKY80; RA8,Low
+OsMQTL_Chr10_1138,Secondary branch number,Agronomic & Physiological,Chr10,4.451,4.363,4.540,0.177,2,2,4,,Low
+OsMQTL_Chr10_1139,Secondary branch number,Agronomic & Physiological,Chr10,17.071,17.009,17.134,0.125,3,11,16,Ehd1; FLO7; OsWSL3,Moderate
+OsMQTL_Chr11_1140,Secondary branch number,Agronomic & Physiological,Chr11,22.773,22.711,22.836,0.125,3,6,7,,Moderate
+OsMQTL_Chr11_1141,Secondary branch number,Agronomic & Physiological,Chr11,28.502,28.414,28.591,0.177,2,2,13,EDT1,Low
+OsMQTL_Chr03_1142,Seed length,Agronomic & Physiological,Chr03,14.441,14.353,14.530,0.177,2,2,21,OsLTPL36; OsNPSN12,Low
+OsMQTL_Chr03_1143,Seed length,Agronomic & Physiological,Chr03,16.480,16.408,16.552,0.144,3,10,8,OsJAZ6,Moderate
+OsMQTL_Chr01_1144,Seed set percent,Grain & Panicle Yield,Chr01,3.527,3.455,3.599,0.144,2,3,22,FIB; HEIP1; OsRA2,Low
+OsMQTL_Chr01_1145,Seed set percent,Grain & Panicle Yield,Chr01,14.600,14.528,14.673,0.144,2,3,10,,Low
+OsMQTL_Chr01_1146,Seed set percent,Grain & Panicle Yield,Chr01,24.846,24.757,24.934,0.177,2,4,27,OsCDase; OsCUGT1,Low
+OsMQTL_Chr01_1147,Seed set percent,Grain & Panicle Yield,Chr01,32.030,31.958,32.102,0.144,2,3,27,OsGL2,Low
+OsMQTL_Chr01_1148,Seed set percent,Grain & Panicle Yield,Chr01,40.458,40.386,40.530,0.144,3,3,18,LC4; OHK2,Moderate
+OsMQTL_Chr02_1149,Seed set percent,Grain & Panicle Yield,Chr02,3.155,3.083,3.227,0.144,3,3,34,OsCBSSIS1; OsHAC4,Moderate
+OsMQTL_Chr02_1150,Seed set percent,Grain & Panicle Yield,Chr02,9.116,9.027,9.204,0.177,2,2,9,EP3; OsUBC5b,Low
+OsMQTL_Chr02_1151,Seed set percent,Grain & Panicle Yield,Chr02,17.772,17.684,17.861,0.177,2,2,6,,Low
+OsMQTL_Chr02_1152,Seed set percent,Grain & Panicle Yield,Chr02,23.225,23.136,23.313,0.177,2,4,18,LSSR1,Low
+OsMQTL_Chr02_1153,Seed set percent,Grain & Panicle Yield,Chr02,28.192,28.120,28.264,0.144,3,3,16,,Moderate
+OsMQTL_Chr03_1154,Seed set percent,Grain & Panicle Yield,Chr03,5.496,5.424,5.568,0.144,3,4,18,HTD2; SPL35,Moderate
+OsMQTL_Chr03_1155,Seed set percent,Grain & Panicle Yield,Chr03,16.588,16.525,16.650,0.125,2,18,8,OsSPX5,Low
+OsMQTL_Chr03_1156,Seed set percent,Grain & Panicle Yield,Chr03,21.486,21.413,21.558,0.144,3,3,15,OsDCL2a; OsUMP1,Moderate
+OsMQTL_Chr03_1157,Seed set percent,Grain & Panicle Yield,Chr03,26.571,26.498,26.643,0.144,2,3,14,OSH10; OsXYN1,Low
+OsMQTL_Chr04_1158,Seed set percent,Grain & Panicle Yield,Chr04,11.595,11.532,11.657,0.125,4,4,4,,High
+OsMQTL_Chr04_1159,Seed set percent,Grain & Panicle Yield,Chr04,16.885,16.822,16.947,0.125,2,4,6,,Low
+OsMQTL_Chr04_1160,Seed set percent,Grain & Panicle Yield,Chr04,22.506,22.418,22.594,0.177,2,2,26,OsCRY1b; RH3.2A; ZEP1,Low
+OsMQTL_Chr04_1161,Seed set percent,Grain & Panicle Yield,Chr04,30.596,30.534,30.659,0.125,4,4,11,OsLig4,High
+OsMQTL_Chr05_1162,Seed set percent,Grain & Panicle Yield,Chr05,3.353,3.265,3.442,0.177,2,2,18,Chalk5; GS5,Low
+OsMQTL_Chr05_1163,Seed set percent,Grain & Panicle Yield,Chr05,15.260,15.188,15.332,0.144,3,3,7,PG5b,Moderate
+OsMQTL_Chr05_1164,Seed set percent,Grain & Panicle Yield,Chr05,17.229,17.140,17.317,0.177,2,6,14,,Low
+OsMQTL_Chr05_1165,Seed set percent,Grain & Panicle Yield,Chr05,26.080,25.992,26.169,0.177,2,2,28,OsHXK5; OsIAA18,Low
+OsMQTL_Chr06_1166,Seed set percent,Grain & Panicle Yield,Chr06,3.756,3.684,3.828,0.144,3,5,15,OsSrx,Moderate
+OsMQTL_Chr06_1167,Seed set percent,Grain & Panicle Yield,Chr06,11.277,11.221,11.332,0.112,4,5,8,OsHrd1,High
+OsMQTL_Chr06_1168,Seed set percent,Grain & Panicle Yield,Chr06,17.160,17.072,17.249,0.177,2,2,11,OsPHO1;3; OsPK10,Low
+OsMQTL_Chr06_1169,Seed set percent,Grain & Panicle Yield,Chr06,22.014,21.958,22.070,0.112,5,13,8,OsKOS1; OsKOS2; OsKOS4,High
+OsMQTL_Chr06_1170,Seed set percent,Grain & Panicle Yield,Chr06,27.000,26.938,27.063,0.125,4,7,11,HL6; Os4CL4,High
+OsMQTL_Chr07_1171,Seed set percent,Grain & Panicle Yield,Chr07,1.040,0.952,1.128,0.177,2,2,33,,Low
+OsMQTL_Chr07_1172,Seed set percent,Grain & Panicle Yield,Chr07,9.700,9.644,9.756,0.112,2,6,1,,Low
+OsMQTL_Chr07_1173,Seed set percent,Grain & Panicle Yield,Chr07,20.523,20.451,20.596,0.144,2,13,7,,Low
+OsMQTL_Chr07_1174,Seed set percent,Grain & Panicle Yield,Chr07,25.274,25.202,25.346,0.144,2,3,24,OsPAA2; PSD; qSOR1,Low
+OsMQTL_Chr08_1175,Seed set percent,Grain & Panicle Yield,Chr08,7.108,7.019,7.196,0.177,2,2,2,,Low
+OsMQTL_Chr08_1176,Seed set percent,Grain & Panicle Yield,Chr08,15.539,15.467,15.611,0.144,2,3,10,HDA705; OsRLCK251,Low
+OsMQTL_Chr08_1177,Seed set percent,Grain & Panicle Yield,Chr08,19.754,19.666,19.843,0.177,2,2,26,OsSTL2,Low
+OsMQTL_Chr09_1178,Seed set percent,Grain & Panicle Yield,Chr09,2.337,2.249,2.426,0.177,2,2,14,,Low
+OsMQTL_Chr09_1179,Seed set percent,Grain & Panicle Yield,Chr09,10.426,10.354,10.498,0.144,3,3,7,,Moderate
+OsMQTL_Chr10_1180,Seed set percent,Grain & Panicle Yield,Chr10,9.480,9.418,9.543,0.125,4,4,3,,High
+OsMQTL_Chr10_1181,Seed set percent,Grain & Panicle Yield,Chr10,12.720,12.631,12.808,0.177,2,2,4,,Low
+OsMQTL_Chr10_1182,Seed set percent,Grain & Panicle Yield,Chr10,16.831,16.759,16.903,0.144,3,6,14,DEL1,Moderate
+OsMQTL_Chr11_1183,Seed set percent,Grain & Panicle Yield,Chr11,4.277,4.189,4.365,0.177,2,5,12,OsAsp1; OsNAC5; OsSWI3C,Low
+OsMQTL_Chr11_1184,Seed set percent,Grain & Panicle Yield,Chr11,13.469,13.380,13.557,0.177,2,2,5,,Low
+OsMQTL_Chr11_1185,Seed set percent,Grain & Panicle Yield,Chr11,17.865,17.793,17.937,0.144,3,3,6,,Moderate
+OsMQTL_Chr11_1186,Seed set percent,Grain & Panicle Yield,Chr11,23.315,23.243,23.387,0.144,2,3,12,OsACX2,Low
+OsMQTL_Chr11_1187,Seed set percent,Grain & Panicle Yield,Chr11,27.325,27.252,27.397,0.144,3,6,12,,Moderate
+OsMQTL_Chr12_1188,Seed set percent,Grain & Panicle Yield,Chr12,4.043,3.971,4.116,0.144,3,3,17,SRT702,Moderate
+OsMQTL_Chr12_1189,Seed set percent,Grain & Panicle Yield,Chr12,15.845,15.783,15.908,0.125,2,4,8,,Low
+OsMQTL_Chr12_1190,Seed set percent,Grain & Panicle Yield,Chr12,24.460,24.387,24.532,0.144,2,3,8,GL12; SAPK9,Low
+OsMQTL_Chr07_1191,Seed width,Agronomic & Physiological,Chr07,21.718,21.630,21.807,0.177,2,2,20,,Low
+OsMQTL_Chr07_1192,Seed width,Agronomic & Physiological,Chr07,24.241,24.169,24.313,0.144,3,3,18,FH5; OsWRKY88,Moderate
+OsMQTL_Chr06_1193,Setback viscosity,Agronomic & Physiological,Chr06,1.742,1.670,1.814,0.144,3,6,20,OsADC1; OsRAD1; OsSWN1; OsTK; Wx; YGL18,Moderate
+OsMQTL_Chr01_1194,Shoot dry weight,Plant Architecture & Height,Chr01,2.780,2.708,2.852,0.144,3,4,33,,Moderate
+OsMQTL_Chr01_1195,Shoot dry weight,Plant Architecture & Height,Chr01,32.499,32.410,32.587,0.177,2,4,22,COPT1; DRUS2; TCM1; TYDC; XB24,Low
+OsMQTL_Chr02_1196,Shoot dry weight,Plant Architecture & Height,Chr02,7.624,7.552,7.696,0.144,2,3,18,FUWA,Low
+OsMQTL_Chr02_1197,Shoot dry weight,Plant Architecture & Height,Chr02,19.493,19.405,19.582,0.177,2,2,16,OsNIN3; OsPARP3; OsPDR2; RCN2,Low
+OsMQTL_Chr04_1198,Shoot dry weight,Plant Architecture & Height,Chr04,22.046,21.974,22.118,0.144,3,6,18,OsRR1,Moderate
+OsMQTL_Chr05_1199,Shoot dry weight,Plant Architecture & Height,Chr05,3.367,3.295,3.440,0.144,2,3,16,Chalk5; GS5,Low
+OsMQTL_Chr06_1200,Shoot dry weight,Plant Architecture & Height,Chr06,17.675,17.603,17.748,0.144,3,10,5,,Moderate
+OsMQTL_Chr09_1201,Shoot dry weight,Plant Architecture & Height,Chr09,4.670,4.598,4.742,0.144,2,3,3,,Low
+OsMQTL_Chr11_1202,Shoot dry weight,Plant Architecture & Height,Chr11,23.829,23.757,23.901,0.144,3,12,4,KRP3,Moderate
+OsMQTL_Chr01_1203,Shoot fresh weight,Plant Architecture & Height,Chr01,2.289,2.201,2.378,0.177,2,2,24,OsPTR7; OsRAV2; OsSKD1; OsSQD2,Low
+OsMQTL_Chr01_1204,Shoot fresh weight,Plant Architecture & Height,Chr01,23.528,23.455,23.600,0.144,2,3,13,OsCBL5; RUGT-5,Low
+OsMQTL_Chr01_1205,Shoot fresh weight,Plant Architecture & Height,Chr01,42.515,42.443,42.587,0.144,2,3,19,Asr6; YGL8,Low
+OsMQTL_Chr02_1206,Shoot fresh weight,Plant Architecture & Height,Chr02,4.554,4.482,4.626,0.144,3,4,17,LEPTO1; OsWRKY71,Moderate
+OsMQTL_Chr02_1207,Shoot fresh weight,Plant Architecture & Height,Chr02,23.323,23.235,23.412,0.177,2,2,14,,Low
+OsMQTL_Chr02_1208,Shoot fresh weight,Plant Architecture & Height,Chr02,26.222,26.150,26.294,0.144,3,7,16,CTD2; OsCYCP4;2; OsGDH3; OsOr; OsYSL15; OsYSL2,Moderate
+OsMQTL_Chr04_1209,Shoot fresh weight,Plant Architecture & Height,Chr04,26.303,26.231,26.375,0.144,3,8,24,OsABAR1; OsClpP2; OsTCP10; OsYSL12; OsYSL13; RASI,Moderate
+OsMQTL_Chr05_1210,Shoot fresh weight,Plant Architecture & Height,Chr05,3.323,3.251,3.395,0.144,3,9,17,Chalk5; Imp3,Moderate
+OsMQTL_Chr05_1211,Shoot fresh weight,Plant Architecture & Height,Chr05,16.026,15.938,16.114,0.177,2,4,8,,Low
+OsMQTL_Chr06_1212,Shoot fresh weight,Plant Architecture & Height,Chr06,1.087,1.015,1.159,0.144,2,4,22,,Low
+OsMQTL_Chr06_1213,Shoot fresh weight,Plant Architecture & Height,Chr06,10.049,9.960,10.137,0.177,2,10,10,,Low
+OsMQTL_Chr06_1214,Shoot fresh weight,Plant Architecture & Height,Chr06,22.056,21.967,22.144,0.177,2,2,16,D35; OsHDA706; OsKOS1; OsKOS2; OsKOS4,Low
+OsMQTL_Chr09_1215,Shoot fresh weight,Plant Architecture & Height,Chr09,19.233,19.161,19.305,0.144,3,3,25,SKIN1,Moderate
+OsMQTL_Chr11_1216,Shoot fresh weight,Plant Architecture & Height,Chr11,16.527,16.465,16.590,0.125,3,6,2,,Moderate
+OsMQTL_Chr11_1217,Shoot fresh weight,Plant Architecture & Height,Chr11,22.804,22.716,22.892,0.177,2,15,11,,Low
+OsMQTL_Chr11_1218,Shoot fresh weight,Plant Architecture & Height,Chr11,26.792,26.720,26.865,0.144,3,3,8,,Moderate
+OsMQTL_Chr12_1219,Shoot fresh weight,Plant Architecture & Height,Chr12,1.718,1.630,1.807,0.177,2,4,33,OsCBP; OsCPK26; OsPIN1d,Low
+OsMQTL_Chr12_1220,Shoot fresh weight,Plant Architecture & Height,Chr12,19.476,19.387,19.564,0.177,2,3,19,OsATG10b; OsbHLH133; RIF4,Low
+OsMQTL_Chr12_1221,Shoot fresh weight,Plant Architecture & Height,Chr12,23.142,23.054,23.231,0.177,2,3,26,TCD11,Low
+OsMQTL_Chr01_1222,Shoot length,Plant Architecture & Height,Chr01,2.567,2.494,2.639,0.144,2,3,18,IWS1; TPI,Low
+OsMQTL_Chr01_1223,Shoot length,Plant Architecture & Height,Chr01,11.273,11.200,11.345,0.144,2,4,14,OsCCC2,Low
+OsMQTL_Chr01_1224,Shoot length,Plant Architecture & Height,Chr01,33.731,33.675,33.787,0.112,4,5,15,AP37; Hwi2,High
+OsMQTL_Chr01_1225,Shoot length,Plant Architecture & Height,Chr01,39.833,39.771,39.896,0.125,4,8,26,OsTRX2,High
+OsMQTL_Chr02_1226,Shoot length,Plant Architecture & Height,Chr02,2.548,2.460,2.637,0.177,2,2,17,OseIF4A; OsSF3B1,Low
+OsMQTL_Chr02_1227,Shoot length,Plant Architecture & Height,Chr02,8.307,8.218,8.395,0.177,2,2,19,OsKAT3,Low
+OsMQTL_Chr02_1228,Shoot length,Plant Architecture & Height,Chr02,17.676,17.588,17.765,0.177,2,2,6,,Low
+OsMQTL_Chr02_1229,Shoot length,Plant Architecture & Height,Chr02,27.232,27.143,27.320,0.177,2,6,22,MAIF1; OsDhn1; SID1,Low
+OsMQTL_Chr05_1230,Shoot length,Plant Architecture & Height,Chr05,14.269,14.197,14.341,0.144,2,4,7,SPL40,Low
+OsMQTL_Chr06_1231,Shoot length,Plant Architecture & Height,Chr06,6.768,6.696,6.840,0.144,2,3,22,ALK; HAZ1; ROX3,Low
+OsMQTL_Chr06_1232,Shoot length,Plant Architecture & Height,Chr06,22.001,21.939,22.064,0.125,2,9,11,OsKOS1; OsKOS2; OsKOS4,Low
+OsMQTL_Chr07_1233,Shoot length,Plant Architecture & Height,Chr07,14.908,14.820,14.996,0.177,2,2,6,,Low
+OsMQTL_Chr07_1234,Shoot length,Plant Architecture & Height,Chr07,27.449,27.377,27.521,0.144,2,3,13,,Low
+OsMQTL_Chr08_1235,Shoot length,Plant Architecture & Height,Chr08,2.321,2.233,2.410,0.177,2,2,15,Hd18; OsGT14;1; OsVST1; TDC1; TDC3,Low
+OsMQTL_Chr08_1236,Shoot length,Plant Architecture & Height,Chr08,10.788,10.699,10.876,0.177,2,2,9,OsSDF2-1,Low
+OsMQTL_Chr08_1237,Shoot length,Plant Architecture & Height,Chr08,16.621,16.549,16.693,0.144,3,4,12,OsSARD1,Moderate
+OsMQTL_Chr11_1238,Shoot length,Plant Architecture & Height,Chr11,7.940,7.851,8.028,0.177,2,2,17,TID1,Low
+OsMQTL_Chr11_1239,Shoot length,Plant Architecture & Height,Chr11,22.023,21.934,22.111,0.177,2,2,13,OsC6; OsEPFL7,Low
+OsMQTL_Chr12_1240,Shoot length,Plant Architecture & Height,Chr12,5.193,5.104,5.281,0.177,2,3,9,,Low
+OsMQTL_Chr12_1241,Shoot length,Plant Architecture & Height,Chr12,11.055,10.967,11.144,0.177,2,7,9,,Low
+OsMQTL_Chr12_1242,Shoot length,Plant Architecture & Height,Chr12,13.388,13.333,13.444,0.112,3,39,6,,Moderate
+OsMQTL_Chr12_1243,Shoot length,Plant Architecture & Height,Chr12,21.863,21.791,21.935,0.144,2,3,5,,Low
+OsMQTL_Chr01_1244,Sodium concentration,Agronomic & Physiological,Chr01,15.664,15.592,15.736,0.144,2,3,3,,Low
+OsMQTL_Chr01_1245,Sodium concentration,Agronomic & Physiological,Chr01,23.836,23.764,23.908,0.144,2,6,24,,Low
+OsMQTL_Chr02_1246,Sodium concentration,Agronomic & Physiological,Chr02,5.901,5.812,5.989,0.177,2,6,18,CYP734A2,Low
+OsMQTL_Chr02_1247,Sodium concentration,Agronomic & Physiological,Chr02,23.239,23.167,23.311,0.144,2,3,14,,Low
+OsMQTL_Chr06_1248,Sodium concentration,Agronomic & Physiological,Chr06,28.445,28.373,28.518,0.144,2,3,27,CCD1; HSA32,Low
+OsMQTL_Chr09_1249,Sodium concentration,Agronomic & Physiological,Chr09,6.605,6.533,6.677,0.144,3,5,2,,Moderate
+OsMQTL_Chr09_1250,Sodium concentration,Agronomic & Physiological,Chr09,13.440,13.351,13.528,0.177,2,4,3,,Low
+OsMQTL_Chr10_1251,Sodium concentration,Agronomic & Physiological,Chr10,14.424,14.352,14.496,0.144,3,4,16,OsCCR4a; OsRAM2L; OsS40-3,Moderate
+OsMQTL_Chr01_1252,Sodium to potassium content ratio,Root & Nutrient Efficiency,Chr01,11.264,11.176,11.353,0.177,2,2,17,OsCCC2,Low
+OsMQTL_Chr01_1253,Sodium to potassium content ratio,Root & Nutrient Efficiency,Chr01,13.190,13.117,13.262,0.144,2,11,8,,Low
+OsMQTL_Chr03_1254,Sodium to potassium content ratio,Root & Nutrient Efficiency,Chr03,2.452,2.363,2.540,0.177,2,2,28,LPL2; MEICA1; OsGATA10; OsMRP5; OsSDD1,Low
+OsMQTL_Chr03_1255,Sodium to potassium content ratio,Root & Nutrient Efficiency,Chr03,21.928,21.840,22.017,0.177,2,2,9,LHCB,Low
+OsMQTL_Chr10_1256,Spikelet fertility,Grain & Panicle Yield,Chr10,19.232,19.159,19.304,0.144,2,3,18,OsGluTR,Low
+OsMQTL_Chr01_1257,Spikelet number,Grain & Panicle Yield,Chr01,3.069,3.029,3.108,0.079,5,21,22,alpha2,High
+OsMQTL_Chr01_1258,Spikelet number,Grain & Panicle Yield,Chr01,11.608,11.561,11.655,0.094,4,9,8,,High
+OsMQTL_Chr01_1259,Spikelet number,Grain & Panicle Yield,Chr01,22.196,22.151,22.240,0.088,5,9,7,OsSCD1; Rb1,High
+OsMQTL_Chr01_1260,Spikelet number,Grain & Panicle Yield,Chr01,32.521,32.465,32.577,0.112,4,9,14,COPT1; TCM1; TYDC; XB24,High
+OsMQTL_Chr01_1261,Spikelet number,Grain & Panicle Yield,Chr01,37.918,37.876,37.959,0.083,7,35,7,OsdNK2; OsMYB22,High
+OsMQTL_Chr02_1262,Spikelet number,Grain & Panicle Yield,Chr02,2.917,2.866,2.968,0.102,3,8,18,LC2; OsRBCS1; YL1,Moderate
+OsMQTL_Chr02_1263,Spikelet number,Grain & Panicle Yield,Chr02,9.673,9.629,9.718,0.088,4,38,7,,High
+OsMQTL_Chr02_1264,Spikelet number,Grain & Panicle Yield,Chr02,19.193,19.149,19.237,0.088,4,15,9,,High
+OsMQTL_Chr02_1265,Spikelet number,Grain & Panicle Yield,Chr02,26.734,26.694,26.773,0.079,6,13,8,OsTPP1,High
+OsMQTL_Chr02_1266,Spikelet number,Grain & Panicle Yield,Chr02,32.488,32.444,32.532,0.088,3,72,11,COP1; OsNIA1,Moderate
+OsMQTL_Chr03_1267,Spikelet number,Grain & Panicle Yield,Chr03,4.083,4.011,4.156,0.144,3,3,27,BG1; OsTTLL12,Moderate
+OsMQTL_Chr03_1268,Spikelet number,Grain & Panicle Yield,Chr03,14.437,14.381,14.493,0.112,4,6,14,OsLTPL36,High
+OsMQTL_Chr03_1269,Spikelet number,Grain & Panicle Yield,Chr03,23.820,23.748,23.892,0.144,3,4,17,OsSEC3A,Moderate
+OsMQTL_Chr03_1270,Spikelet number,Grain & Panicle Yield,Chr03,29.385,29.297,29.473,0.177,2,2,21,OsDDM1b; OsGRAS19; OsRpl6-1,Low
+OsMQTL_Chr03_1271,Spikelet number,Grain & Panicle Yield,Chr03,33.771,33.708,33.833,0.125,3,5,25,OsSMT1-2,Moderate
+OsMQTL_Chr04_1272,Spikelet number,Grain & Panicle Yield,Chr04,3.638,3.591,3.685,0.094,6,9,7,,High
+OsMQTL_Chr04_1273,Spikelet number,Grain & Panicle Yield,Chr04,10.068,9.980,10.156,0.177,2,2,7,,Low
+OsMQTL_Chr04_1274,Spikelet number,Grain & Panicle Yield,Chr04,18.408,18.352,18.464,0.112,4,6,12,EIF3H; OsPLS4,High
+OsMQTL_Chr04_1275,Spikelet number,Grain & Panicle Yield,Chr04,23.928,23.866,23.991,0.125,4,6,19,BET1; CRC1,High
+OsMQTL_Chr04_1276,Spikelet number,Grain & Panicle Yield,Chr04,31.251,31.204,31.299,0.094,5,12,18,NAL1; OsAGO2,High
+OsMQTL_Chr05_1277,Spikelet number,Grain & Panicle Yield,Chr05,2.664,2.592,2.736,0.144,2,3,22,OsVIL4; PTB1,Low
+OsMQTL_Chr05_1278,Spikelet number,Grain & Panicle Yield,Chr05,6.933,6.871,6.996,0.125,3,5,12,OsCYP51G3,Moderate
+OsMQTL_Chr05_1279,Spikelet number,Grain & Panicle Yield,Chr05,17.263,17.190,17.335,0.144,3,3,12,,Moderate
+OsMQTL_Chr05_1280,Spikelet number,Grain & Panicle Yield,Chr05,23.647,23.559,23.736,0.177,2,2,22,EUI1; OsSNAT1; OsSTN8; PILS6b,Low
+OsMQTL_Chr05_1281,Spikelet number,Grain & Panicle Yield,Chr05,27.885,27.829,27.941,0.112,4,8,18,OsGA2ox8; OsTMF,High
+OsMQTL_Chr06_1282,Spikelet number,Grain & Panicle Yield,Chr06,2.504,2.432,2.577,0.144,3,4,38,Orysa;NAP1;1; OsMKK1,Moderate
+OsMQTL_Chr06_1283,Spikelet number,Grain & Panicle Yield,Chr06,8.062,7.990,8.134,0.144,3,3,10,OsSPLAYED,Moderate
+OsMQTL_Chr06_1284,Spikelet number,Grain & Panicle Yield,Chr06,13.820,13.748,13.892,0.144,3,3,7,OsCUC1; OsNAAT4,Moderate
+OsMQTL_Chr06_1285,Spikelet number,Grain & Panicle Yield,Chr06,17.682,17.609,17.754,0.144,2,3,5,,Low
+OsMQTL_Chr06_1286,Spikelet number,Grain & Panicle Yield,Chr06,24.605,24.549,24.661,0.112,4,11,6,OsbZIP49; OsFTIP1,High
+OsMQTL_Chr07_1287,Spikelet number,Grain & Panicle Yield,Chr07,3.483,3.432,3.534,0.102,5,6,14,HDA704; OsAAO; OsSYP131a; WAF1,High
+OsMQTL_Chr07_1288,Spikelet number,Grain & Panicle Yield,Chr07,16.108,16.045,16.170,0.125,4,5,1,OsWRKY115,High
+OsMQTL_Chr07_1289,Spikelet number,Grain & Panicle Yield,Chr07,19.217,19.154,19.279,0.125,3,7,8,NY1; OsPP95,Moderate
+OsMQTL_Chr07_1290,Spikelet number,Grain & Panicle Yield,Chr07,22.233,22.192,22.275,0.083,5,23,9,OsENT2; OSRIP18,High
+OsMQTL_Chr07_1291,Spikelet number,Grain & Panicle Yield,Chr07,26.740,26.678,26.803,0.125,3,5,19,,Moderate
+OsMQTL_Chr08_1292,Spikelet number,Grain & Panicle Yield,Chr08,1.777,1.733,1.821,0.088,5,9,8,CYP703A3,High
+OsMQTL_Chr08_1293,Spikelet number,Grain & Panicle Yield,Chr08,5.068,4.996,5.140,0.144,3,3,6,OsGPT; Roc1,Moderate
+OsMQTL_Chr08_1294,Spikelet number,Grain & Panicle Yield,Chr08,9.214,9.158,9.270,0.112,3,8,6,OsSMAX1,Moderate
+OsMQTL_Chr08_1295,Spikelet number,Grain & Panicle Yield,Chr08,17.663,17.615,17.710,0.094,4,8,15,OsRR8,High
+OsMQTL_Chr08_1296,Spikelet number,Grain & Panicle Yield,Chr08,25.686,25.630,25.742,0.112,3,8,18,OsMAP; SKIN2; ZOS8-11,Moderate
+OsMQTL_Chr09_1297,Spikelet number,Grain & Panicle Yield,Chr09,10.543,10.481,10.606,0.125,3,5,6,,Moderate
+OsMQTL_Chr09_1298,Spikelet number,Grain & Panicle Yield,Chr09,17.318,17.267,17.369,0.102,4,10,21,OsCYO1; OsEATB; SG1,High
+OsMQTL_Chr09_1299,Spikelet number,Grain & Panicle Yield,Chr09,22.138,22.065,22.210,0.144,3,3,22,CDS1; OsCYBDOMG1,Moderate
+OsMQTL_Chr10_1300,Spikelet number,Grain & Panicle Yield,Chr10,3.150,3.078,3.222,0.144,3,3,5,,Moderate
+OsMQTL_Chr10_1301,Spikelet number,Grain & Panicle Yield,Chr10,7.982,7.910,8.054,0.144,2,3,5,,Low
+OsMQTL_Chr10_1302,Spikelet number,Grain & Panicle Yield,Chr10,13.222,13.159,13.284,0.125,4,4,10,,High
+OsMQTL_Chr11_1303,Spikelet number,Grain & Panicle Yield,Chr11,4.362,4.311,4.413,0.102,3,13,9,OsGH3.12,Moderate
+OsMQTL_Chr11_1304,Spikelet number,Grain & Panicle Yield,Chr11,14.275,14.213,14.338,0.125,2,4,6,,Low
+OsMQTL_Chr11_1305,Spikelet number,Grain & Panicle Yield,Chr11,19.220,19.173,19.268,0.094,4,8,13,OsGH3.13,High
+OsMQTL_Chr11_1306,Spikelet number,Grain & Panicle Yield,Chr11,23.011,22.963,23.058,0.094,5,13,1,,High
+OsMQTL_Chr11_1307,Spikelet number,Grain & Panicle Yield,Chr11,26.437,26.375,26.500,0.125,2,7,11,OsMADS68; OsMHX,Low
+OsMQTL_Chr12_1308,Spikelet number,Grain & Panicle Yield,Chr12,1.339,1.267,1.412,0.144,3,3,24,OsWRI1b,Moderate
+OsMQTL_Chr12_1309,Spikelet number,Grain & Panicle Yield,Chr12,6.585,6.523,6.648,0.125,2,6,6,,Low
+OsMQTL_Chr12_1310,Spikelet number,Grain & Panicle Yield,Chr12,12.850,12.787,12.912,0.125,2,7,9,,Low
+OsMQTL_Chr12_1311,Spikelet number,Grain & Panicle Yield,Chr12,18.123,18.051,18.195,0.144,3,4,6,,Moderate
+OsMQTL_Chr12_1312,Spikelet number,Grain & Panicle Yield,Chr12,23.860,23.788,23.932,0.144,3,3,19,,Moderate
+OsMQTL_Chr02_1313,Stem diameter,Plant Architecture & Height,Chr02,30.160,30.104,30.216,0.112,3,23,14,OsHAP3E; OsNF-YB1,Moderate
+OsMQTL_Chr09_1314,Tiller angle,Plant Architecture & Height,Chr09,20.745,20.673,20.818,0.144,3,8,25,OsVPS22; TAC1,Moderate
+OsMQTL_Chr01_1315,Tiller number,Plant Architecture & Height,Chr01,4.691,4.649,4.732,0.083,6,10,8,,High
+OsMQTL_Chr01_1316,Tiller number,Plant Architecture & Height,Chr01,12.307,12.235,12.379,0.144,2,3,14,OsCAF2; OsSAM2,Low
+OsMQTL_Chr01_1317,Tiller number,Plant Architecture & Height,Chr01,19.669,19.621,19.716,0.094,4,8,1,,High
+OsMQTL_Chr01_1318,Tiller number,Plant Architecture & Height,Chr01,29.909,29.858,29.960,0.102,4,7,11,D61; OsTARL1; OsTARL2,High
+OsMQTL_Chr01_1319,Tiller number,Plant Architecture & Height,Chr01,38.627,38.580,38.674,0.094,5,8,9,,High
+OsMQTL_Chr02_1320,Tiller number,Plant Architecture & Height,Chr02,1.578,1.505,1.650,0.144,3,5,22,,Moderate
+OsMQTL_Chr02_1321,Tiller number,Plant Architecture & Height,Chr02,5.722,5.666,5.778,0.112,3,5,17,OsBT1-1; OsbZIP18; OsSPX2; OsWR1,Moderate
+OsMQTL_Chr02_1322,Tiller number,Plant Architecture & Height,Chr02,25.143,25.092,25.194,0.102,4,6,18,ARF8; OsDEF7; OsPIP2;2; OsPSKR1; OsUBL5,High
+OsMQTL_Chr02_1323,Tiller number,Plant Architecture & Height,Chr02,33.425,33.353,33.497,0.144,2,4,25,OsMKK4,Low
+OsMQTL_Chr03_1324,Tiller number,Plant Architecture & Height,Chr03,2.253,2.181,2.326,0.144,3,4,13,CYP96B5; OsBMY4; OsCYP96B4; OsDSS1,Moderate
+OsMQTL_Chr03_1325,Tiller number,Plant Architecture & Height,Chr03,11.845,11.773,11.917,0.144,3,3,17,OsEIL1; WOX6,Moderate
+OsMQTL_Chr03_1326,Tiller number,Plant Architecture & Height,Chr03,28.885,28.829,28.941,0.112,3,5,11,PIBP1,Moderate
+OsMQTL_Chr03_1327,Tiller number,Plant Architecture & Height,Chr03,34.302,34.214,34.391,0.177,2,2,28,OsALKBH1; OsIDS1; OsPHY2,Low
+OsMQTL_Chr04_1328,Tiller number,Plant Architecture & Height,Chr04,7.450,7.378,7.523,0.144,3,3,7,,Moderate
+OsMQTL_Chr04_1329,Tiller number,Plant Architecture & Height,Chr04,17.310,17.259,17.361,0.102,4,7,4,,High
+OsMQTL_Chr04_1330,Tiller number,Plant Architecture & Height,Chr04,30.323,30.234,30.411,0.177,2,2,27,AOX1a; COLD1; DTD; MPR25; OsAOX1b; OsBRXL3; OsGRF3; OsMT,Low
+OsMQTL_Chr04_1331,Tiller number,Plant Architecture & Height,Chr04,31.807,31.751,31.863,0.112,4,6,23,BH1; OsSSIIIb; RBP-L,High
+OsMQTL_Chr04_1332,Tiller number,Plant Architecture & Height,Chr04,34.075,34.003,34.148,0.144,3,3,23,OsIM1,Moderate
+OsMQTL_Chr05_1333,Tiller number,Plant Architecture & Height,Chr05,2.646,2.584,2.709,0.125,4,5,16,OsVIL4; PTB1,High
+OsMQTL_Chr05_1334,Tiller number,Plant Architecture & Height,Chr05,8.121,8.033,8.210,0.177,2,3,5,,Low
+OsMQTL_Chr05_1335,Tiller number,Plant Architecture & Height,Chr05,13.811,13.749,13.874,0.125,3,4,11,OsSTLK,Moderate
+OsMQTL_Chr05_1336,Tiller number,Plant Architecture & Height,Chr05,20.286,20.214,20.358,0.144,3,3,15,OsPCS1,Moderate
+OsMQTL_Chr06_1337,Tiller number,Plant Architecture & Height,Chr06,1.632,1.543,1.720,0.177,2,2,24,LRD6-6; OsACS6; OsADC1; OsGBP1; OsGLIP1; OsISI1; OsNUDX14; OsSIK1,Low
+OsMQTL_Chr06_1338,Tiller number,Plant Architecture & Height,Chr06,10.167,10.111,10.223,0.112,3,5,7,OsNF-YB9,Moderate
+OsMQTL_Chr06_1339,Tiller number,Plant Architecture & Height,Chr06,22.623,22.561,22.686,0.125,3,5,7,,Moderate
+OsMQTL_Chr06_1340,Tiller number,Plant Architecture & Height,Chr06,28.312,28.240,28.385,0.144,3,3,13,,Moderate
+OsMQTL_Chr07_1341,Tiller number,Plant Architecture & Height,Chr07,2.486,2.413,2.558,0.144,2,3,10,,Low
+OsMQTL_Chr07_1342,Tiller number,Plant Architecture & Height,Chr07,9.520,9.448,9.593,0.144,2,4,4,,Low
+OsMQTL_Chr07_1343,Tiller number,Plant Architecture & Height,Chr07,17.899,17.811,17.988,0.177,2,2,12,OsMSH4,Low
+OsMQTL_Chr07_1344,Tiller number,Plant Architecture & Height,Chr07,22.877,22.805,22.949,0.144,2,3,23,OsFOR1; OsREM4.1; OsSAP16; SYMRK,Low
+OsMQTL_Chr07_1345,Tiller number,Plant Architecture & Height,Chr07,27.987,27.915,28.060,0.144,3,3,27,OsDPE2,Moderate
+OsMQTL_Chr08_1346,Tiller number,Plant Architecture & Height,Chr08,8.262,8.200,8.325,0.125,3,4,12,SDRLP-5,Moderate
+OsMQTL_Chr08_1347,Tiller number,Plant Architecture & Height,Chr08,20.601,20.538,20.663,0.125,4,5,13,,High
+OsMQTL_Chr08_1348,Tiller number,Plant Architecture & Height,Chr08,22.869,22.806,22.931,0.125,3,4,11,OsGAD1,Moderate
+OsMQTL_Chr08_1349,Tiller number,Plant Architecture & Height,Chr08,25.680,25.617,25.742,0.125,4,4,19,OsMAP; SKIN2; ZOS8-11,High
+OsMQTL_Chr09_1350,Tiller number,Plant Architecture & Height,Chr09,1.771,1.699,1.843,0.144,2,3,11,FCA,Low
+OsMQTL_Chr09_1351,Tiller number,Plant Architecture & Height,Chr09,3.776,3.688,3.865,0.177,2,3,12,PP2A-A,Low
+OsMQTL_Chr09_1352,Tiller number,Plant Architecture & Height,Chr09,7.721,7.658,7.783,0.125,2,6,4,,Low
+OsMQTL_Chr09_1353,Tiller number,Plant Architecture & Height,Chr09,21.300,21.228,21.372,0.144,3,3,30,OsFD1; OSK20; OsMED4; OsPIP2;7,Moderate
+OsMQTL_Chr10_1354,Tiller number,Plant Architecture & Height,Chr10,2.239,2.167,2.312,0.144,3,5,21,Gnk2RLK-7; Gnk2RLK-8,Moderate
+OsMQTL_Chr10_1355,Tiller number,Plant Architecture & Height,Chr10,9.663,9.574,9.751,0.177,2,2,5,,Low
+OsMQTL_Chr10_1356,Tiller number,Plant Architecture & Height,Chr10,14.107,14.019,14.195,0.177,2,2,3,OsBURP16,Low
+OsMQTL_Chr11_1357,Tiller number,Plant Architecture & Height,Chr11,7.535,7.473,7.598,0.125,3,5,10,,Moderate
+OsMQTL_Chr11_1358,Tiller number,Plant Architecture & Height,Chr11,21.503,21.431,21.575,0.144,2,8,16,JMJ710; OsAIR2; OsCRTISO; OsUBP21; SR1,Low
+OsMQTL_Chr11_1359,Tiller number,Plant Architecture & Height,Chr11,24.433,24.361,24.505,0.144,2,14,7,,Low
+OsMQTL_Chr11_1360,Tiller number,Plant Architecture & Height,Chr11,27.011,26.955,27.067,0.112,3,5,7,OsRLCK349; OsRLCK350,Moderate
+OsMQTL_Chr12_1361,Tiller number,Plant Architecture & Height,Chr12,3.419,3.346,3.491,0.144,2,3,14,OsLACS9,Low
+OsMQTL_Chr12_1362,Tiller number,Plant Architecture & Height,Chr12,25.169,25.080,25.257,0.177,2,2,17,OsUAH,Low
+OsMQTL_Chr01_1363,Total biomass yield,Grain & Panicle Yield,Chr01,2.547,2.491,2.603,0.112,3,6,15,IWS1; TPI,Moderate
+OsMQTL_Chr01_1364,Total biomass yield,Grain & Panicle Yield,Chr01,19.589,19.527,19.652,0.125,3,4,2,,Moderate
+OsMQTL_Chr01_1365,Total biomass yield,Grain & Panicle Yield,Chr01,34.661,34.598,34.723,0.125,3,6,21,GRA78; OsNAC4,Moderate
+OsMQTL_Chr01_1366,Total biomass yield,Grain & Panicle Yield,Chr01,40.196,40.140,40.252,0.112,4,7,21,OsMOGS; OsSSI2,High
+OsMQTL_Chr02_1367,Total biomass yield,Grain & Panicle Yield,Chr02,1.500,1.411,1.588,0.177,2,2,28,,Low
+OsMQTL_Chr02_1368,Total biomass yield,Grain & Panicle Yield,Chr02,9.366,9.278,9.455,0.177,2,2,8,,Low
+OsMQTL_Chr02_1369,Total biomass yield,Grain & Panicle Yield,Chr02,16.752,16.663,16.840,0.177,2,2,10,OsMaT-1; OsMaT-2; OsMaT-3,Low
+OsMQTL_Chr02_1370,Total biomass yield,Grain & Panicle Yield,Chr02,25.649,25.560,25.737,0.177,2,2,27,OsLMS; SIT1,Low
+OsMQTL_Chr03_1371,Total biomass yield,Grain & Panicle Yield,Chr03,14.918,14.863,14.974,0.112,3,5,12,,Moderate
+OsMQTL_Chr03_1372,Total biomass yield,Grain & Panicle Yield,Chr03,20.500,20.448,20.551,0.102,3,11,8,OsRH34,Moderate
+OsMQTL_Chr03_1373,Total biomass yield,Grain & Panicle Yield,Chr03,34.114,34.058,34.170,0.112,3,6,9,OsNAC19,Moderate
+OsMQTL_Chr04_1374,Total biomass yield,Grain & Panicle Yield,Chr04,15.452,15.364,15.541,0.177,2,2,5,,Low
+OsMQTL_Chr04_1375,Total biomass yield,Grain & Panicle Yield,Chr04,21.735,21.647,21.824,0.177,2,2,24,OsACOT; OsTCHQD1,Low
+OsMQTL_Chr04_1376,Total biomass yield,Grain & Panicle Yield,Chr04,31.063,30.975,31.152,0.177,2,2,31,FC1; KS2; OsCER2; OsCTR3; OsHyPRP16; OsKS1; OsZIP3,Low
+OsMQTL_Chr04_1377,Total biomass yield,Grain & Panicle Yield,Chr04,33.751,33.679,33.824,0.144,3,6,22,IPK1; OsCNX1; OsIBH1; OsMAPKKK&epsilon; OsUAM2,Moderate
+OsMQTL_Chr05_1378,Total biomass yield,Grain & Panicle Yield,Chr05,6.282,6.194,6.371,0.177,2,3,16,CYP90D3,Low
+OsMQTL_Chr05_1379,Total biomass yield,Grain & Panicle Yield,Chr05,19.905,19.833,19.977,0.144,3,3,11,CLA1; GID1; OsSPL9,Moderate
+OsMQTL_Chr06_1380,Total biomass yield,Grain & Panicle Yield,Chr06,2.152,2.089,2.214,0.125,4,7,25,OsENOD93-1; OsHOX28; OsZFP1,High
+OsMQTL_Chr06_1381,Total biomass yield,Grain & Panicle Yield,Chr06,8.768,8.696,8.840,0.144,2,3,20,OsAS2; OsbZIP47; OsCOL16,Low
+OsMQTL_Chr06_1382,Total biomass yield,Grain & Panicle Yield,Chr06,24.806,24.734,24.878,0.144,2,3,12,SDRLP-10,Low
+OsMQTL_Chr07_1383,Total biomass yield,Grain & Panicle Yield,Chr07,4.003,3.915,4.092,0.177,2,2,25,OsNek3; PANDA,Low
+OsMQTL_Chr07_1384,Total biomass yield,Grain & Panicle Yield,Chr07,27.017,26.945,27.090,0.144,2,3,23,CYP734A5,Low
+OsMQTL_Chr09_1385,Total biomass yield,Grain & Panicle Yield,Chr09,3.968,3.880,4.057,0.177,2,2,11,,Low
+OsMQTL_Chr10_1386,Total biomass yield,Grain & Panicle Yield,Chr10,9.611,9.522,9.699,0.177,2,2,6,,Low
+OsMQTL_Chr10_1387,Total biomass yield,Grain & Panicle Yield,Chr10,16.721,16.649,16.793,0.144,2,3,19,DCA1; DEL1,Low
+OsMQTL_Chr11_1388,Total biomass yield,Grain & Panicle Yield,Chr11,7.450,7.362,7.539,0.177,2,2,11,,Low
+OsMQTL_Chr11_1389,Total biomass yield,Grain & Panicle Yield,Chr11,17.682,17.610,17.754,0.144,3,3,7,OsSAE1a; RBG1,Moderate
+OsMQTL_Chr11_1390,Total biomass yield,Grain & Panicle Yield,Chr11,21.543,21.454,21.631,0.177,2,2,18,JMJ710; OsAIR2; OsCRTISO; OsUBP21; SR1,Low
+OsMQTL_Chr12_1391,Total biomass yield,Grain & Panicle Yield,Chr12,3.238,3.149,3.326,0.177,2,2,26,OsPGL1; RSG,Low
+OsMQTL_Chr12_1392,Total biomass yield,Grain & Panicle Yield,Chr12,14.231,14.143,14.319,0.177,2,2,4,OsNCED2,Low
+OsMQTL_Chr12_1393,Total biomass yield,Grain & Panicle Yield,Chr12,23.251,23.179,23.323,0.144,3,4,18,OsBOR1; OsMOS1; SPL30,Moderate
+OsMQTL_Chr12_1394,Total biomass yield,Grain & Panicle Yield,Chr12,26.048,25.960,26.137,0.177,2,2,31,OsARF25; OsPID; OsTRBF2,Low
+OsMQTL_Chr01_1395,Total root length,Root & Nutrient Efficiency,Chr01,3.201,3.138,3.263,0.125,3,6,14,OsKEAP1; OsRIP1,Moderate
+OsMQTL_Chr02_1396,Total root length,Root & Nutrient Efficiency,Chr02,8.267,8.195,8.339,0.144,2,6,15,OsKAT3,Low
+OsMQTL_Chr02_1397,Total root length,Root & Nutrient Efficiency,Chr02,22.723,22.634,22.811,0.177,2,2,20,,Low
+OsMQTL_Chr02_1398,Total root length,Root & Nutrient Efficiency,Chr02,28.367,28.278,28.455,0.177,2,3,20,OsNPF7.9,Low
+OsMQTL_Chr03_1399,Total root length,Root & Nutrient Efficiency,Chr03,22.786,22.714,22.859,0.144,3,5,12,GASR2; RMtATP6,Moderate
+OsMQTL_Chr04_1400,Total root length,Root & Nutrient Efficiency,Chr04,3.001,2.912,3.089,0.177,2,2,4,,Low
+OsMQTL_Chr04_1401,Total root length,Root & Nutrient Efficiency,Chr04,24.742,24.670,24.814,0.144,2,4,20,OsChia4a; OsNIN-like2,Low
+OsMQTL_Chr04_1402,Total root length,Root & Nutrient Efficiency,Chr04,32.070,31.981,32.158,0.177,2,15,24,OsTrx15,Low
+OsMQTL_Chr06_1403,Total root length,Root & Nutrient Efficiency,Chr06,30.149,30.087,30.212,0.125,2,4,16,OsMADS16; OsPMT16; OsSYF2,Low
+OsMQTL_Chr07_1404,Total root length,Root & Nutrient Efficiency,Chr07,3.747,3.659,3.835,0.177,2,4,26,OsGA20ox3; ZFP177,Low
+OsMQTL_Chr07_1405,Total root length,Root & Nutrient Efficiency,Chr07,21.399,21.327,21.472,0.144,2,3,22,CRK10; CRK6; OsbHLH057,Low
+OsMQTL_Chr08_1406,Total root length,Root & Nutrient Efficiency,Chr08,0.621,0.533,0.709,0.177,2,3,24,FSE1; OsACE2; OsFKII; OsMADS26; OsPUB15; RF6,Low
+OsMQTL_Chr08_1407,Total root length,Root & Nutrient Efficiency,Chr08,2.849,2.776,2.921,0.144,3,3,12,Pi36,Moderate
+OsMQTL_Chr08_1408,Total root length,Root & Nutrient Efficiency,Chr08,15.196,15.107,15.284,0.177,2,2,12,,Low
+OsMQTL_Chr08_1409,Total root length,Root & Nutrient Efficiency,Chr08,24.782,24.710,24.854,0.144,3,7,19,hsp82A; OsEDM2L; OsWAK74,Moderate
+OsMQTL_Chr09_1410,Total root length,Root & Nutrient Efficiency,Chr09,17.457,17.384,17.529,0.144,3,4,25,,Moderate
+OsMQTL_Chr11_1411,Total root length,Root & Nutrient Efficiency,Chr11,22.665,22.593,22.737,0.144,3,3,19,FON2,Moderate
+OsMQTL_Chr12_1412,Total root length,Root & Nutrient Efficiency,Chr12,5.550,5.478,5.622,0.144,3,19,10,OsMADS13,Moderate
+OsMQTL_Chr12_1413,Total root length,Root & Nutrient Efficiency,Chr12,24.166,24.078,24.255,0.177,2,3,21,ZFP252,Low
+OsMQTL_Chr02_1414,Unfilled grain number,Grain & Panicle Yield,Chr02,4.818,4.730,4.906,0.177,2,2,29,GH2; MTD1; OsCYP71D8L,Low
+OsMQTL_Chr02_1415,Unfilled grain number,Grain & Panicle Yield,Chr02,19.635,19.547,19.723,0.177,2,2,22,OsBIC2; OsCIN1; OsGLP2-1; RCN2,Low
+OsMQTL_Chr02_1416,Unfilled grain number,Grain & Panicle Yield,Chr02,32.540,32.451,32.628,0.177,2,2,27,COP1; Gns1; OsACO3; OsNIA1; OsPFA-DSP2; OsSPT5-2,Low
+OsMQTL_Chr04_1417,Unfilled grain number,Grain & Panicle Yield,Chr04,8.825,8.753,8.897,0.144,3,4,3,,Moderate
+OsMQTL_Chr05_1418,Unfilled grain number,Grain & Panicle Yield,Chr05,24.315,24.243,24.387,0.144,3,7,26,OsC3H1; OsHAPL1,Moderate
+OsMQTL_Chr10_1419,Unfilled grain number,Grain & Panicle Yield,Chr10,11.579,11.491,11.668,0.177,2,2,15,GH5BG; OsERS1; OsINO1-2,Low
+OsMQTL_Chr10_1420,Unfilled grain number,Grain & Panicle Yield,Chr10,18.674,18.586,18.763,0.177,2,2,31,OsTIP3;1,Low
+OsMQTL_Chr11_1421,Unfilled grain number,Grain & Panicle Yield,Chr11,3.692,3.604,3.780,0.177,2,2,15,Hwi1; OsSADR1; PCF3,Low
+OsMQTL_Chr11_1422,Unfilled grain number,Grain & Panicle Yield,Chr11,17.937,17.865,18.009,0.144,2,5,7,OsSOT1,Low
+OsMQTL_Chr01_1423,Zinc concentration,Grain Quality & Nutrition,Chr01,1.159,1.086,1.231,0.144,3,8,16,OsHRC,Moderate
+OsMQTL_Chr01_1424,Zinc concentration,Grain Quality & Nutrition,Chr01,6.533,6.470,6.595,0.125,2,7,18,OsCel9A; OsFTL1; OsSDG721; ZYGO1,Low
+OsMQTL_Chr01_1425,Zinc concentration,Grain Quality & Nutrition,Chr01,14.878,14.815,14.940,0.125,2,9,9,CRD1,Low
+OsMQTL_Chr01_1426,Zinc concentration,Grain Quality & Nutrition,Chr01,26.864,26.801,26.926,0.125,2,5,13,OSBZ8; OsFBK1; v-ATP-E,Low
+OsMQTL_Chr01_1427,Zinc concentration,Grain Quality & Nutrition,Chr01,41.802,41.714,41.890,0.177,2,2,27,OsBOP1; OsFY; OsP5CR; Se13,Low
+OsMQTL_Chr05_1428,Zinc concentration,Grain Quality & Nutrition,Chr05,14.448,14.376,14.521,0.144,2,4,9,,Low
+OsMQTL_Chr05_1429,Zinc concentration,Grain Quality & Nutrition,Chr05,23.102,23.013,23.190,0.177,2,4,18,CRP; OsAMT2;1; OsPDC1,Low
+OsMQTL_Chr06_1430,Zinc concentration,Grain Quality & Nutrition,Chr06,0.791,0.719,0.864,0.144,2,4,23,MHZ3; OsACBP2; OsCpn60beta1,Low
+OsMQTL_Chr06_1431,Zinc concentration,Grain Quality & Nutrition,Chr06,2.572,2.483,2.660,0.177,2,3,33,Orysa;NAP1;1; OsMKK1,Low
+OsMQTL_Chr06_1432,Zinc concentration,Grain Quality & Nutrition,Chr06,29.870,29.781,29.958,0.177,2,2,33,OsGMT1; OsPTR9; OsWJUMK1; XYXT1,Low
+OsMQTL_Chr07_1433,Zinc concentration,Grain Quality & Nutrition,Chr07,19.521,19.449,19.593,0.144,2,3,13,,Low
+OsMQTL_Chr07_1434,Zinc concentration,Grain Quality & Nutrition,Chr07,29.316,29.227,29.404,0.177,2,2,21,FLO18; OsALDH22; OsBC1L8; OsNAS3,Low
+OsMQTL_Chr08_1435,Zinc concentration,Grain Quality & Nutrition,Chr08,3.749,3.660,3.837,0.177,2,2,27,OsSIG1; OsTPL; RPP10,Low
+OsMQTL_Chr08_1436,Zinc concentration,Grain Quality & Nutrition,Chr08,15.558,15.486,15.630,0.144,2,6,9,HDA705,Low
+OsMQTL_Chr09_1437,Zinc concentration,Grain Quality & Nutrition,Chr09,4.296,4.208,4.385,0.177,2,2,10,,Low
+OsMQTL_Chr09_1438,Zinc concentration,Grain Quality & Nutrition,Chr09,16.830,16.758,16.902,0.144,2,4,16,GS9; OsACO2; PTC1,Low
+OsMQTL_Chr11_1439,Zinc concentration,Grain Quality & Nutrition,Chr11,16.605,16.543,16.668,0.125,3,8,2,,Moderate
+OsMQTL_Chr12_1440,Zinc concentration,Grain Quality & Nutrition,Chr12,0.764,0.676,0.853,0.177,2,2,27,OsCHI7; OsCIPK14; OsLTPL23; OsWRKY114,Low
+OsMQTL_Chr12_1441,Zinc concentration,Grain Quality & Nutrition,Chr12,6.829,6.757,6.901,0.144,2,3,10,,Low
+OsMQTL_Chr12_1442,Zinc concentration,Grain Quality & Nutrition,Chr12,23.346,23.257,23.434,0.177,2,2,26,OsMOS1; OsMT-I-4b; OsMT1f; SPL30,Low

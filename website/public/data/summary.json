@@ -1,0 +1,325 @@
+{
+  "build_date": "2026-12-25",
+  "species": "Oryza sativa (Rice)",
+  "reference_genome": "IRGSP-1.0 (Nipponbare)",
+  "genome_size_mb": 373.2,
+  "chromosomes": [
+    "Chr01",
+    "Chr02",
+    "Chr03",
+    "Chr04",
+    "Chr05",
+    "Chr06",
+    "Chr07",
+    "Chr08",
+    "Chr09",
+    "Chr10",
+    "Chr11",
+    "Chr12"
+  ],
+  "chr_lengths": {
+    "Chr01": 43270923,
+    "Chr02": 35937250,
+    "Chr03": 36413819,
+    "Chr04": 35502694,
+    "Chr05": 29958434,
+    "Chr06": 31248787,
+    "Chr07": 29697621,
+    "Chr08": 28443022,
+    "Chr09": 23012720,
+    "Chr10": 23207287,
+    "Chr11": 29021106,
+    "Chr12": 27531856
+  },
+  "counts": {
+    "total_records": 35126,
+    "qtl": 375,
+    "gwas": 34751,
+    "gwas_web_export": 20000,
+    "mqtl": 1442,
+    "mqtl_high_conf": 380,
+    "hotspots": 67,
+    "cloned_genes": 4363,
+    "reference_genes": 35695,
+    "pgdd_genes": 35695,
+    "primers": 29,
+    "studies_with_data": 248,
+    "papers_indexed": 1950,
+    "harmonized_traits": 569,
+    "trait_categories": 10
+  },
+  "by_source": [
+    {
+      "source": "NGDC GWAS Atlas (2024)",
+      "count": 34751
+    },
+    {
+      "source": "Europe PMC Open-Access Literature",
+      "count": 375
+    }
+  ],
+  "by_chromosome": [
+    {
+      "chromosome": "Chr01",
+      "length_bp": 43270923,
+      "length_mb": 43.27,
+      "qtl": 59,
+      "gwas": 4273,
+      "mqtl": 163,
+      "hotspots": 10,
+      "genes": 4970,
+      "cloned_genes": 663
+    },
+    {
+      "chromosome": "Chr02",
+      "length_bp": 35937250,
+      "length_mb": 35.94,
+      "qtl": 42,
+      "gwas": 2636,
+      "mqtl": 154,
+      "hotspots": 6,
+      "genes": 3978,
+      "cloned_genes": 494
+    },
+    {
+      "chromosome": "Chr03",
+      "length_bp": 36413819,
+      "length_mb": 36.41,
+      "qtl": 34,
+      "gwas": 3704,
+      "mqtl": 133,
+      "hotspots": 7,
+      "genes": 4271,
+      "cloned_genes": 609
+    },
+    {
+      "chromosome": "Chr04",
+      "length_bp": 35502694,
+      "length_mb": 35.5,
+      "qtl": 34,
+      "gwas": 3192,
+      "mqtl": 116,
+      "hotspots": 4,
+      "genes": 3161,
+      "cloned_genes": 423
+    },
+    {
+      "chromosome": "Chr05",
+      "length_bp": 29958434,
+      "length_mb": 29.96,
+      "qtl": 16,
+      "gwas": 2165,
+      "mqtl": 107,
+      "hotspots": 3,
+      "genes": 2858,
+      "cloned_genes": 354
+    },
+    {
+      "chromosome": "Chr06",
+      "length_bp": 31248787,
+      "length_mb": 31.25,
+      "qtl": 42,
+      "gwas": 3683,
+      "mqtl": 139,
+      "hotspots": 6,
+      "genes": 2974,
+      "cloned_genes": 388
+    },
+    {
+      "chromosome": "Chr07",
+      "length_bp": 29697621,
+      "length_mb": 29.7,
+      "qtl": 44,
+      "gwas": 4351,
+      "mqtl": 120,
+      "hotspots": 8,
+      "genes": 2730,
+      "cloned_genes": 314
+    },
+    {
+      "chromosome": "Chr08",
+      "length_bp": 28443022,
+      "length_mb": 28.44,
+      "qtl": 27,
+      "gwas": 2516,
+      "mqtl": 113,
+      "hotspots": 9,
+      "genes": 2441,
+      "cloned_genes": 263
+    },
+    {
+      "chromosome": "Chr09",
+      "length_bp": 23012720,
+      "length_mb": 23.01,
+      "qtl": 11,
+      "gwas": 1525,
+      "mqtl": 89,
+      "hotspots": 2,
+      "genes": 1994,
+      "cloned_genes": 215
+    },
+    {
+      "chromosome": "Chr10",
+      "length_bp": 23207287,
+      "length_mb": 23.21,
+      "qtl": 34,
+      "gwas": 1699,
+      "mqtl": 87,
+      "hotspots": 0,
+      "genes": 1984,
+      "cloned_genes": 211
+    },
+    {
+      "chromosome": "Chr11",
+      "length_bp": 29021106,
+      "length_mb": 29.02,
+      "qtl": 18,
+      "gwas": 3114,
+      "mqtl": 125,
+      "hotspots": 9,
+      "genes": 2281,
+      "cloned_genes": 221
+    },
+    {
+      "chromosome": "Chr12",
+      "length_bp": 27531856,
+      "length_mb": 27.53,
+      "qtl": 14,
+      "gwas": 1893,
+      "mqtl": 96,
+      "hotspots": 3,
+      "genes": 2053,
+      "cloned_genes": 208
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Plant Architecture & Height",
+      "total": 8074,
+      "qtl": 6,
+      "gwas": 8068,
+      "traits": 60
+    },
+    {
+      "category": "Agronomic & Physiological",
+      "total": 7692,
+      "qtl": 303,
+      "gwas": 7389,
+      "traits": 276
+    },
+    {
+      "category": "Grain & Panicle Yield",
+      "total": 6436,
+      "qtl": 54,
+      "gwas": 6382,
+      "traits": 65
+    },
+    {
+      "category": "Biotic Stress Resistance",
+      "total": 3137,
+      "qtl": 12,
+      "gwas": 3125,
+      "traits": 12
+    },
+    {
+      "category": "Grain Quality & Nutrition",
+      "total": 2682,
+      "qtl": 0,
+      "gwas": 2682,
+      "traits": 29
+    },
+    {
+      "category": "Heading & Maturity",
+      "total": 1741,
+      "qtl": 0,
+      "gwas": 1741,
+      "traits": 10
+    },
+    {
+      "category": "Seed & Domestication Traits",
+      "total": 1524,
+      "qtl": 0,
+      "gwas": 1524,
+      "traits": 24
+    },
+    {
+      "category": "Leaf & Photosynthesis",
+      "total": 1514,
+      "qtl": 0,
+      "gwas": 1514,
+      "traits": 32
+    },
+    {
+      "category": "Abiotic Stress Tolerance",
+      "total": 1316,
+      "qtl": 0,
+      "gwas": 1316,
+      "traits": 22
+    },
+    {
+      "category": "Root & Nutrient Efficiency",
+      "total": 1010,
+      "qtl": 0,
+      "gwas": 1010,
+      "traits": 39
+    }
+  ],
+  "by_year": [
+    {
+      "year": "2010",
+      "count": 81
+    },
+    {
+      "year": "2011",
+      "count": 319
+    },
+    {
+      "year": "2013",
+      "count": 118
+    },
+    {
+      "year": "2014",
+      "count": 1414
+    },
+    {
+      "year": "2015",
+      "count": 2952
+    },
+    {
+      "year": "2016",
+      "count": 1273
+    },
+    {
+      "year": "2017",
+      "count": 3351
+    },
+    {
+      "year": "2018",
+      "count": 2846
+    },
+    {
+      "year": "2019",
+      "count": 4728
+    },
+    {
+      "year": "2020",
+      "count": 8038
+    },
+    {
+      "year": "2021",
+      "count": 2483
+    },
+    {
+      "year": "2024",
+      "count": 52
+    },
+    {
+      "year": "2025",
+      "count": 171
+    },
+    {
+      "year": "2026",
+      "count": 152
+    }
+  ]
+}
