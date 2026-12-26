@@ -19,9 +19,20 @@ const SECTIONS = [
     title: 'Visualizations',
     items: [
       { to: '/circos', label: '12-Chr Circos', icon: Disc },
+      { to: '/manhattan', label: 'Manhattan Plot', icon: BarChart3 },
       { to: '/trait-atlas', label: 'Trait-QTL Atlas', icon: Layers },
+      { to: '/multi-trait', label: 'Multi-Trait QTLs', icon: Layers },
       { to: '/network', label: 'Pleiotropy Network', icon: Share2 },
       { to: '/map', label: 'Genome Map', icon: Map },
+    ],
+  },
+  {
+    title: 'Genomics & Pedigree',
+    items: [
+      { to: '/pedigree', label: 'Global Pedigree (76)', icon: Share2 },
+      { to: '/pangenome', label: 'PGDD Pangenome', icon: Layers },
+      { to: '/synteny', label: 'Synteny Search', icon: ExternalLink },
+      { to: '/linkage-maps', label: 'Linkage Maps (cM)', icon: Map },
     ],
   },
   {

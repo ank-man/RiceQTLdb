@@ -1,0 +1,5 @@
+map_id,name,source,species,n_linkage_groups,n_loci,length_cm,year,reference,pmcid
+MAP_PMC11995468,Liu 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,10,22,67.8,2025,,PMC11995468
+MAP_PMC12218392,Satrio 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,4,20,384.9,2025,,PMC12218392
+MAP_PMC12562436,Mohanty 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,5,12,394.0,2025,,PMC12562436
+MAP_PMC13272157,Ontoy 2026 (Oryza genetic map),Europe PMC OA,Oryza sativa,2,5,184.0,2026,,PMC13272157

@@ -12,6 +12,9 @@ import {
   GwasPage, QtlPage, MetaQtlPage, HotspotsPage, GenesPage,
   LiteraturePage, StatisticsPage, DownloadsPage, UsefulLinksPage,
 } from './pages/DataPages'
+import {
+  ManhattanPage, SyntenyPage, PangenomePage, PedigreePage, LinkageMapsPage, MultiTraitPage,
+} from './pages/SoybeanParityPages'
 
 export default function App() {
   return (
@@ -22,6 +25,12 @@ export default function App() {
         <Route path="/expression" element={<ExpressionPage />} />
         <Route path="/convert" element={<ConvertPage />} />
         <Route path="/circos" element={<CircosPage />} />
+        <Route path="/manhattan" element={<ManhattanPage />} />
+        <Route path="/synteny" element={<SyntenyPage />} />
+        <Route path="/pangenome" element={<PangenomePage />} />
+        <Route path="/pedigree" element={<PedigreePage />} />
+        <Route path="/linkage-maps" element={<LinkageMapsPage />} />
+        <Route path="/multi-trait" element={<MultiTraitPage />} />
         <Route path="/trait-atlas" element={<TraitAtlasPage />} />
         <Route path="/network" element={<NetworkPage />} />
         <Route path="/map" element={<GenomeMapPage />} />
