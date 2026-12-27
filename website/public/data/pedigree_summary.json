@@ -1,0 +1,214 @@
+{
+ "n_edges": 298,
+ "n_rows_source": 155,
+ "resolved": {
+  "Sri Lankan rice pedigree (PMC7459290)": 118,
+  "open-access literature (PMC10882102)": 18,
+  "open-access literature (PMC12899404)": 10,
+  "open-access literature (PMC11252161)": 9
+ },
+ "n_reported_both": 155,
+ "n_unresolved": 143,
+ "n_founders_labelled": 143,
+ "max_generations": 7,
+ "mean_generations": 1.06,
+ "n_genotyped": 0,
+ "groups": [
+  [
+   "Cultivar or line",
+   298
+  ],
+  [
+   "Named as a parent only",
+   0
+  ]
+ ],
+ "decades": [],
+ "top_founders": [
+  {
+   "founder": "Mas",
+   "summed": 6.94,
+   "lines": 28,
+   "mean": 0.0233
+  },
+  {
+   "founder": "IR262",
+   "summed": 6.48,
+   "lines": 25,
+   "mean": 0.0217
+  },
+  {
+   "founder": "H501",
+   "summed": 4.5,
+   "lines": 17,
+   "mean": 0.0151
+  },
+  {
+   "founder": "Pachchaperumal",
+   "summed": 4.34,
+   "lines": 13,
+   "mean": 0.0146
+  },
+  {
+   "founder": "Ob678",
+   "summed": 4.31,
+   "lines": 12,
+   "mean": 0.0145
+  },
+  {
+   "founder": "Podiwee_A8",
+   "summed": 4.28,
+   "lines": 13,
+   "mean": 0.0144
+  },
+  {
+   "founder": "Remadja",
+   "summed": 3.84,
+   "lines": 16,
+   "mean": 0.0129
+  },
+  {
+   "founder": "Bg96_3",
+   "summed": 3.12,
+   "lines": 5,
+   "mean": 0.0105
+  },
+  {
+   "founder": "Murungakayan_302",
+   "summed": 3.11,
+   "lines": 15,
+   "mean": 0.0104
+  },
+  {
+   "founder": "H5",
+   "summed": 3.0,
+   "lines": 7,
+   "mean": 0.0101
+  },
+  {
+   "founder": "IR36",
+   "summed": 3.0,
+   "lines": 6,
+   "mean": 0.0101
+  },
+  {
+   "founder": "HeFengZhan",
+   "summed": 2.75,
+   "lines": 10,
+   "mean": 0.0092
+  },
+  {
+   "founder": "YueTaiZhan",
+   "summed": 2.75,
+   "lines": 10,
+   "mean": 0.0092
+  },
+  {
+   "founder": "Bg401_1",
+   "summed": 2.5,
+   "lines": 5,
+   "mean": 0.0084
+  },
+  {
+   "founder": "Bw242_5_5",
+   "summed": 2.38,
+   "lines": 6,
+   "mean": 0.008
+  },
+  {
+   "founder": "Bg367_7",
+   "summed": 2.25,
+   "lines": 7,
+   "mean": 0.0076
+  },
+  {
+   "founder": "IR_50",
+   "summed": 2.19,
+   "lines": 7,
+   "mean": 0.0073
+  },
+  {
+   "founder": "Ptb33",
+   "summed": 2.12,
+   "lines": 7,
+   "mean": 0.0071
+  },
+  {
+   "founder": "Engkatek",
+   "summed": 2.06,
+   "lines": 7,
+   "mean": 0.0069
+  },
+  {
+   "founder": "ADT 43",
+   "summed": 2.0,
+   "lines": 5,
+   "mean": 0.0067
+  },
+  {
+   "founder": "Bw259_3",
+   "summed": 1.88,
+   "lines": 5,
+   "mean": 0.0063
+  },
+  {
+   "founder": "Bg731_2",
+   "summed": 1.88,
+   "lines": 4,
+   "mean": 0.0063
+  },
+  {
+   "founder": "Dee_Geo_Woo_Gen",
+   "summed": 1.81,
+   "lines": 9,
+   "mean": 0.0061
+  },
+  {
+   "founder": "Panduruwee",
+   "summed": 1.75,
+   "lines": 4,
+   "mean": 0.0059
+  },
+  {
+   "founder": "Bg275_6",
+   "summed": 1.62,
+   "lines": 8,
+   "mean": 0.0055
+  }
+ ],
+ "check_terminal_nodes": {
+  "n_lines": 298,
+  "recall": 1.0,
+  "n_complete": 155,
+  "note": "every name mentioned as a parent is also listed as a line"
+ },
+ "river_founders": [
+  "Mas",
+  "IR262",
+  "H501",
+  "Pachchaperumal",
+  "Ob678",
+  "Podiwee_A8",
+  "Remadja",
+  "Bg96_3",
+  "Murungakayan_302",
+  "H5"
+ ],
+ "genotyped_by_decade": [],
+ "n_conflicting_rows": 0,
+ "n_cycles_dropped": 0,
+ "n_aliases": 0,
+ "n_lines": 298,
+ "n_with_both_parents": 155,
+ "n_founders": 143,
+ "deepest_generation": 7,
+ "n_conflicts": 0,
+ "n_in_cycle": 0,
+ "lines_in_cycle": [],
+ "by_source": {
+  "Sri Lankan rice pedigree (PMC7459290)": 118,
+  "open-access literature": 37
+ },
+ "provenance": "Sri Lankan rice pedigree (PMC7459290) \u00b7 open-access literature",
+ "source": "Sri Lankan rice pedigree (PMC7459290) \u00b7 open-access literature"
+}

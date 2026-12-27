@@ -1,53 +1,51 @@
 import { ExternalLink } from 'lucide-react'
-import { PGDD, PGDD_PARTNERS, pgddDotplotUrl, pgddRiparianUrl } from '../lib/externalLinks'
+import { PGDD, pgddDotplotUrl, pgddRiparianUrl } from '../lib/externalLinks'
 
-export default function PgddPromo() {
-  const logo = `${import.meta.env.BASE_URL}images/logos/pgdd.png`
+const logo = `${import.meta.env.BASE_URL}images/logos/pgdd.png`
+
+/**
+ * PGDD 2.0 (Plant Genome Duplication Database), the companion resource for synteny and gene duplication.
+ * variant "band": full-width block for the home page; "inline": a compact card for analysis pages.
+ */
+export default function PgddPromo({ variant = 'inline', context }: { variant?: 'band' | 'inline'; context?: string }) {
+  if (variant === 'inline') {
+    return (
+      <aside className="flex flex-wrap items-center gap-3 rounded-xl border border-green-200 bg-gradient-to-r from-green-50 to-white px-4 py-3 text-sm">
+        <img src={logo} alt="PGDD 2.0" className="h-8 w-auto" loading="lazy" />
+        <p className="min-w-[16rem] flex-1 text-wheat-800">
+          {context ?? 'Follow a rice region or gene across related genomes:'} synteny and gene duplication of rice with wild rice, common bean, cowpea, peanut, <i>Medicago</i> and 2,300+ plant genomes in <strong>PGDD 2.0</strong>.
+        </p>
+        <a className="btn px-2.5 py-1 text-xs" href={pgddDotplotUrl('Pvu2')} target="_blank" rel="noreferrer">Rice vs common bean dot plot <ExternalLink className="h-3 w-3" /></a>
+        <a className="btn-primary px-2.5 py-1 text-xs" href={PGDD} target="_blank" rel="noreferrer">Open PGDD 2.0 <ExternalLink className="h-3 w-3" /></a>
+      </aside>
+    )
+  }
   return (
-    <div className="rounded-2xl border border-indigo-200/80 bg-gradient-to-r from-indigo-950 via-slate-900 to-teal-950 p-5 text-white shadow-md dark:border-indigo-800/60">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-4">
-          <img src={logo} alt="PGDD 2.0" className="h-11 w-11 rounded-xl bg-white p-1.5 shadow" />
-          <div>
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-teal-300">
-              Companion Comparative Genomics &middot; PGDD 2.0 (Osat)
-            </div>
-            <h3 className="text-base font-bold">Rice Collinear Synteny &amp; Whole-Genome Duplication</h3>
-            <p className="text-xs text-slate-300">
-              All 35,695 IRGSP-1.0 genes are verified in PGDD 2.0 (<code className="text-teal-300">Osat</code>). Compare rice QTL blocks against sorghum, maize, wheat &amp; millet.
-            </p>
+    <section className="overflow-hidden rounded-2xl border border-green-200 bg-gradient-to-br from-green-50 via-white to-amber-50">
+      <div className="grid items-center gap-6 p-6 sm:p-8 md:grid-cols-[auto_1fr_auto]">
+        <a href={PGDD} target="_blank" rel="noreferrer" className="justify-self-center"><img src={logo} alt="PGDD 2.0 — Plant Genome Duplication Database" className="h-20 w-auto" loading="lazy" /></a>
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-green-700">Companion resource</p>
+          <h2 className="mt-1 text-2xl font-bold tracking-tight text-wheat-900">From QTL to synteny with PGDD 2.0</h2>
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-wheat-700">
+            Every rice gene in RiceQTLdb links to its locus page in the <strong>Plant Genome Duplication Database</strong>:
+            duplication type, sequences, and collinear blocks with wild rice, common bean, cowpea, peanut, <i>Medicago</i>
+            and more than 2,300 plant genomes. Rice went through two whole-genome duplications (about 13 and 59 million
+            years ago), so most genes have a paralogue: use PGDD 2.0 to find it, see whether a QTL region is duplicated or
+            conserved in other legumes, and compare gene order around a candidate gene.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2 text-xs">
+            {[['Glyso', 'wild rice'], ['Pvu2', 'common bean'], ['Medtr', 'Medicago']].map(([c, n]) => (
+              <span key={c} className="inline-flex items-center gap-1 rounded-full border border-green-200 bg-white px-2.5 py-1">
+                Rice vs {n}:
+                <a className="underline" href={pgddDotplotUrl(c)} target="_blank" rel="noreferrer">dot plot</a>
+                <a className="underline" href={pgddRiparianUrl(c)} target="_blank" rel="noreferrer">riparian</a>
+              </span>
+            ))}
           </div>
         </div>
-        <div className="flex flex-wrap gap-2">
-          {PGDD_PARTNERS.map(([code, name]) => (
-            <a
-              key={code}
-              href={pgddDotplotUrl(code)}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 rounded-lg bg-white/10 px-3 py-1.5 text-xs font-medium text-teal-100 hover:bg-white/20"
-            >
-              Osat vs {code} <ExternalLink className="h-3 w-3" />
-            </a>
-          ))}
-          <a
-            href={pgddRiparianUrl('Sorbi')}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1 rounded-lg bg-teal-500 px-3 py-1.5 text-xs font-semibold text-slate-950 hover:bg-teal-400"
-          >
-            Riparian Plot <ExternalLink className="h-3 w-3" />
-          </a>
-          <a
-            href={PGDD}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1 rounded-lg border border-white/20 px-3 py-1.5 text-xs text-white hover:bg-white/10"
-          >
-            PGDD 2.0
-          </a>
-        </div>
+        <a className="btn-primary justify-self-start md:justify-self-end" href={PGDD} target="_blank" rel="noreferrer">Explore PGDD 2.0 <ExternalLink className="h-4 w-4" /></a>
       </div>
-    </div>
+    </section>
   )
 }

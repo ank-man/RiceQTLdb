@@ -1,5 +1,11 @@
-map_id,name,source,species,n_linkage_groups,n_loci,length_cm,year,reference,pmcid
-MAP_PMC11995468,Liu 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,10,22,67.8,2025,,PMC11995468
-MAP_PMC12218392,Satrio 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,4,20,384.9,2025,,PMC12218392
-MAP_PMC12562436,Mohanty 2025 (Oryza genetic map),Europe PMC OA,Oryza sativa,5,12,394.0,2025,,PMC12562436
-MAP_PMC13272157,Ontoy 2026 (Oryza genetic map),Europe PMC OA,Oryza sativa,2,5,184.0,2026,,PMC13272157
+map,n_linkage_groups,n_markers,total_cm,source,url
+AijiaoNante/P16 1997,12,422,1697.7,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+CT9993/IR6226 2000,12,303,282.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Cornell BS125/2/BS125/WLO2 RFLP 1994,12,617,1740.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Cornell BS125/2/BS125/WLO2 RFLP 2001,12,927,1487.4,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Cornell IR64/Azucena SSR 2001,12,603,1794.7,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+IR58821/IR52561 2000,13,399,2021.9,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+JRGP Nipponbare/Kasalath RFLP 2000,12,3267,1530.4,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Milyang23/Gihobyeo 1998,12,534,1814.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+Morphological 2000,13,211,1587.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/
+ZhaiYeQing8/JingXi17 1998,12,443,2425.0,"Gramene comparative maps, release 5",https://ftp.gramene.org/archives/PAST_RELEASES/release5/

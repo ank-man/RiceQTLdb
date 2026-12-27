@@ -1,0 +1,299 @@
+line,parent1,parent2,generation,n_children,is_founder,pedigree_string,source,top_founders
+62_355,Pachchaperumal,H5,1,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.50
+9_3R,,,0,1,yes,,named as a parent only,
+ACK 03002,,,0,1,yes,,named as a parent only,
+ADT (R) 45,,,0,1,yes,,named as a parent only,
+ADT 37,,,0,1,yes,,named as a parent only,
+ADT 43,,,0,3,yes,,named as a parent only,
+ADT 45,IR 50,ADT 37,1,0,,,open-access literature (PMC10882102),ADT 37 0.50; IR_50 0.50
+ADT 49,,,0,1,yes,,named as a parent only,
+ADT 51,BPT 5204,Improved White ponni,1,0,,,open-access literature (PMC10882102),Improved White ponni 0.50; BPT 5204 0.50
+ADT 52,CR 1009,ADT 49,1,0,,,open-access literature (PMC10882102),ADT 49 0.50; CR 1009 0.50
+ADT 53,ADT 43,JGL 384,1,0,,,open-access literature (PMC10882102),JGL 384 0.50; ADT 43 0.50
+ADT 54,I.W.Ponni,Banskathi,1,0,,,open-access literature (PMC10882102),I.W.Ponni 0.50; Banskathi 0.50
+ADT 56,WGL 14377,MDU 5,1,0,,,open-access literature (PMC10882102),WGL 14377 0.50; MDU 5 0.50
+ADT 57,ADT (R) 45,ACK 03002,1,0,,,open-access literature (PMC10882102),ACK 03002 0.50; ADT (R) 45 0.50
+Ainantsao,,,0,1,yes,,named as a parent only,
+ANNA R 4,Pantdhan 10,IET 9911),1,0,,,open-access literature (PMC10882102),IET 9911) 0.50; Pantdhan 10 0.50
+ARC 6650,,,0,1,yes,,named as a parent only,
+ARD 6,,,0,1,yes,,named as a parent only,
+At01,,,0,1,yes,,named as a parent only,
+At03_105,,,0,1,yes,,named as a parent only,
+At04,,,0,1,yes,,named as a parent only,
+At16,IR8,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR8 0.50; Murungakayan_302 0.25; Mas 0.25
+At303,At66_2,Bg276_5,5,0,,,Sri Lankan rice pedigree (PMC7459290),At66_2 0.50; Ob678 0.25; IR246 0.12; H501 0.06
+At306,IR49517_41_1_2_3,At405,5,1,,,Sri Lankan rice pedigree (PMC7459290),IR49517_41_1_2_3 0.50; Basmathi_442 0.25; Ob678 0.12; IR4432_52_6_4 0.06
+At307,Bg2225_1,Bg96_3298,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3298 0.50; Bg2225_1 0.50
+At308,Bg2225_1,Bg2426_2,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg2426_2 0.50; Bg2225_1 0.50
+At309,IR70422_66_5_2,Bg98_2571,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR70422_66_5_2 0.50; Bg98_2571 0.50
+At311,At306,At03_105,6,0,,,Sri Lankan rice pedigree (PMC7459290),At03_105 0.50; IR49517_41_1_2_3 0.25; Basmathi_442 0.12; Ob678 0.06
+At353,Un13,Bg94_1,5,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.25; Bg94_1(R) 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+At354,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+At362,At85_2,Bg380,6,0,,,Sri Lankan rice pedigree (PMC7459290),At85_2 0.50; IR262 0.23; Remadja 0.23; Ob667 0.03
+At373,IR70422_66_5_2,Bg98_2571,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR70422_66_5_2 0.50; Bg98_2571 0.50
+At401,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+At402,Un33,Un34,3,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR4432_52_6_4 0.25; IR262 0.12; Remadja 0.12
+At405,At402,Basmathi_442,4,1,,,Sri Lankan rice pedigree (PMC7459290),Basmathi_442 0.50; Ob678 0.25; IR4432_52_6_4 0.12; IR262 0.06
+At66_2,,,0,1,yes,,named as a parent only,
+At85_2,,,0,1,yes,,named as a parent only,
+BaiXiang139,,,0,1,yes,,named as a parent only,
+BaiXiang139/GuiHui110,,,0,1,yes,,named as a parent only,
+BaiXiang139/HuangHuaZhan,,,0,1,yes,,named as a parent only,
+Banskathi,,,0,1,yes,,named as a parent only,
+Basmathi_442,,,0,1,yes,,named as a parent only,
+Bg11_11,H8,Engkatek,3,1,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Murungakayan_302 0.12; Mas 0.12
+Bg1203,,,0,1,yes,,named as a parent only,
+Bg12_1,,,0,2,yes,,named as a parent only,
+Bg1492,,,0,2,yes,,named as a parent only,
+Bg2225_1,,,0,2,yes,,named as a parent only,
+Bg2426_2,,,0,1,yes,,named as a parent only,
+Bg250,UnP1,UnP2,1,1,,,Sri Lankan rice pedigree (PMC7459290),UnP2 0.50; UnP1 0.50
+Bg251,ZX788,ZX788,1,0,,,Sri Lankan rice pedigree (PMC7459290),ZX788 1.00
+Bg252,Bg250,Bg250,2,0,,,Sri Lankan rice pedigree (PMC7459290),UnP2 0.50; UnP1 0.50
+Bg275_6,,,0,1,yes,,named as a parent only,
+Bg276_5,Ob678,Bg34_8,4,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR246 0.25; H501 0.12; Pachchaperumal 0.06
+Bg300,Bg367_7,Un12,2,4,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; Bg275_6 0.25; IR841 0.25
+Bg301,H4,,2,0,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+Bg304,Un31,Un32,2,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 0.50; Co_10 0.25; IR_50 0.25
+Bg305,Bg1203,Bg1492,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg1203 0.50; Bg1492 0.50
+Bg310,Bg300,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; Bg367_7 0.25; Bg275_6 0.12; IR841 0.12
+Bg34_6,IR8_246,Un21,3,0,,,Sri Lankan rice pedigree (PMC7459290),IR8_246 0.50; H501 0.25; Pachchaperumal 0.12; Mas 0.12
+Bg34_8,IR246,Un2,3,1,,,Sri Lankan rice pedigree (PMC7459290),IR246 0.50; H501 0.25; Pachchaperumal 0.12; Mas 0.12
+Bg350,Bg94_1,Un11,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.38; Bg401_1 0.25; H501 0.19; Dee_Geo_Woo_Gen 0.19
+Bg352,Bg380,Bg367_4,6,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.50; IR262 0.23; Remadja 0.23; Ob667 0.03
+Bg357,Un29,Un30,4,0,,,Sri Lankan rice pedigree (PMC7459290),Senerang_M_17 0.50; Bg797 0.25; Bg367_7 0.12; Bg275_6 0.06
+Bg358,Bg12_1,Bg1492,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg12_1 0.50; Bg1492 0.50
+Bg359,Bg379_2,,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
+Bg360,Un14,Senerang,2,1,,,Sri Lankan rice pedigree (PMC7459290),Senerang 0.50; IR36 0.50
+Bg366,Un25,Un26,4,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.38; Bg275_6 0.19; IR841 0.19; Bg731_2 0.12
+Bg367_4,,,0,1,yes,,named as a parent only,
+Bg367_7,,,0,1,yes,,named as a parent only,
+Bg369,Bg94_1,Nonabokra,3,0,,,Sri Lankan rice pedigree (PMC7459290),Nonabokra 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+Bg370,Un16,IR65515_47_2_1_91,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR65515_47_2_1_91 0.50; IR555178 0.25; 9_3R 0.25
+Bg374,Ld12_38_1,Bg360,3,0,,,Sri Lankan rice pedigree (PMC7459290),Ld12_38_1 0.50; Senerang 0.25; IR36 0.25
+Bg379_2,Un3,Bg96_3,2,2,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
+Bg38,Engkatek,Un6,3,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Murungakayan_302 0.12; Mas 0.12
+Bg380,Bg90_2,Un9,5,2,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.47; Remadja 0.47; Ob667 0.06
+Bg3_5,Un23,Engkatek,2,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Mas 0.25; Panduruwee 0.25
+Bg400,,,0,1,yes,,named as a parent only,
+Bg400_1,Ob678,Un4,3,2,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR20 0.25; Murungakayan_302 0.12; Mas 0.12
+Bg401_1,,,0,2,yes,,named as a parent only,
+Bg403,Bg379_2,,3,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
+Bg406,Un19,Ob678,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; Bg73_797 0.25; Ptb33 0.25
+Bg407,IR5,Panduruwee,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR5 0.50; Panduruwee 0.50
+Bg407H,Bg_CMS_1A,IR54742_22_19_3R,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg_CMS_1A 0.50; IR54742_22_19_3R 0.50
+Bg450,Bg12_1,IR42,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg12_1 0.50; IR42 0.50
+Bg454,MR1523,,1,0,,,Sri Lankan rice pedigree (PMC7459290),MR1523 1.00
+Bg455,Un27,Un28,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.25; IR46 0.25; Ob2547 0.25; CR9413 0.25
+Bg731_2,,,0,1,yes,,named as a parent only,
+Bg73_797,,,0,1,yes,,named as a parent only,
+Bg745,Podiwee_A8,,1,0,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 1.00
+Bg750,Ainantsao,Un5,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ainantsao 0.50; Pachchaperumal 0.50
+Bg797,,,0,1,yes,,named as a parent only,
+Bg90_2,IR262,Remadja,1,7,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; Remadja 0.50
+Bg94_1,IR262,Ld66,2,6,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; H501 0.25; Dee_Geo_Woo_Gen 0.25
+Bg94_1(R),,,0,1,yes,,named as a parent only,
+Bg94_2,IR262,Ld66,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; H501 0.25; Dee_Geo_Woo_Gen 0.25
+Bg96_1520,,,0,1,yes,,named as a parent only,
+Bg96_3,,,0,2,yes,,named as a parent only,
+Bg96_3298,,,0,1,yes,,named as a parent only,
+Bg98_2571,,,0,2,yes,,named as a parent only,
+Bg_CMS_1A,,,0,1,yes,,named as a parent only,
+BPT 5204,,,0,1,yes,,named as a parent only,
+Bw100,H501,Un22,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; H5 0.25; Podiwee_A8 0.25
+Bw242_5_5,,,0,4,yes,,named as a parent only,
+Bw248_1,,,0,1,yes,,named as a parent only,
+Bw259_3,,,0,3,yes,,named as a parent only,
+Bw266_7,Bw242_5_5,Un18,3,0,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Ob677 0.25; IR262 0.12; Remadja 0.12
+Bw267_3,Ld125,Bw248_1,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw248_1 0.50; Ld125 0.50
+Bw267_3_11M,,,0,2,yes,,named as a parent only,
+Bw272_6b,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
+Bw302,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
+Bw351,Bg90_2,Bg401_1,2,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; IR262 0.25; Remadja 0.25
+Bw361,IR36,Bw267_3_11M,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.50; IR36 0.50
+Bw363,IR36,Bw267_3_11M,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.50; IR36 0.50
+Bw364,Un15,Bg352,7,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.25; Ob2552 0.25; Bw259_3 0.12; Bw242_5_5 0.12
+Bw367,Bw361,Bg358,2,0,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.25; IR36 0.25; Bg12_1 0.25; Bg1492 0.25
+Bw372,Bg359,Bw267_3,4,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.38; Bw248_1 0.25; Ld125 0.25; Ptb33 0.12
+Bw400,Bw259_3,Bw242_5_5,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
+Bw451,Bg400,Bg11_11,4,2,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.50; Engkatek 0.25; Podiwee_A8 0.12; Murungakayan_302 0.06
+Bw452,Hondarawala_502,C104,1,0,,,Sri Lankan rice pedigree (PMC7459290),C104 0.50; Hondarawala_502 0.50
+Bw453,IR2071_586,Bg400_1,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR2071_586 0.50; Ob678 0.25; IR20 0.12; Murungakayan_302 0.06
+Bw78,H501,Un24,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; H5 0.25; Podiwee_A8 0.25
+C 20,,,0,1,yes,,named as a parent only,
+C104,,,0,2,yes,,named as a parent only,
+CB 04110,,,0,1,yes,,named as a parent only,
+CB 05501,,,0,1,yes,,named as a parent only,
+CB 08504,,,0,1,yes,,named as a parent only,
+CB 13805,,,0,1,yes,,named as a parent only,
+CB 17502,CO 51,Luanheden,2,0,,,open-access literature (PMC10882102),Luanheden 0.50; RR 272-1745 0.25; ADT 43 0.25
+CB 17561,CO 41,CB 08504,1,0,,,open-access literature (PMC10882102),CB 08504 0.50; CO 41 0.50
+CB 17573,CO 1,EC 725255,1,0,,,open-access literature (PMC10882102),CO 1 0.50; EC 725255 0.50
+CB 17597,ARD 6,CO 41,1,0,,,open-access literature (PMC10882102),ARD 6 0.50; CO 41 0.50
+CB 22504,CO 51,CB 13805,2,0,,,open-access literature (PMC10882102),CB 13805 0.50; RR 272-1745 0.25; ADT 43 0.25
+CO 1,,,0,1,yes,,named as a parent only,
+CO 41,,,0,2,yes,,named as a parent only,
+CO 49,C 20,RNR 52147,1,0,,,open-access literature (PMC10882102),RNR 52147 0.50; C 20 0.50
+CO 51,ADT 43,RR 272-1745,1,2,,,open-access literature (PMC10882102),RR 272-1745 0.50; ADT 43 0.50
+CO 53,PMK (R ) 3,Norungan,1,0,,,open-access literature (PMC10882102),PMK (R ) 3 0.50; Norungan 0.50
+CO 54,CB 04110,CB 05501,1,0,,,open-access literature (PMC10882102),CB 04110 0.50; CB 05501 0.50
+CO 55,ADT 43,GEB 24,1,0,,,open-access literature (PMC10882102),ADT 43 0.50; GEB 24 0.50
+Co_10,,,0,1,yes,,named as a parent only,
+CR 1009,,,0,1,yes,,named as a parent only,
+CR 94-721,,,0,1,yes,,named as a parent only,
+CR9413,,,0,1,yes,,named as a parent only,
+CT 6510-24-1-2.,,,0,1,yes,,named as a parent only,
+Dee_Geo_Woo_Gen,,,0,1,yes,,named as a parent only,
+EC 725255,,,0,1,yes,,named as a parent only,
+Engkatek,,,0,3,yes,,named as a parent only,
+GEB 24,,,0,1,yes,,named as a parent only,
+GuiFeng18,GuiHeFeng,MeiXiangZhan,2,0,,,open-access literature (PMC12899404),MeiXiangZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+GuiHeFeng,HeFengZhan,YueTaiZhan,1,9,,,open-access literature (PMC12899404),HeFengZhan 0.50; YueTaiZhan 0.50
+GuiNongFeng,GuiHeFeng,YeXiangZhan,2,0,,,open-access literature (PMC12899404),YeXiangZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+GuiYaXiang,GuiHeFeng,XiangChangMang,2,0,,,open-access literature (PMC12899404),XiangChangMang 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+GuiYu9Hao,,,0,1,yes,,named as a parent only,
+H10,Un1,H5,2,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.25; Mas 0.25
+H4,Murungakayan_302,Mas,1,6,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+H5,,,0,5,yes,,named as a parent only,
+H501,,,0,5,yes,,named as a parent only,
+H7,Un1,H5,2,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.25; Mas 0.25
+H8,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Murungakayan_302 0.25; Mas 0.25
+H9,Un17,Panduruwee,2,0,,,Sri Lankan rice pedigree (PMC7459290),Panduruwee 0.50; Mas 0.25; C104 0.25
+HeFengDao445,GuiHeFeng,GuiYu9Hao,2,0,,,open-access literature (PMC12899404),GuiYu9Hao 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+HeFengZhan,,,0,1,yes,,named as a parent only,
+HeXiFengZhan2Hao,HeXiXiang,GuiHeFeng,2,0,,,open-access literature (PMC12899404),HeXiXiang 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+HeXiXiang,,,0,1,yes,,named as a parent only,
+Hondarawala_502,,,0,1,yes,,named as a parent only,
+I.W.Ponni,,,0,1,yes,,named as a parent only,
+IET 16611,,,0,1,yes,,named as a parent only,
+IET 9911),,,0,1,yes,,named as a parent only,
+Improved White ponni,,,0,1,yes,,named as a parent only,
+IR 72022-46-2-3-2,,,0,1,yes,,named as a parent only,
+IR 78875,,,0,1,yes,,named as a parent only,
+IR 78877,,,0,1,yes,,named as a parent only,
+IR20,,,0,1,yes,,named as a parent only,
+IR2071_586,,,0,1,yes,,named as a parent only,
+IR246,,,0,1,yes,,named as a parent only,
+IR262,,,0,3,yes,,named as a parent only,
+IR36,,,0,3,yes,,named as a parent only,
+IR42,,,0,1,yes,,named as a parent only,
+IR4432_52_6_4,,,0,1,yes,,named as a parent only,
+IR46,,,0,1,yes,,named as a parent only,
+IR49517_41_1_2_3,,,0,1,yes,,named as a parent only,
+IR5,,,0,1,yes,,named as a parent only,
+IR54742_22_19_3R,,,0,1,yes,,named as a parent only,
+IR555178,,,0,1,yes,,named as a parent only,
+IR65515_47_2_1_91,,,0,1,yes,,named as a parent only,
+IR70422_66_5_2,,,0,2,yes,,named as a parent only,
+IR8,,,0,1,yes,,named as a parent only,
+IR841,,,0,1,yes,,named as a parent only,
+IR8_246,,,0,1,yes,,named as a parent only,
+IR_50,,,0,3,yes,,named as a parent only,
+IRRI 105,,,0,1,yes,,named as a parent only,
+IRRI 76569-259-1-2-1,,,0,1,yes,,named as a parent only,
+JGL 384,,,0,1,yes,,named as a parent only,
+JingYouXiang139,BaiXiang139,GuiHeFeng,2,0,,,open-access literature (PMC12899404),BaiXiang139 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+KDML 105/PSBRC 60,,,0,1,yes,,named as a parent only,
+Ld125,,,0,1,yes,,named as a parent only,
+Ld12_38_1,,,0,1,yes,,named as a parent only,
+Ld253,At04,At04,1,0,,,Sri Lankan rice pedigree (PMC7459290),At04 1.00
+Ld335,,,0,1,yes,,named as a parent only,
+Ld355,Bw451,IR50,5,1,,,Sri Lankan rice pedigree (PMC7459290),IR_50 0.50; Bg400 0.25; Engkatek 0.12; Podiwee_A8 0.06
+Ld356,Bw451,Bw351,5,0,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.25; Bg401_1 0.25; Engkatek 0.12; IR262 0.12
+Ld365,Ld335,Ld355,6,0,,,Sri Lankan rice pedigree (PMC7459290),Ld335 0.50; IR_50 0.25; Bg400 0.12; Engkatek 0.06
+Ld368,Ld4_9_11,Ld99_17_4,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld99_17_4 0.50; Ld4_9_11 0.50
+Ld371,Ld99_11_48,Bg96_1520,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld99_11_48 0.50; Bg96_1520 0.50
+Ld408,At01,Ld98_152,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld98_152 0.50; At01 0.50
+Ld4_9_11,,,0,1,yes,,named as a parent only,
+Ld66,H501,Dee_Geo_Woo_Gen,1,2,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Dee_Geo_Woo_Gen 0.50
+Ld98_152,,,0,1,yes,,named as a parent only,
+Ld99_11_48,,,0,1,yes,,named as a parent only,
+Ld99_17_4,,,0,1,yes,,named as a parent only,
+Luanheden,,,0,1,yes,,named as a parent only,
+Mas,,,0,5,yes,,named as a parent only,
+MDU 5,,,0,1,yes,,named as a parent only,
+MeiXiangZhan,,,0,1,yes,,named as a parent only,
+Mi273,H4,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+MR1523,,,0,1,yes,,named as a parent only,
+MTU 15,,,0,1,yes,,named as a parent only,
+Murungakayan_302,,,0,1,yes,,named as a parent only,
+NaFengZhan,GuiHeFeng,ZaoHui3Hao/GuiHui1561,2,0,,,open-access literature (PMC12899404),ZaoHui3Hao/GuiHui1561 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+NaGuXiang,GuiHeFeng,BaiXiang139/HuangHuaZhan,2,0,,,open-access literature (PMC12899404),BaiXiang139/HuangHuaZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+NaXiangSiMiao,GuiHeFeng,BaiXiang139/GuiHui110,2,0,,,open-access literature (PMC12899404),BaiXiang139/GuiHui110 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+NDR 9370018,,,0,1,yes,,named as a parent only,
+Nonabokra,,,0,1,yes,,named as a parent only,
+Norungan,,,0,1,yes,,named as a parent only,
+NR-12,IRRI 76569-259-1-2-1,CT 6510-24-1-2.,1,0,,,open-access literature (PMC11252161),CT 6510-24-1-2. 0.50; IRRI 76569-259-1-2-1 0.50
+NR-18,NDR 9370018,KDML 105/PSBRC 60,1,0,,,open-access literature (PMC11252161),KDML 105/PSBRC 60 0.50; NDR 9370018 0.50
+NR-19,Udaya,IET 16611,1,0,,,open-access literature (PMC11252161),IET 16611 0.50; Udaya 0.50
+NR-2,Sneha,RR 149-1129,1,0,,,open-access literature (PMC11252161),RR 149-1129 0.50; Sneha 0.50
+NR-3,MTU 15,Waikyaku,1,0,,,open-access literature (PMC11252161),Waikyaku 0.50; MTU 15 0.50
+NR-46,Pankaj,Podumoni,1,0,,,open-access literature (PMC11252161),Podumoni 0.50; Pankaj 0.50
+NR-5,ARC 6650,CR 94-721,1,0,,,open-access literature (PMC11252161),ARC 6650 0.50; CR 94-721 0.50
+NR-7,IR 78875,IR 78877,1,0,,,open-access literature (PMC11252161),IR 78875 0.50; IR 78877 0.50
+NR-9,IR 72022-46-2-3-2,IRRI 105,1,0,,,open-access literature (PMC11252161),IR 72022-46-2-3-2 0.50; IRRI 105 0.50
+Ob2547,,,0,1,yes,,named as a parent only,
+Ob2552,,,0,2,yes,,named as a parent only,
+Ob667,,,0,1,yes,,named as a parent only,
+Ob677,,,0,1,yes,,named as a parent only,
+Ob678,,,0,4,yes,,named as a parent only,
+Pachchaperumal,,,0,4,yes,,named as a parent only,
+Panduruwee,,,0,3,yes,,named as a parent only,
+Pankaj,,,0,1,yes,,named as a parent only,
+Pantdhan 10,,,0,1,yes,,named as a parent only,
+PMK (R ) 3,,,0,1,yes,,named as a parent only,
+Podiwee_A8,,,0,5,yes,,named as a parent only,
+Podumoni,,,0,1,yes,,named as a parent only,
+Pokkali,,,0,3,yes,,named as a parent only,
+Ptb33,,,0,2,yes,,named as a parent only,
+Remadja,,,0,1,yes,,named as a parent only,
+RNR 52147,,,0,1,yes,,named as a parent only,
+RR 149-1129,,,0,1,yes,,named as a parent only,
+RR 272-1745,,,0,1,yes,,named as a parent only,
+Senerang,,,0,1,yes,,named as a parent only,
+Senerang_M_17,,,0,1,yes,,named as a parent only,
+Sneha,,,0,1,yes,,named as a parent only,
+Udaya,,,0,1,yes,,named as a parent only,
+Un1,Pachchaperumal,Mas,1,3,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; Mas 0.50
+Un10,Bg401_1,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 1.00
+Un11,Un10,Bg94_1,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+Un12,IR841,Bg275_6,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg275_6 0.50; IR841 0.50
+Un13,Bg94_1(R),Bg400_1,4,1,,,Sri Lankan rice pedigree (PMC7459290),Bg94_1(R) 0.50; Ob678 0.25; IR20 0.12; Murungakayan_302 0.06
+Un14,IR36,,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR36 1.00
+Un15,Bw400,Ob2552,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.50; Bw259_3 0.25; Bw242_5_5 0.25
+Un16,IR555178,9_3R,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR555178 0.50; 9_3R 0.50
+Un17,C104,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; C104 0.50
+Un18,Ob677,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob677 0.50; IR262 0.25; Remadja 0.25
+Un19,Bg73_797,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg73_797 0.50; Ptb33 0.50
+Un2,Un1,H501,2,1,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Pachchaperumal 0.25; Mas 0.25
+Un20,Pachchaperumal,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; Mas 0.50
+Un21,Un20,H501,2,1,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Pachchaperumal 0.25; Mas 0.25
+Un22,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Podiwee_A8 0.50
+Un23,Panduruwee,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; Panduruwee 0.50
+Un24,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Podiwee_A8 0.50
+Un25,Bg300,,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; Bg275_6 0.25; IR841 0.25
+Un26,Bg300,Bg304,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 0.25; Bg367_7 0.25; Co_10 0.12; IR_50 0.12
+Un27,Ob2547,CR9413,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2547 0.50; CR9413 0.50
+Un28,IR46,Ob2552,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.50; IR46 0.50
+Un29,Bg797,Bg300,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg797 0.50; Bg367_7 0.25; Bg275_6 0.12; IR841 0.12
+Un3,Bg96_3,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.50; Ptb33 0.50
+Un30,Senerang_M_17,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Senerang_M_17 1.00
+Un31,Co_10,IR_50,1,1,,,Sri Lankan rice pedigree (PMC7459290),Co_10 0.50; IR_50 0.50
+Un32,Bg731_2,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 1.00
+Un33,IR4432_52_6_4,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR4432_52_6_4 0.50; IR262 0.25; Remadja 0.25
+Un34,Ob678,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 1.00
+Un4,IR20,H4,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR20 0.50; Murungakayan_302 0.25; Mas 0.25
+Un5,Pachchaperumal,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 1.00
+Un6,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Murungakayan_302 0.25; Mas 0.25
+Un7,Bg90_2,Ob667,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob667 0.50; IR262 0.25; Remadja 0.25
+Un8,Bg90_2,Un7,3,1,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.38; Remadja 0.38; Ob667 0.25
+Un9,Bg90_2,Un8,4,1,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.44; Remadja 0.44; Ob667 0.12
+UnP1,,,0,1,yes,,named as a parent only,
+UnP2,,,0,1,yes,,named as a parent only,
+Waikyaku,,,0,1,yes,,named as a parent only,
+WGL 14377,,,0,1,yes,,named as a parent only,
+XiangChangMang,,,0,1,yes,,named as a parent only,
+YeXiangZhan,,,0,1,yes,,named as a parent only,
+YueTaiZhan,,,0,1,yes,,named as a parent only,
+ZaoHui3Hao/GuiHui1561,,,0,1,yes,,named as a parent only,
+ZX788,,,0,1,yes,,named as a parent only,

@@ -1,25 +1,16 @@
 import { useEffect, useState } from 'react'
-import { loadPgdd, pgddOsatGeneUrl } from '../lib/externalLinks'
+import { loadPgdd, pgddGeneUrl } from '../lib/externalLinks'
 
-export default function PgddGeneBadge({ geneId }: { geneId: string }) {
-  const [url, setUrl] = useState<string | null>(null)
-  useEffect(() => {
-    let alive = true
-    loadPgdd().then(() => {
-      if (alive) setUrl(pgddOsatGeneUrl(geneId))
-    })
-    return () => { alive = false }
-  }, [geneId])
+/** Small "PGDD" badge beside a gene id: opens the gene's locus page in PGDD 2.0 (synteny, duplication type). */
+export default function PgddGeneBadge({ id }: { id: string }) {
+  const [ready, setReady] = useState(false)
+  useEffect(() => { let live = true; loadPgdd().then(() => live && setReady(true)); return () => { live = false } }, [])
+  const v11 = (id.trim().match(/Glyma\.\d{2}G\d{6}/i) ?? [''])[0]
+  const url = ready && v11 ? pgddGeneUrl(v11) : null
   if (!url) return null
   return (
-    <a
-      href={url}
-      target="_blank"
-      rel="noreferrer"
-      title={`Open ${geneId} in PGDD 2.0 (Osat) synteny & duplication viewer`}
-      className="inline-flex items-center rounded bg-indigo-100 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-800 hover:bg-indigo-200 dark:bg-indigo-900/50 dark:text-indigo-200"
-    >
-      PGDD
-    </a>
+    <a href={url} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}
+      className="ml-1 inline-flex items-center rounded border border-green-300 bg-green-50 px-1 font-sans text-[10px] font-semibold leading-4 text-green-800 hover:bg-green-100"
+      title={`Open ${v11} in PGDD 2.0: locus page, duplication type and synteny`}>PGDD</a>
   )
 }

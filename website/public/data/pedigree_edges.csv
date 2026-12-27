@@ -1,121 +1,299 @@
-parent,child,role,group
-Cina,Peta,female,indica
-Latisail,Peta,male,indica
-CO 18,TKM6,female,indica
-GEB 24,TKM6,male,indica
-Dee-Geo-Woo-Gen (DGWG),Taichung Native 1 (TN1),female,indica
-Tsai-Yuan-Chung,Taichung Native 1 (TN1),male,indica
-Peta,IR8,female,indica
-Dee-Geo-Woo-Gen (DGWG),IR8,male,indica
-Peta,IR5,female,indica
-Tangkai Rotan,IR5,male,indica
-IR262-24-3,IR20,female,indica
-TKM6,IR20,male,indica
-IR8,IR22,female,indica
-Tadukan,IR22,male,indica
-IR8,IR24,female,indica
-IR127-2-2,IR24,male,indica
-IR24,IR26,female,indica
-TKM6,IR26,male,indica
-IR1561-228-1-2,IR36,female,indica
-IR1737//CR94-13,IR36,male,indica
-IR2153-14-1-6-2,IR50,female,indica
-IR28//IR36,IR50,male,indica
-Nam Sagui 19,IR54,female,indica
-IR2071-88//IR2061-214,IR54,male,indica
-IR5657-33-2-1,IR64,female,indica
-IR2061-465-1-5-5,IR64,male,indica
-IR19661-9-2-3,IR72,female,indica
-IR15795-199-3-3//IR9129,IR72,male,indica
-IR24,IRBB21,female,indica
-O. longistaminata,IRBB21,male,indica
-IR64,IR64-Sub1,female,indica
-FR13A,IR64-Sub1,male,indica
-Swarna,Swarna-Sub1,female,indica
-FR13A,Swarna-Sub1,male,indica
-Nante 16 (mutant),Aijiaonante,female,indica
-Natural mutant,Aijiaonante,male,indica
-Guangchangai,Guangluai 4,female,indica
-Luceai 8,Guangluai 4,male,indica
-Zhenzhuai,Zhenshan 97,female,indica
-Shan-er-ai,Zhenshan 97,male,indica
-IR30,Minghui 63,female,indica
-Gui 630,Minghui 63,male,indica
-Zhenshan 97A,Shanyou 63,female,indica hybrid
-Minghui 63,Shanyou 63,male,indica hybrid
-Yangdao 2,93-11,female,indica
-Yangdao 4,93-11,male,indica
-Nongken 58S,Pei'ai 64S,female,indica/japonica
-Pei'ai 64,Pei'ai 64S,male,indica/japonica
-Pei'ai 64S,Liangyoupeijiu,female,two-line hybrid
-93-11,Liangyoupeijiu,male,two-line hybrid
-Qing'er'ai,Teqing,female,indica
-Te'ai,Teqing,male,indica
-Guiyangai 49,Guichao 2,female,indica
-Chaoyang 1,Guichao 2,male,indica
-1318,Shuhui 527,female,indica
-R881,Shuhui 527,male,indica
-Shuhui 527,R498 (Shuhui 498),female,indica
-Minghui 63,R498 (Shuhui 498),male,indica
-Huangxinzhan,Huanghuazhan,female,indica
-Fenghuazhan,Huanghuazhan,male,indica
-Morita-wase,Norin 1,female,japonica
-Rikuu 132,Norin 1,male,japonica
-Norin 8,Norin 22,female,japonica
-Norin 6,Norin 22,male,japonica
-Norin 22,Koshihikari,female,japonica
-Norin 1,Koshihikari,male,japonica
-Yamabiko,Nipponbare,female,japonica
-Sachikaze,Nipponbare,male,japonica
-Hatsunishiki,Sasanishiki,female,japonica
-Sasashigure,Sasanishiki,male,japonica
-Koshihikari,Akitakomachi,female,japonica
-Ou 292,Akitakomachi,male,japonica
-Koshihikari,Hitomebore,female,japonica
-Hatsuboshi,Hitomebore,male,japonica
-Kitaake-wase,Kitaake,female,japonica
-Koshihikari,Kitaake,male,japonica
-Milyang 23,Habataki,female,indica
-Suweon 258,Habataki,male,indica
-Milyang 42,Takanari,female,indica
-Milyang 25,Takanari,male,indica
-Taichung 65,Mahsuri,female,indica/japonica
-Mayang Ebos 80,Mahsuri,male,indica/japonica
-Vasishta,Swarna (MTU 7029),female,indica
-Mahsuri,Swarna (MTU 7029),male,indica
-GEB 24,Samba Mahsuri (BPT 5204),female,indica
-TN1//Mahsuri,Samba Mahsuri (BPT 5204),male,indica
-Taichung Native 1 (TN1),Jaya,female,indica
-T141,Jaya,male,indica
-Pusa 150,Pusa Basmati 1,female,aromatic
-Karnal Local,Pusa Basmati 1,male,aromatic
-Pusa 614-1-2,Pusa Basmati 1121,female,aromatic
-Pusa 614-2-4-3,Pusa Basmati 1121,male,aromatic
-Rajbhog (selection),Nagina 22 (N22),female,aus
-BR6,BRRI dhan 28,female,indica
-Purbachi,BRRI dhan 28,male,indica
-BG90-2,BRRI dhan 29,female,indica
-BR51-46-5,BRRI dhan 29,male,indica
-Marong-paroc (selection),Rexoro,female,tropical japonica
-Rexoro,Bluebonnet,female,tropical japonica
-Fortuna,Bluebonnet,male,tropical japonica
-Lebonnet,Lemont,female,tropical japonica
-CI9881/PI331581,Lemont,male,tropical japonica
-Lemont,Cypress,female,tropical japonica
-L-202,Cypress,male,tropical japonica
-Cypress,Cocodrie,female,tropical japonica
-L-202/Tebonnet,Cocodrie,male,tropical japonica
-Newbonnet,Wells,female,tropical japonica
-3/Lebonnet//CI9902,Wells,male,tropical japonica
-Caloro,Calrose,female,temperate japonica
-Calady,Calrose,male,temperate japonica
-IR8/CS-M3*2,M-202,female,temperate japonica
-10-7*2/M-101,M-202,male,temperate japonica
-O. glaberrima,CG14,female,O. glaberrima
-O. glaberrima,CG14,male,O. glaberrima
-WAB56-104,NERICA 1,female,interspecific
-CG14,NERICA 1,male,interspecific
-Vialone,Carnaroli,female,temperate japonica
-Lencino,Carnaroli,male,temperate japonica
-Vialone,Arborio,female,temperate japonica
-Lady Wright,Arborio,male,temperate japonica
+child,parent,role,source
+H4,Murungakayan_302,female,Sri Lankan rice pedigree (PMC7459290)
+H4,Mas,male,Sri Lankan rice pedigree (PMC7459290)
+Un1,Pachchaperumal,female,Sri Lankan rice pedigree (PMC7459290)
+Un1,Mas,male,Sri Lankan rice pedigree (PMC7459290)
+H7,Un1,female,Sri Lankan rice pedigree (PMC7459290)
+H7,H5,male,Sri Lankan rice pedigree (PMC7459290)
+H8,H4,female,Sri Lankan rice pedigree (PMC7459290)
+H8,Podiwee_A8,male,Sri Lankan rice pedigree (PMC7459290)
+H10,Un1,female,Sri Lankan rice pedigree (PMC7459290)
+H10,H5,male,Sri Lankan rice pedigree (PMC7459290)
+Un17,C104,female,Sri Lankan rice pedigree (PMC7459290)
+Un17,Mas,male,Sri Lankan rice pedigree (PMC7459290)
+H9,Un17,female,Sri Lankan rice pedigree (PMC7459290)
+H9,Panduruwee,male,Sri Lankan rice pedigree (PMC7459290)
+62_355,Pachchaperumal,female,Sri Lankan rice pedigree (PMC7459290)
+62_355,H5,male,Sri Lankan rice pedigree (PMC7459290)
+Bg11_11,H8,female,Sri Lankan rice pedigree (PMC7459290)
+Bg11_11,Engkatek,male,Sri Lankan rice pedigree (PMC7459290)
+Un20,Pachchaperumal,female,Sri Lankan rice pedigree (PMC7459290)
+Un20,Mas,male,Sri Lankan rice pedigree (PMC7459290)
+Un21,Un20,female,Sri Lankan rice pedigree (PMC7459290)
+Un21,H501,male,Sri Lankan rice pedigree (PMC7459290)
+Bg34_6,IR8_246,female,Sri Lankan rice pedigree (PMC7459290)
+Bg34_6,Un21,male,Sri Lankan rice pedigree (PMC7459290)
+Un2,Un1,female,Sri Lankan rice pedigree (PMC7459290)
+Un2,H501,male,Sri Lankan rice pedigree (PMC7459290)
+Bg34_8,IR246,female,Sri Lankan rice pedigree (PMC7459290)
+Bg34_8,Un2,male,Sri Lankan rice pedigree (PMC7459290)
+Ld66,H501,female,Sri Lankan rice pedigree (PMC7459290)
+Ld66,Dee_Geo_Woo_Gen,male,Sri Lankan rice pedigree (PMC7459290)
+Mi273,H4,female,Sri Lankan rice pedigree (PMC7459290)
+Mi273,H4,male,Sri Lankan rice pedigree (PMC7459290)
+Un23,Panduruwee,female,Sri Lankan rice pedigree (PMC7459290)
+Un23,Mas,male,Sri Lankan rice pedigree (PMC7459290)
+Bg3_5,Un23,female,Sri Lankan rice pedigree (PMC7459290)
+Bg3_5,Engkatek,male,Sri Lankan rice pedigree (PMC7459290)
+Bg94_1,IR262,female,Sri Lankan rice pedigree (PMC7459290)
+Bg94_1,Ld66,male,Sri Lankan rice pedigree (PMC7459290)
+Bg90_2,IR262,female,Sri Lankan rice pedigree (PMC7459290)
+Bg90_2,Remadja,male,Sri Lankan rice pedigree (PMC7459290)
+At16,IR8,female,Sri Lankan rice pedigree (PMC7459290)
+At16,H4,male,Sri Lankan rice pedigree (PMC7459290)
+Un24,Podiwee_A8,female,Sri Lankan rice pedigree (PMC7459290)
+Un24,H5,male,Sri Lankan rice pedigree (PMC7459290)
+Bw78,H501,female,Sri Lankan rice pedigree (PMC7459290)
+Bw78,Un24,male,Sri Lankan rice pedigree (PMC7459290)
+Bg94_2,IR262,female,Sri Lankan rice pedigree (PMC7459290)
+Bg94_2,Ld66,male,Sri Lankan rice pedigree (PMC7459290)
+Bg276_5,Ob678,female,Sri Lankan rice pedigree (PMC7459290)
+Bg276_5,Bg34_8,male,Sri Lankan rice pedigree (PMC7459290)
+Un22,Podiwee_A8,female,Sri Lankan rice pedigree (PMC7459290)
+Un22,H5,male,Sri Lankan rice pedigree (PMC7459290)
+Bw100,H501,female,Sri Lankan rice pedigree (PMC7459290)
+Bw100,Un22,male,Sri Lankan rice pedigree (PMC7459290)
+Un3,Bg96_3,female,Sri Lankan rice pedigree (PMC7459290)
+Un3,Ptb33,male,Sri Lankan rice pedigree (PMC7459290)
+Bg379_2,Un3,female,Sri Lankan rice pedigree (PMC7459290)
+Bg379_2,Bg96_3,male,Sri Lankan rice pedigree (PMC7459290)
+Un4,IR20,female,Sri Lankan rice pedigree (PMC7459290)
+Un4,H4,male,Sri Lankan rice pedigree (PMC7459290)
+Bg400_1,Ob678,female,Sri Lankan rice pedigree (PMC7459290)
+Bg400_1,Un4,male,Sri Lankan rice pedigree (PMC7459290)
+Un5,Pachchaperumal,female,Sri Lankan rice pedigree (PMC7459290)
+Bg750,Ainantsao,female,Sri Lankan rice pedigree (PMC7459290)
+Bg750,Un5,male,Sri Lankan rice pedigree (PMC7459290)
+Un18,Ob677,female,Sri Lankan rice pedigree (PMC7459290)
+Un18,Bg90_2,male,Sri Lankan rice pedigree (PMC7459290)
+Bw266_7,Bw242_5_5,female,Sri Lankan rice pedigree (PMC7459290)
+Bw266_7,Un18,male,Sri Lankan rice pedigree (PMC7459290)
+Bw267_3,Ld125,female,Sri Lankan rice pedigree (PMC7459290)
+Bw267_3,Bw248_1,male,Sri Lankan rice pedigree (PMC7459290)
+Bw272_6b,Bw259_3,female,Sri Lankan rice pedigree (PMC7459290)
+Bw272_6b,Bw242_5_5,male,Sri Lankan rice pedigree (PMC7459290)
+Un6,H4,female,Sri Lankan rice pedigree (PMC7459290)
+Un6,Podiwee_A8,male,Sri Lankan rice pedigree (PMC7459290)
+Bg38,Engkatek,female,Sri Lankan rice pedigree (PMC7459290)
+Bg38,Un6,male,Sri Lankan rice pedigree (PMC7459290)
+Bg407,IR5,female,Sri Lankan rice pedigree (PMC7459290)
+Bg407,Panduruwee,male,Sri Lankan rice pedigree (PMC7459290)
+Bg745,Podiwee_A8,female,Sri Lankan rice pedigree (PMC7459290)
+Un7,Bg90_2,female,Sri Lankan rice pedigree (PMC7459290)
+Un7,Ob667,male,Sri Lankan rice pedigree (PMC7459290)
+Un8,Bg90_2,female,Sri Lankan rice pedigree (PMC7459290)
+Un8,Un7,male,Sri Lankan rice pedigree (PMC7459290)
+Un9,Bg90_2,female,Sri Lankan rice pedigree (PMC7459290)
+Un9,Un8,male,Sri Lankan rice pedigree (PMC7459290)
+Bg380,Bg90_2,female,Sri Lankan rice pedigree (PMC7459290)
+Bg380,Un9,male,Sri Lankan rice pedigree (PMC7459290)
+Bg450,Bg12_1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg450,IR42,male,Sri Lankan rice pedigree (PMC7459290)
+Un10,Bg401_1,female,Sri Lankan rice pedigree (PMC7459290)
+Un11,Un10,female,Sri Lankan rice pedigree (PMC7459290)
+Un11,Bg94_1,male,Sri Lankan rice pedigree (PMC7459290)
+Bg350,Bg94_1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg350,Un11,male,Sri Lankan rice pedigree (PMC7459290)
+Bw351,Bg90_2,female,Sri Lankan rice pedigree (PMC7459290)
+Bw351,Bg401_1,male,Sri Lankan rice pedigree (PMC7459290)
+Un12,IR841,female,Sri Lankan rice pedigree (PMC7459290)
+Un12,Bg275_6,male,Sri Lankan rice pedigree (PMC7459290)
+Bg300,Bg367_7,female,Sri Lankan rice pedigree (PMC7459290)
+Bg300,Un12,male,Sri Lankan rice pedigree (PMC7459290)
+Bg301,H4,female,Sri Lankan rice pedigree (PMC7459290)
+Bw302,Bw259_3,female,Sri Lankan rice pedigree (PMC7459290)
+Bw302,Bw242_5_5,male,Sri Lankan rice pedigree (PMC7459290)
+Bw400,Bw259_3,female,Sri Lankan rice pedigree (PMC7459290)
+Bw400,Bw242_5_5,male,Sri Lankan rice pedigree (PMC7459290)
+Bw451,Bg400,female,Sri Lankan rice pedigree (PMC7459290)
+Bw451,Bg11_11,male,Sri Lankan rice pedigree (PMC7459290)
+At303,At66_2,female,Sri Lankan rice pedigree (PMC7459290)
+At303,Bg276_5,male,Sri Lankan rice pedigree (PMC7459290)
+Bg352,Bg380,female,Sri Lankan rice pedigree (PMC7459290)
+Bg352,Bg367_4,male,Sri Lankan rice pedigree (PMC7459290)
+Un13,Bg94_1(R),female,Sri Lankan rice pedigree (PMC7459290)
+Un13,Bg400_1,male,Sri Lankan rice pedigree (PMC7459290)
+At353,Un13,female,Sri Lankan rice pedigree (PMC7459290)
+At353,Bg94_1,male,Sri Lankan rice pedigree (PMC7459290)
+At354,Bg94_1,female,Sri Lankan rice pedigree (PMC7459290)
+At354,Pokkali,male,Sri Lankan rice pedigree (PMC7459290)
+At401,Bg94_1,female,Sri Lankan rice pedigree (PMC7459290)
+At401,Pokkali,male,Sri Lankan rice pedigree (PMC7459290)
+Un33,IR4432_52_6_4,female,Sri Lankan rice pedigree (PMC7459290)
+Un33,Bg90_2,male,Sri Lankan rice pedigree (PMC7459290)
+Un34,Ob678,female,Sri Lankan rice pedigree (PMC7459290)
+At402,Un33,female,Sri Lankan rice pedigree (PMC7459290)
+At402,Un34,male,Sri Lankan rice pedigree (PMC7459290)
+Bw452,Hondarawala_502,female,Sri Lankan rice pedigree (PMC7459290)
+Bw452,C104,male,Sri Lankan rice pedigree (PMC7459290)
+Bw453,IR2071_586,female,Sri Lankan rice pedigree (PMC7459290)
+Bw453,Bg400_1,male,Sri Lankan rice pedigree (PMC7459290)
+Un31,Co_10,female,Sri Lankan rice pedigree (PMC7459290)
+Un31,IR_50,male,Sri Lankan rice pedigree (PMC7459290)
+Un32,Bg731_2,female,Sri Lankan rice pedigree (PMC7459290)
+Bg304,Un31,female,Sri Lankan rice pedigree (PMC7459290)
+Bg304,Un32,male,Sri Lankan rice pedigree (PMC7459290)
+Bg403,Bg379_2,female,Sri Lankan rice pedigree (PMC7459290)
+Ld355,Bw451,female,Sri Lankan rice pedigree (PMC7459290)
+Ld355,IR_50,male,Sri Lankan rice pedigree (PMC7459290)
+Ld356,Bw451,female,Sri Lankan rice pedigree (PMC7459290)
+Ld356,Bw351,male,Sri Lankan rice pedigree (PMC7459290)
+Un29,Bg797,female,Sri Lankan rice pedigree (PMC7459290)
+Un29,Bg300,male,Sri Lankan rice pedigree (PMC7459290)
+Un30,Senerang_M_17,female,Sri Lankan rice pedigree (PMC7459290)
+Bg357,Un29,female,Sri Lankan rice pedigree (PMC7459290)
+Bg357,Un30,male,Sri Lankan rice pedigree (PMC7459290)
+At405,At402,female,Sri Lankan rice pedigree (PMC7459290)
+At405,Basmathi_442,male,Sri Lankan rice pedigree (PMC7459290)
+Bg358,Bg12_1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg358,Bg1492,male,Sri Lankan rice pedigree (PMC7459290)
+Bg359,Bg379_2,female,Sri Lankan rice pedigree (PMC7459290)
+Un14,IR36,female,Sri Lankan rice pedigree (PMC7459290)
+Bg360,Un14,female,Sri Lankan rice pedigree (PMC7459290)
+Bg360,Senerang,male,Sri Lankan rice pedigree (PMC7459290)
+Bg305,Bg1203,female,Sri Lankan rice pedigree (PMC7459290)
+Bg305,Bg1492,male,Sri Lankan rice pedigree (PMC7459290)
+Bw361,IR36,female,Sri Lankan rice pedigree (PMC7459290)
+Bw361,Bw267_3_11M,male,Sri Lankan rice pedigree (PMC7459290)
+At362,At85_2,female,Sri Lankan rice pedigree (PMC7459290)
+At362,Bg380,male,Sri Lankan rice pedigree (PMC7459290)
+Bw363,IR36,female,Sri Lankan rice pedigree (PMC7459290)
+Bw363,Bw267_3_11M,male,Sri Lankan rice pedigree (PMC7459290)
+At306,IR49517_41_1_2_3,female,Sri Lankan rice pedigree (PMC7459290)
+At306,At405,male,Sri Lankan rice pedigree (PMC7459290)
+Bg250,UnP1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg250,UnP2,male,Sri Lankan rice pedigree (PMC7459290)
+At307,Bg2225_1,female,Sri Lankan rice pedigree (PMC7459290)
+At307,Bg96_3298,male,Sri Lankan rice pedigree (PMC7459290)
+Un19,Bg73_797,female,Sri Lankan rice pedigree (PMC7459290)
+Un19,Ptb33,male,Sri Lankan rice pedigree (PMC7459290)
+Bg406,Un19,female,Sri Lankan rice pedigree (PMC7459290)
+Bg406,Ob678,male,Sri Lankan rice pedigree (PMC7459290)
+Bg407H,Bg_CMS_1A,female,Sri Lankan rice pedigree (PMC7459290)
+Bg407H,IR54742_22_19_3R,male,Sri Lankan rice pedigree (PMC7459290)
+Bg454,MR1523,female,Sri Lankan rice pedigree (PMC7459290)
+Un15,Bw400,female,Sri Lankan rice pedigree (PMC7459290)
+Un15,Ob2552,male,Sri Lankan rice pedigree (PMC7459290)
+Bw364,Un15,female,Sri Lankan rice pedigree (PMC7459290)
+Bw364,Bg352,male,Sri Lankan rice pedigree (PMC7459290)
+Ld365,Ld335,female,Sri Lankan rice pedigree (PMC7459290)
+Ld365,Ld355,male,Sri Lankan rice pedigree (PMC7459290)
+At308,Bg2225_1,female,Sri Lankan rice pedigree (PMC7459290)
+At308,Bg2426_2,male,Sri Lankan rice pedigree (PMC7459290)
+Un25,Bg300,female,Sri Lankan rice pedigree (PMC7459290)
+Un26,Bg300,female,Sri Lankan rice pedigree (PMC7459290)
+Un26,Bg304,male,Sri Lankan rice pedigree (PMC7459290)
+Bg366,Un25,female,Sri Lankan rice pedigree (PMC7459290)
+Bg366,Un26,male,Sri Lankan rice pedigree (PMC7459290)
+Ld408,At01,female,Sri Lankan rice pedigree (PMC7459290)
+Ld408,Ld98_152,male,Sri Lankan rice pedigree (PMC7459290)
+Bw367,Bw361,female,Sri Lankan rice pedigree (PMC7459290)
+Bw367,Bg358,male,Sri Lankan rice pedigree (PMC7459290)
+Ld368,Ld4_9_11,female,Sri Lankan rice pedigree (PMC7459290)
+Ld368,Ld99_17_4,male,Sri Lankan rice pedigree (PMC7459290)
+Bg369,Bg94_1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg369,Nonabokra,male,Sri Lankan rice pedigree (PMC7459290)
+Un16,IR555178,female,Sri Lankan rice pedigree (PMC7459290)
+Un16,9_3R,male,Sri Lankan rice pedigree (PMC7459290)
+Bg370,Un16,female,Sri Lankan rice pedigree (PMC7459290)
+Bg370,IR65515_47_2_1_91,male,Sri Lankan rice pedigree (PMC7459290)
+Ld371,Ld99_11_48,female,Sri Lankan rice pedigree (PMC7459290)
+Ld371,Bg96_1520,male,Sri Lankan rice pedigree (PMC7459290)
+Bw372,Bg359,female,Sri Lankan rice pedigree (PMC7459290)
+Bw372,Bw267_3,male,Sri Lankan rice pedigree (PMC7459290)
+At309,IR70422_66_5_2,female,Sri Lankan rice pedigree (PMC7459290)
+At309,Bg98_2571,male,Sri Lankan rice pedigree (PMC7459290)
+Bg310,Bg300,female,Sri Lankan rice pedigree (PMC7459290)
+Bg310,Pokkali,male,Sri Lankan rice pedigree (PMC7459290)
+Bg251,ZX788,female,Sri Lankan rice pedigree (PMC7459290)
+Bg251,ZX788,male,Sri Lankan rice pedigree (PMC7459290)
+At373,IR70422_66_5_2,female,Sri Lankan rice pedigree (PMC7459290)
+At373,Bg98_2571,male,Sri Lankan rice pedigree (PMC7459290)
+Un27,Ob2547,female,Sri Lankan rice pedigree (PMC7459290)
+Un27,CR9413,male,Sri Lankan rice pedigree (PMC7459290)
+Un28,IR46,female,Sri Lankan rice pedigree (PMC7459290)
+Un28,Ob2552,male,Sri Lankan rice pedigree (PMC7459290)
+Bg455,Un27,female,Sri Lankan rice pedigree (PMC7459290)
+Bg455,Un28,male,Sri Lankan rice pedigree (PMC7459290)
+At311,At306,female,Sri Lankan rice pedigree (PMC7459290)
+At311,At03_105,male,Sri Lankan rice pedigree (PMC7459290)
+Bg252,Bg250,female,Sri Lankan rice pedigree (PMC7459290)
+Bg252,Bg250,male,Sri Lankan rice pedigree (PMC7459290)
+Bg374,Ld12_38_1,female,Sri Lankan rice pedigree (PMC7459290)
+Bg374,Bg360,male,Sri Lankan rice pedigree (PMC7459290)
+Ld253,At04,female,Sri Lankan rice pedigree (PMC7459290)
+Ld253,At04,male,Sri Lankan rice pedigree (PMC7459290)
+ADT 45,IR_50,female,open-access literature (PMC10882102)
+ADT 45,ADT 37,male,open-access literature (PMC10882102)
+ADT 51,BPT 5204,female,open-access literature (PMC10882102)
+ADT 51,Improved White ponni,male,open-access literature (PMC10882102)
+ADT 52,CR 1009,female,open-access literature (PMC10882102)
+ADT 52,ADT 49,male,open-access literature (PMC10882102)
+ADT 53,ADT 43,female,open-access literature (PMC10882102)
+ADT 53,JGL 384,male,open-access literature (PMC10882102)
+ADT 54,I.W.Ponni,female,open-access literature (PMC10882102)
+ADT 54,Banskathi,male,open-access literature (PMC10882102)
+ADT 56,WGL 14377,female,open-access literature (PMC10882102)
+ADT 56,MDU 5,male,open-access literature (PMC10882102)
+ADT 57,ADT (R) 45,female,open-access literature (PMC10882102)
+ADT 57,ACK 03002,male,open-access literature (PMC10882102)
+ANNA R 4,Pantdhan 10,female,open-access literature (PMC10882102)
+ANNA R 4,IET 9911),male,open-access literature (PMC10882102)
+CB 17502,CO 51,female,open-access literature (PMC10882102)
+CB 17502,Luanheden,male,open-access literature (PMC10882102)
+CB 17561,CO 41,female,open-access literature (PMC10882102)
+CB 17561,CB 08504,male,open-access literature (PMC10882102)
+CB 17573,CO 1,female,open-access literature (PMC10882102)
+CB 17573,EC 725255,male,open-access literature (PMC10882102)
+CB 17597,ARD 6,female,open-access literature (PMC10882102)
+CB 17597,CO 41,male,open-access literature (PMC10882102)
+CB 22504,CO 51,female,open-access literature (PMC10882102)
+CB 22504,CB 13805,male,open-access literature (PMC10882102)
+CO 49,C 20,female,open-access literature (PMC10882102)
+CO 49,RNR 52147,male,open-access literature (PMC10882102)
+CO 51,ADT 43,female,open-access literature (PMC10882102)
+CO 51,RR 272-1745,male,open-access literature (PMC10882102)
+CO 53,PMK (R ) 3,female,open-access literature (PMC10882102)
+CO 53,Norungan,male,open-access literature (PMC10882102)
+CO 54,CB 04110,female,open-access literature (PMC10882102)
+CO 54,CB 05501,male,open-access literature (PMC10882102)
+CO 55,ADT 43,female,open-access literature (PMC10882102)
+CO 55,GEB 24,male,open-access literature (PMC10882102)
+GuiFeng18,GuiHeFeng,female,open-access literature (PMC12899404)
+GuiFeng18,MeiXiangZhan,male,open-access literature (PMC12899404)
+GuiHeFeng,HeFengZhan,female,open-access literature (PMC12899404)
+GuiHeFeng,YueTaiZhan,male,open-access literature (PMC12899404)
+GuiNongFeng,GuiHeFeng,female,open-access literature (PMC12899404)
+GuiNongFeng,YeXiangZhan,male,open-access literature (PMC12899404)
+GuiYaXiang,GuiHeFeng,female,open-access literature (PMC12899404)
+GuiYaXiang,XiangChangMang,male,open-access literature (PMC12899404)
+HeFengDao445,GuiHeFeng,female,open-access literature (PMC12899404)
+HeFengDao445,GuiYu9Hao,male,open-access literature (PMC12899404)
+HeXiFengZhan2Hao,HeXiXiang,female,open-access literature (PMC12899404)
+HeXiFengZhan2Hao,GuiHeFeng,male,open-access literature (PMC12899404)
+JingYouXiang139,BaiXiang139,female,open-access literature (PMC12899404)
+JingYouXiang139,GuiHeFeng,male,open-access literature (PMC12899404)
+NaFengZhan,GuiHeFeng,female,open-access literature (PMC12899404)
+NaFengZhan,ZaoHui3Hao/GuiHui1561,male,open-access literature (PMC12899404)
+NaGuXiang,GuiHeFeng,female,open-access literature (PMC12899404)
+NaGuXiang,BaiXiang139/HuangHuaZhan,male,open-access literature (PMC12899404)
+NaXiangSiMiao,GuiHeFeng,female,open-access literature (PMC12899404)
+NaXiangSiMiao,BaiXiang139/GuiHui110,male,open-access literature (PMC12899404)
+NR-12,IRRI 76569-259-1-2-1,female,open-access literature (PMC11252161)
+NR-12,CT 6510-24-1-2.,male,open-access literature (PMC11252161)
+NR-18,NDR 9370018,female,open-access literature (PMC11252161)
+NR-18,KDML 105/PSBRC 60,male,open-access literature (PMC11252161)
+NR-19,Udaya,female,open-access literature (PMC11252161)
+NR-19,IET 16611,male,open-access literature (PMC11252161)
+NR-2,Sneha,female,open-access literature (PMC11252161)
+NR-2,RR 149-1129,male,open-access literature (PMC11252161)
+NR-3,MTU 15,female,open-access literature (PMC11252161)
+NR-3,Waikyaku,male,open-access literature (PMC11252161)
+NR-46,Pankaj,female,open-access literature (PMC11252161)
+NR-46,Podumoni,male,open-access literature (PMC11252161)
+NR-5,ARC 6650,female,open-access literature (PMC11252161)
+NR-5,CR 94-721,male,open-access literature (PMC11252161)
+NR-7,IR 78875,female,open-access literature (PMC11252161)
+NR-7,IR 78877,male,open-access literature (PMC11252161)
+NR-9,IR 72022-46-2-3-2,female,open-access literature (PMC11252161)
+NR-9,IRRI 105,male,open-access literature (PMC11252161)
