@@ -1,0 +1,1110 @@
+{
+ "crosses": {
+  "Nipponbare x T65": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "T65",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Koshihikari x Nona Bokra": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "Nona Bokra",
+     "node": "Nonabokra",
+     "found": true
+    }
+   ],
+   "records": 2
+  },
+  "Congguang 41 x Milyang 23": {
+   "parents": [
+    {
+     "name": "Congguang 41",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IR36 x Genjah Wangkal (IRGC 35652)": {
+   "parents": [
+    {
+     "name": "IR36",
+     "node": "IR36",
+     "found": true
+    },
+    {
+     "name": "Genjah Wangkal (IRGC 35652)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 3
+  },
+  "Nipponbare x Kasalath": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "Kasalath",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 108
+  },
+  "Akihikari x IRAT109": {
+   "parents": [
+    {
+     "name": "Akihikari",
+     "node": "Akihikari",
+     "found": true
+    },
+    {
+     "name": "IRAT109",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 13
+  },
+  "Hwaseongbyeo x HG101": {
+   "parents": [
+    {
+     "name": "Hwaseongbyeo",
+     "node": "Hwaseongbyeo",
+     "found": true
+    },
+    {
+     "name": "HG101",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Asominori x IR24": {
+   "parents": [
+    {
+     "name": "Asominori",
+     "node": "Asominori",
+     "found": true
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 34
+  },
+  "Koshihikari x Kasalath": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "Kasalath",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 12
+  },
+  "IR36 x Dular": {
+   "parents": [
+    {
+     "name": "IR36",
+     "node": "IR36",
+     "found": true
+    },
+    {
+     "name": "Dular",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Jinbubyeo x IR65482-7-216-1-2": {
+   "parents": [
+    {
+     "name": "Jinbubyeo",
+     "node": "Jinbubyeo",
+     "found": true
+    },
+    {
+     "name": "IR65482-7-216-1-2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "IR36 x Nekken2": {
+   "parents": [
+    {
+     "name": "IR36",
+     "node": "IR36",
+     "found": true
+    },
+    {
+     "name": "Nekken2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 8
+  },
+  "Kinmaze x DV85": {
+   "parents": [
+    {
+     "name": "Kinmaze",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "DV85",
+     "node": "DV85",
+     "found": true
+    }
+   ],
+   "records": 10
+  },
+  "IR72 x IR69093-41-3-2": {
+   "parents": [
+    {
+     "name": "IR72",
+     "node": "IR72",
+     "found": true
+    },
+    {
+     "name": "IR69093-41-3-2",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 11
+  },
+  "Koshihikari x Kahei": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "Kahei",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Koshihikari x Akihikari": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "Akihikari",
+     "node": "Akihikari",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "Norin 29 x Sensho": {
+   "parents": [
+    {
+     "name": "Norin 29",
+     "node": "Norin29",
+     "found": true
+    },
+    {
+     "name": "Sensho",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "IR24 x IRBB4": {
+   "parents": [
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    },
+    {
+     "name": "IRBB4",
+     "node": "IRBB4",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 23 x Gihobyeo": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Gihobyeo",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 9
+  },
+  "Basmati 370 x ASD16": {
+   "parents": [
+    {
+     "name": "Basmati 370",
+     "node": "Basmati370",
+     "found": true
+    },
+    {
+     "name": "ASD16",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Palawan x IR42": {
+   "parents": [
+    {
+     "name": "Palawan",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR42",
+     "node": "IR42",
+     "found": true
+    }
+   ],
+   "records": 10
+  },
+  "W207-2 x Nipponbare": {
+   "parents": [
+    {
+     "name": "W207-2",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IRBB4 x IR24": {
+   "parents": [
+    {
+     "name": "IRBB4",
+     "node": "IRBB4",
+     "found": true
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Norin-PL2 x Kinuhikari": {
+   "parents": [
+    {
+     "name": "Norin-PL2",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Kinuhikari",
+     "node": "Kinuhikari",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Congguang 4lA x Milyang 23": {
+   "parents": [
+    {
+     "name": "Congguang 4lA",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IR24 x Asominori": {
+   "parents": [
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    },
+    {
+     "name": "Asominori",
+     "node": "Asominori",
+     "found": true
+    }
+   ],
+   "records": 6
+  },
+  "Norin 1 x Tadikan": {
+   "parents": [
+    {
+     "name": "Norin 1",
+     "node": "Norin1",
+     "found": true
+    },
+    {
+     "name": "Tadikan",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "IR20 x 63-83": {
+   "parents": [
+    {
+     "name": "IR20",
+     "node": "IR20",
+     "found": true
+    },
+    {
+     "name": "63-83",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "M-202 x IR50": {
+   "parents": [
+    {
+     "name": "M-202",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR50",
+     "node": "IR_50",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "Milyang 23 x Milyang 23": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 23 x Akihikari": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Akihikari",
+     "node": "Akihikari",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "IR50/Tatsumimochi x Miyukimochi": {
+   "parents": [
+    {
+     "name": "IR50",
+     "node": "IR_50",
+     "found": true
+    },
+    {
+     "name": "Tatsumimochi",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Miyukimochi",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Asominori x IR29": {
+   "parents": [
+    {
+     "name": "Asominori",
+     "node": "Asominori",
+     "found": true
+    },
+    {
+     "name": "IR29",
+     "node": "IR29",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Asominori x IR31": {
+   "parents": [
+    {
+     "name": "Asominori",
+     "node": "Asominori",
+     "found": true
+    },
+    {
+     "name": "IR31",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Norin 12 x Koshihikari": {
+   "parents": [
+    {
+     "name": "Norin 12",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Moritawase x Koshihikari": {
+   "parents": [
+    {
+     "name": "Moritawase",
+     "node": "Moritawase",
+     "found": true
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "Nipponbare x NIL (Hd4)": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "NIL (Hd4)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Nipponbare x NIL (Hd5)": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "NIL (Hd5)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 23 x Hapcheonaengmi 3": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Hapcheonaengmi 3",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Nipponbare x URK72": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "URK72",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Koshihikari x Habataki": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "Habataki",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Dasanbyeo x TR22183": {
+   "parents": [
+    {
+     "name": "Dasanbyeo",
+     "node": "Dasanbyeo",
+     "found": true
+    },
+    {
+     "name": "TR22183",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "IRBB3 x IR24": {
+   "parents": [
+    {
+     "name": "IRBB3",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "MS-Koshihikari,FR-Koshihikari\" x Koshihikari": {
+   "parents": [
+    {
+     "name": "MS-Koshihikari,FR-Koshihikari\"",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IRBB- 5 x IR24": {
+   "parents": [
+    {
+     "name": "IRBB- 5",
+     "node": "IRBB5",
+     "found": true
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 23 x Jileng 1": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Jileng 1",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Nona Bokra x Koshihikari": {
+   "parents": [
+    {
+     "name": "Nona Bokra",
+     "node": "Nonabokra",
+     "found": true
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 2
+  },
+  "98SQ1496 x Koshihikari": {
+   "parents": [
+    {
+     "name": "98SQ1496",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "SL-407 (Sasanishiki/Habataki//Sasanishiki) x Sasanishiki": {
+   "parents": [
+    {
+     "name": "SL-407 (Sasanishiki",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Habataki",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Sasanishiki)",
+     "node": "Sasanishiki",
+     "found": true
+    },
+    {
+     "name": "Sasanishiki",
+     "node": "Sasanishiki",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "SL-407 (Sasanishiki/Habataki//Sasanishiki) x Habataki": {
+   "parents": [
+    {
+     "name": "SL-407 (Sasanishiki",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Habataki",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Sasanishiki)",
+     "node": "Sasanishiki",
+     "found": true
+    },
+    {
+     "name": "Habataki",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "IRBB7 x IR24": {
+   "parents": [
+    {
+     "name": "IRBB7",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IRBB10A x IR24": {
+   "parents": [
+    {
+     "name": "IRBB10A",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Nipponbare x IRBB5": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "IRBB5",
+     "node": "IRBB5",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "IR20 x IR55178-3B-9-3": {
+   "parents": [
+    {
+     "name": "IR20",
+     "node": "IR20",
+     "found": true
+    },
+    {
+     "name": "IR55178-3B-9-3",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 7
+  },
+  "Nekken-1 x IR36": {
+   "parents": [
+    {
+     "name": "Nekken-1",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR36",
+     "node": "IR36",
+     "found": true
+    }
+   ],
+   "records": 2
+  },
+  "BG90-2 x RS-16(Oryza glumaepatula)": {
+   "parents": [
+    {
+     "name": "BG90-2",
+     "node": "Bg90_2",
+     "found": true
+    },
+    {
+     "name": "RS-16(Oryza glumaepatula)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "IR36 x TNAULFR831311": {
+   "parents": [
+    {
+     "name": "IR36",
+     "node": "IR36",
+     "found": true
+    },
+    {
+     "name": "TNAULFR831311",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 6
+  },
+  "Nipponbare x CSSL29": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    },
+    {
+     "name": "CSSL29",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 23 x Oryza glaberrima (accession IRGC No. 103544)": {
+   "parents": [
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    },
+    {
+     "name": "Oryza glaberrima (accession IRGC No. 103544)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 8
+  },
+  "RD21A x IR24": {
+   "parents": [
+    {
+     "name": "RD21A",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "IR42 x Palawan": {
+   "parents": [
+    {
+     "name": "IR42",
+     "node": "IR42",
+     "found": true
+    },
+    {
+     "name": "Palawan",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "SNU-SG1 x Milyang 23": {
+   "parents": [
+    {
+     "name": "SNU-SG1",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Milyang 23",
+     "node": "Milyang23",
+     "found": true
+    }
+   ],
+   "records": 6
+  },
+  "IR24 x IR-BB1, Kogyoku\"": {
+   "parents": [
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    },
+    {
+     "name": "IR-BB1, Kogyoku\"",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "IR24 x introgressed line, IL55, derived from japonica rice Asominori\"": {
+   "parents": [
+    {
+     "name": "IR24",
+     "node": "IR24",
+     "found": true
+    },
+    {
+     "name": "introgressed line, IL55, derived from japonica rice Asominori\"",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  },
+  "ostd(t) x Nipponbare": {
+   "parents": [
+    {
+     "name": "ostd(t)",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "SL207 x Koshihikari": {
+   "parents": [
+    {
+     "name": "SL207",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 3
+  },
+  "Akihikari x DH92(Koshihikari x Akihikari DHL line)": {
+   "parents": [
+    {
+     "name": "Akihikari",
+     "node": "Akihikari",
+     "found": true
+    },
+    {
+     "name": "DH92(Koshihikari",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Akihikari DHL line)",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 4
+  },
+  "CSSL(Koshihikari x Kasalath) x Koshihikari": {
+   "parents": [
+    {
+     "name": "CSSL(Koshihikari",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Kasalath)",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    }
+   ],
+   "records": 4
+  },
+  "F2 (IAS39/\u200bIR24)": {
+   "parents": [
+    {
+     "name": "F2 (IAS39",
+     "node": null,
+     "found": false
+    },
+    {
+     "name": "\u200bIR24)",
+     "node": "IR24",
+     "found": true
+    }
+   ],
+   "records": 1
+  },
+  "Koshihikari/SL2524": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "SL2524",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 2
+  },
+  "Koshihikari/SL3237": {
+   "parents": [
+    {
+     "name": "Koshihikari",
+     "node": "Koshihikari",
+     "found": true
+    },
+    {
+     "name": "SL3237",
+     "node": null,
+     "found": false
+    }
+   ],
+   "records": 1
+  }
+ },
+ "n_crosses_seen": 374,
+ "n_crosses_linked": 71,
+ "n_parents": 555,
+ "n_resolved": 85,
+ "coverage_percent": 15.3,
+ "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
+}
