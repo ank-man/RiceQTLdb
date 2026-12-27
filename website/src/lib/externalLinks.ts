@@ -224,10 +224,10 @@ export function referenceUrl(doi?: string | null, reference?: string | null): st
 // ---- PGDD 2.0 (Plant Genome Duplication Database) ---------------------------------------------------
 // Rice there is genome "Glyma": IRGSP-1.0 a4 (Nipponbare reference genome, IRGSP-1.0 (GCF_001433935.1)) genes, ids Glyma_<gene>.1.
 export const PGDD = 'https://chibba.agtec.uga.edu'
-export const PGDD_CODE = 'Glyma'
+export const PGDD_CODE = 'Osat'
 /** Genomes with precomputed collinearity against Glyma in PGDD. */
 export const PGDD_PARTNERS: [string, string][] = [
-  ['Glyso', 'wild rice (G. soja)'], ['Pvu2', 'common bean'], ['Vun', 'cowpea'], ['Medtr', 'Medicago truncatula'], ['Ahy', 'peanut'],
+  ['Sbic', 'sorghum'], ['ZmayB735', 'maize'], ['HvulMorex', 'barley'], ['Bdis', 'Brachypodium'], ['Sita', 'foxtail millet'],
 ]
 export function loadPgdd(): Promise<void> {
   return Promise.resolve()

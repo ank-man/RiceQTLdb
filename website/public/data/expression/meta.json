@@ -1,65 +1,50 @@
 {
-  "species": "Oryza sativa (IRGSP-1.0 Nipponbare)",
-  "accession": "E-MTAB-2039",
-  "title": "Oryza sativa Japonica developmental tissue RNA-seq atlas (EBI Expression Atlas)",
-  "doi": "10.1111/j.1365-313X.2012.05105.x",
-  "source_url": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-2039/Results",
-  "tissues": [
-    {
-      "id": "g8",
-      "label": "Leaf",
-      "full_label": "leaf",
-      "group": "Leaf"
-    },
-    {
-      "id": "g5",
-      "label": "Early inflor.",
-      "full_label": "early inflorescence",
-      "group": "Panicle"
-    },
-    {
-      "id": "g2",
-      "label": "Emerging inflor.",
-      "full_label": "emerging inflorescence",
-      "group": "Panicle"
-    },
-    {
-      "id": "g6",
-      "label": "Anther",
-      "full_label": "anther",
-      "group": "Flower"
-    },
-    {
-      "id": "g1",
-      "label": "Pistil",
-      "full_label": "pistil",
-      "group": "Flower"
-    },
-    {
-      "id": "g7",
-      "label": "Seed 5 DAP",
-      "full_label": "seed 5 days after pollination",
-      "group": "Grain"
-    },
-    {
-      "id": "g3",
-      "label": "Seed 10 DAP",
-      "full_label": "seed 10 days after pollination",
-      "group": "Grain"
-    },
-    {
-      "id": "g4",
-      "label": "Embryo",
-      "full_label": "embryo",
-      "group": "Grain"
-    },
-    {
-      "id": "g9",
-      "label": "Endosperm",
-      "full_label": "endosperm",
-      "group": "Grain"
-    }
-  ],
-  "total_genes": 35627,
-  "expressed_genes": 27142
+ "tissues": [
+  "leaf",
+  "early inflorescence",
+  "emerging inflorescence",
+  "anther",
+  "pistil",
+  "seed 5 days after pollination",
+  "seed 10 days after pollination",
+  "embryo",
+  "endosperm"
+ ],
+ "tissue_group": [
+  "Leaf",
+  "Panicle",
+  "Panicle",
+  "Flower",
+  "Flower",
+  "Grain",
+  "Grain",
+  "Grain",
+  "Grain"
+ ],
+ "groups": [
+  "Leaf",
+  "Panicle",
+  "Flower",
+  "Grain"
+ ],
+ "samples_per_tissue": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "n_samples": 9,
+ "n_genes": 35627,
+ "n_expressed": 27142,
+ "n_grain_preferential": 1008,
+ "pref_group": "Grain",
+ "assembly": "IRGSP-1.0",
+ "source": "Oryza sativa (IRGSP-1.0 Nipponbare)",
+ "doi": "https://www.ebi.ac.uk/gxa/experiments/E-MTAB-2039/Results",
+ "accession": "E-MTAB-2039"
 }
