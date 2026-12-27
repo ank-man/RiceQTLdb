@@ -3,22 +3,23 @@
  "n_windows": 380,
  "n_perm": 1000,
  "fdr": 0.01,
- "threshold_studies": 36,
- "records_placed": 20244,
+ "threshold_studies": 42,
+ "records_placed": 19804,
  "studies_placed": 298,
- "n_sig_windows": 7,
- "n_hotspots": 7,
- "genome_fraction": 0.0184,
- "fraction_records_in_hotspots": 0.0591,
+ "n_sig_windows": 5,
+ "n_hotspots": 5,
+ "genome_fraction": 0.0132,
+ "fraction_records_in_hotspots": 0.0528,
+ "null_model": "weighted by gene density, exponent 0.28 fitted from this species",
+ "null_gene_exponent": 0.28,
  "null_mean": 20.205,
- "null_p99": 29.0,
+ "null_p99": 31.0,
  "by_chromosome": {
   "2": 1,
   "3": 1,
-  "4": 2,
+  "4": 1,
   "5": 1,
-  "6": 1,
-  "9": 1
+  "6": 1
  },
  "method": "Each study counts once per 1-Mb window; the null keeps every study its number of occupied windows and places them uniformly over the assembly (1000 permutations, Benjamini-Hochberg q < 0.01); adjacent significant windows merge."
 }

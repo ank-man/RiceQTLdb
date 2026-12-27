@@ -6,9 +6,9 @@
    "path": "candidate_genes.csv",
    "file": "candidate_genes.csv",
    "description": "Genes the studies name as candidates.",
-   "rows": 6687,
+   "rows": 6422,
    "columns": 13,
-   "bytes": 1077271
+   "bytes": 1033676
   },
   {
    "group": "Other",
@@ -48,7 +48,7 @@
    "description": "Every 1-Mb window with its study count and q value.",
    "rows": 380,
    "columns": 8,
-   "bytes": 15557
+   "bytes": 15492
   },
   {
    "group": "Analyses",
@@ -56,9 +56,9 @@
    "path": "hotspots.csv",
    "file": "hotspots.csv",
    "description": "Regions where more independent studies map loci than chance gives.",
-   "rows": 7,
+   "rows": 5,
    "columns": 15,
-   "bytes": 5556
+   "bytes": 4033
   },
   {
    "group": "Other",
@@ -106,9 +106,9 @@
    "path": "metaqtl_computed.csv",
    "file": "metaqtl_computed.csv",
    "description": "Metaqtl computed",
-   "rows": 611,
+   "rows": 561,
    "columns": 21,
-   "bytes": 219020
+   "bytes": 202931
   },
   {
    "group": "Other",
@@ -118,7 +118,7 @@
    "description": "Metaqtl computed coverage",
    "rows": 3367,
    "columns": 7,
-   "bytes": 232937
+   "bytes": 233020
   },
   {
    "group": "Other",
@@ -126,9 +126,9 @@
    "path": "metaqtl_computed_members.csv",
    "file": "metaqtl_computed_members.csv",
    "description": "Metaqtl computed members",
-   "rows": 4778,
+   "rows": 4037,
    "columns": 10,
-   "bytes": 715445
+   "bytes": 548076
   },
   {
    "group": "Other",
@@ -216,9 +216,9 @@
    "path": "publications.csv",
    "file": "publications.csv",
    "description": "The studies behind the records.",
-   "rows": 1500,
+   "rows": 1499,
    "columns": 14,
-   "bytes": 361778
+   "bytes": 368248
   },
   {
    "group": "Records",
@@ -226,9 +226,19 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 159005,
-   "columns": 31,
-   "bytes": 37674781
+   "rows": 119428,
+   "columns": 32,
+   "bytes": 30787452
+  },
+  {
+   "group": "Other",
+   "title": "Record accounting",
+   "path": "record_accounting.csv",
+   "file": "record_accounting.csv",
+   "description": "Record accounting",
+   "rows": 5,
+   "columns": 4,
+   "bytes": 318
   },
   {
    "group": "Other",
@@ -242,13 +252,23 @@
   },
   {
    "group": "Other",
+   "title": "Cross links",
+   "path": "cross_links.json",
+   "file": "cross_links.json",
+   "description": "Cross links",
+   "rows": null,
+   "columns": null,
+   "bytes": 17546
+  },
+  {
+   "group": "Other",
    "title": "Homoeolog blocks",
    "path": "homoeolog_blocks.json",
    "file": "homoeolog_blocks.json",
    "description": "Homoeolog blocks",
    "rows": null,
    "columns": null,
-   "bytes": 2
+   "bytes": 23420
   },
   {
    "group": "Analyses",
@@ -258,7 +278,7 @@
    "description": "Hotspots summary",
    "rows": null,
    "columns": null,
-   "bytes": 621
+   "bytes": 723
   },
   {
    "group": "Other",
@@ -268,7 +288,7 @@
    "description": "Landscape",
    "rows": null,
    "columns": null,
-   "bytes": 32429
+   "bytes": 31847
   },
   {
    "group": "Other",
@@ -298,7 +318,7 @@
    "description": "Pedigree graph",
    "rows": null,
    "columns": null,
-   "bytes": 19770
+   "bytes": 104784
   },
   {
    "group": "Pedigree",
