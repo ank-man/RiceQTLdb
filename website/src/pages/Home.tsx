@@ -67,8 +67,10 @@ export default function Home() {
     <div className="space-y-14">
       {/* SEARCH FIRST */}
       <section className="relative overflow-hidden rounded-2xl px-4 shadow-sm sm:px-6">
-        <img src={`${BASE}images/rice-hero.jpg`} alt="Rice field in Arkansas" className="absolute inset-0 h-full w-full object-cover object-bottom" />
-        <div className="absolute inset-0 bg-gradient-to-b from-green-950/75 via-green-900/60 to-green-950/80" />
+        <img src={`${BASE}images/rice-hero.jpg`} alt="Ripening and green rice fields" className="absolute inset-0 h-full w-full object-cover object-bottom" />
+        <div className="absolute inset-0 bg-gradient-to-b from-wheat-900/75 via-wheat-800/60 to-wheat-900/80" />
+        <a href="https://commons.wikimedia.org/wiki/File:Blond_and_green_rice_fields.jpg" target="_blank" rel="noreferrer"
+          className="absolute bottom-2 right-3 z-10 text-[11px] text-white/70 hover:text-white">Photo: Basile Morin, Wikimedia Commons (CC BY-SA 4.0)</a>
         <div className="relative mx-auto max-w-4xl py-14 text-center sm:py-20 2xl:py-24">
           <h1 className="text-4xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl xl:text-6xl">
             Rice QTL, <span className="text-green-300">in one place</span>

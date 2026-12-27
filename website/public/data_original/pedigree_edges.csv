@@ -1,0 +1,121 @@
+parent,child,role,group
+Cina,Peta,female,indica
+Latisail,Peta,male,indica
+CO 18,TKM6,female,indica
+GEB 24,TKM6,male,indica
+Dee-Geo-Woo-Gen (DGWG),Taichung Native 1 (TN1),female,indica
+Tsai-Yuan-Chung,Taichung Native 1 (TN1),male,indica
+Peta,IR8,female,indica
+Dee-Geo-Woo-Gen (DGWG),IR8,male,indica
+Peta,IR5,female,indica
+Tangkai Rotan,IR5,male,indica
+IR262-24-3,IR20,female,indica
+TKM6,IR20,male,indica
+IR8,IR22,female,indica
+Tadukan,IR22,male,indica
+IR8,IR24,female,indica
+IR127-2-2,IR24,male,indica
+IR24,IR26,female,indica
+TKM6,IR26,male,indica
+IR1561-228-1-2,IR36,female,indica
+IR1737//CR94-13,IR36,male,indica
+IR2153-14-1-6-2,IR50,female,indica
+IR28//IR36,IR50,male,indica
+Nam Sagui 19,IR54,female,indica
+IR2071-88//IR2061-214,IR54,male,indica
+IR5657-33-2-1,IR64,female,indica
+IR2061-465-1-5-5,IR64,male,indica
+IR19661-9-2-3,IR72,female,indica
+IR15795-199-3-3//IR9129,IR72,male,indica
+IR24,IRBB21,female,indica
+O. longistaminata,IRBB21,male,indica
+IR64,IR64-Sub1,female,indica
+FR13A,IR64-Sub1,male,indica
+Swarna,Swarna-Sub1,female,indica
+FR13A,Swarna-Sub1,male,indica
+Nante 16 (mutant),Aijiaonante,female,indica
+Natural mutant,Aijiaonante,male,indica
+Guangchangai,Guangluai 4,female,indica
+Luceai 8,Guangluai 4,male,indica
+Zhenzhuai,Zhenshan 97,female,indica
+Shan-er-ai,Zhenshan 97,male,indica
+IR30,Minghui 63,female,indica
+Gui 630,Minghui 63,male,indica
+Zhenshan 97A,Shanyou 63,female,indica hybrid
+Minghui 63,Shanyou 63,male,indica hybrid
+Yangdao 2,93-11,female,indica
+Yangdao 4,93-11,male,indica
+Nongken 58S,Pei'ai 64S,female,indica/japonica
+Pei'ai 64,Pei'ai 64S,male,indica/japonica
+Pei'ai 64S,Liangyoupeijiu,female,two-line hybrid
+93-11,Liangyoupeijiu,male,two-line hybrid
+Qing'er'ai,Teqing,female,indica
+Te'ai,Teqing,male,indica
+Guiyangai 49,Guichao 2,female,indica
+Chaoyang 1,Guichao 2,male,indica
+1318,Shuhui 527,female,indica
+R881,Shuhui 527,male,indica
+Shuhui 527,R498 (Shuhui 498),female,indica
+Minghui 63,R498 (Shuhui 498),male,indica
+Huangxinzhan,Huanghuazhan,female,indica
+Fenghuazhan,Huanghuazhan,male,indica
+Morita-wase,Norin 1,female,japonica
+Rikuu 132,Norin 1,male,japonica
+Norin 8,Norin 22,female,japonica
+Norin 6,Norin 22,male,japonica
+Norin 22,Koshihikari,female,japonica
+Norin 1,Koshihikari,male,japonica
+Yamabiko,Nipponbare,female,japonica
+Sachikaze,Nipponbare,male,japonica
+Hatsunishiki,Sasanishiki,female,japonica
+Sasashigure,Sasanishiki,male,japonica
+Koshihikari,Akitakomachi,female,japonica
+Ou 292,Akitakomachi,male,japonica
+Koshihikari,Hitomebore,female,japonica
+Hatsuboshi,Hitomebore,male,japonica
+Kitaake-wase,Kitaake,female,japonica
+Koshihikari,Kitaake,male,japonica
+Milyang 23,Habataki,female,indica
+Suweon 258,Habataki,male,indica
+Milyang 42,Takanari,female,indica
+Milyang 25,Takanari,male,indica
+Taichung 65,Mahsuri,female,indica/japonica
+Mayang Ebos 80,Mahsuri,male,indica/japonica
+Vasishta,Swarna (MTU 7029),female,indica
+Mahsuri,Swarna (MTU 7029),male,indica
+GEB 24,Samba Mahsuri (BPT 5204),female,indica
+TN1//Mahsuri,Samba Mahsuri (BPT 5204),male,indica
+Taichung Native 1 (TN1),Jaya,female,indica
+T141,Jaya,male,indica
+Pusa 150,Pusa Basmati 1,female,aromatic
+Karnal Local,Pusa Basmati 1,male,aromatic
+Pusa 614-1-2,Pusa Basmati 1121,female,aromatic
+Pusa 614-2-4-3,Pusa Basmati 1121,male,aromatic
+Rajbhog (selection),Nagina 22 (N22),female,aus
+BR6,BRRI dhan 28,female,indica
+Purbachi,BRRI dhan 28,male,indica
+BG90-2,BRRI dhan 29,female,indica
+BR51-46-5,BRRI dhan 29,male,indica
+Marong-paroc (selection),Rexoro,female,tropical japonica
+Rexoro,Bluebonnet,female,tropical japonica
+Fortuna,Bluebonnet,male,tropical japonica
+Lebonnet,Lemont,female,tropical japonica
+CI9881/PI331581,Lemont,male,tropical japonica
+Lemont,Cypress,female,tropical japonica
+L-202,Cypress,male,tropical japonica
+Cypress,Cocodrie,female,tropical japonica
+L-202/Tebonnet,Cocodrie,male,tropical japonica
+Newbonnet,Wells,female,tropical japonica
+3/Lebonnet//CI9902,Wells,male,tropical japonica
+Caloro,Calrose,female,temperate japonica
+Calady,Calrose,male,temperate japonica
+IR8/CS-M3*2,M-202,female,temperate japonica
+10-7*2/M-101,M-202,male,temperate japonica
+O. glaberrima,CG14,female,O. glaberrima
+O. glaberrima,CG14,male,O. glaberrima
+WAB56-104,NERICA 1,female,interspecific
+CG14,NERICA 1,male,interspecific
+Vialone,Carnaroli,female,temperate japonica
+Lencino,Carnaroli,male,temperate japonica
+Vialone,Arborio,female,temperate japonica
+Lady Wright,Arborio,male,temperate japonica

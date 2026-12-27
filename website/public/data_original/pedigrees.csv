@@ -1,0 +1,77 @@
+cultivar,female_parent,male_parent,region_institute,year,group_type,key_traits_genes,source
+Dee-Geo-Woo-Gen (DGWG),Landrace,Landrace,Taiwan,1940,indica,sd1 semi-dwarf donor,IRRI IRIS
+Peta,Cina,Latisail,Indonesia,1941,indica,"High vigor, tall maternal parent of IR8",IRRI IRIS
+Cina,Landrace,Landrace,China / Indonesia,1914,indica,Foundational indica donor,IRRI IRIS
+Latisail,Landrace,Landrace,India / Bangladesh,1930,indica,Photoperiod-sensitive indica,IRRI IRIS
+TKM6,CO 18,GEB 24,India (TNAU),1952,indica,"Stem borer resistance, quality donor",IRRI IRIS
+Tadukan,Landrace,Landrace,Philippines,1940,indica,Blast resistance (Pi-ta),IRRI IRIS
+Tetep,Landrace,Landrace,Vietnam,1945,indica,Broad-spectrum blast resistance (Pi-kh/Pi54),IRRI IRIS
+Taichung Native 1 (TN1),Dee-Geo-Woo-Gen (DGWG),Tsai-Yuan-Chung,Taiwan,1956,indica,First semi-dwarf (sd1) modern cultivar,IRRI IRIS
+IR8,Peta,Dee-Geo-Woo-Gen (DGWG),Philippines (IRRI),1966,indica,"Miracle Rice; sd1 semi-dwarf, high yield",IRRI IRIS
+IR5,Peta,Tangkai Rotan,Philippines (IRRI),1967,indica,Rainfed lowland adaptation,IRRI IRIS
+IR20,IR262-24-3,TKM6,Philippines (IRRI),1969,indica,Xa4 bacterial blight & stem borer resistance,IRRI IRIS
+IR22,IR8,Tadukan,Philippines (IRRI),1969,indica,"Long slender grain, Pi-ta blast resistance",IRRI IRIS
+IR24,IR8,IR127-2-2,Philippines (IRRI),1971,indica,"Low amylose, eating quality, restorer parent",IRRI IRIS
+IR26,IR24,TKM6,Philippines (IRRI),1973,indica,Bph1 brown planthopper resistance,IRRI IRIS
+IR36,IR1561-228-1-2,IR1737//CR94-13,Philippines (IRRI),1976,indica,"Early maturity, multi-pest resistance, grown on 11M ha",IRRI IRIS
+IR50,IR2153-14-1-6-2,IR28//IR36,Philippines (IRRI),1979,indica,"Early maturity, high yield",IRRI IRIS
+IR54,Nam Sagui 19,IR2071-88//IR2061-214,Philippines (IRRI),1980,indica,Bacterial blight & BPH resistance,IRRI IRIS
+IR64,IR5657-33-2-1,IR2061-465-1-5-5,Philippines (IRRI),1985,indica,"Mega-variety; grain quality, wide adaptation, Xa4",IRRI IRIS
+IR72,IR19661-9-2-3,IR15795-199-3-3//IR9129,Philippines (IRRI),1988,indica,"High yield potential, BPH & blast resistance",IRRI IRIS
+IRBB21,IR24,O. longistaminata,Philippines (IRRI),1990,indica,Xa21 broad-spectrum bacterial blight NIL,IRRI IRIS
+IR64-Sub1,IR64,FR13A,Philippines (IRRI),2009,indica,Sub1A submergence tolerance introgression,IRRI IRIS
+Swarna-Sub1,Swarna,FR13A,India / IRRI,2009,indica,Sub1A flood-tolerant mega-variety,IRRI IRIS
+Aijiaonante,Nante 16 (mutant),Natural mutant,China (Guangdong),1956,indica,Chinese semi-dwarf sd1 donor,CNRI / China Rice
+Guangluai 4,Guangchangai,Luceai 8,China,1966,indica,Early-season high-yield indica,CNRI / China Rice
+Zhenshan 97,Zhenzhuai,Shan-er-ai,China (Jiangxi),1969,indica,Major CMS-WA maintainer/female parent of Shanyou 63,CNRI / China Rice
+Minghui 63,IR30,Gui 630,China (Fujian),1981,indica,"Landmark restorer line (Rf3/Rf4), parent of Shanyou 63",CNRI / China Rice
+Shanyou 63,Zhenshan 97A,Minghui 63,China,1984,indica hybrid,Most widely grown F1 hybrid rice in history,CNRI / China Rice
+93-11,Yangdao 2,Yangdao 4,China (Yangzhou),1997,indica,Reference indica genome; parent of Liangyoupeijiu,CNRI / China Rice
+Pei'ai 64S,Nongken 58S,Pei'ai 64,China (Hunan),1991,indica/japonica,PTGMS two-line hybrid female parent,CNRI / China Rice
+Liangyoupeijiu,Pei'ai 64S,93-11,China (Jiangsu),1999,two-line hybrid,Super hybrid rice landmark,CNRI / China Rice
+Teqing,Qing'er'ai,Te'ai,China (Guangdong),1984,indica,Ultra-high yield QTL mapping parent,CNRI / China Rice
+Guichao 2,Guiyangai 49,Chaoyang 1,China,1976,indica,"High yield, cold tolerance donor",CNRI / China Rice
+Shuhui 527,1318,R881,China (Sichuan),1996,indica,Elite hybrid restorer line,CNRI / China Rice
+R498 (Shuhui 498),Shuhui 527,Minghui 63,China (Sichuan),2006,indica,Platinum-grade indica reference assembly,CNRI / China Rice
+Huanghuazhan,Huangxinzhan,Fenghuazhan,China (Guangdong),2005,indica,Green Super Rice core elite parent,CNRI / China Rice
+Aikoku,Landrace,Landrace,Japan,1882,japonica,Foundational Japanese japonica ancestor,NARO Japan
+Kamenoo,Landrace,Landrace,Japan (Yamagata),1893,japonica,Cold tolerance & grain quality ancestor,NARO Japan
+Asahi,Landrace,Landrace,Japan (Kyoto),1908,japonica,Eating quality ancestor,NARO Japan
+Norin 1,Morita-wase,Rikuu 132,Japan,1931,japonica,"Early maturity, parent of Koshihikari",NARO Japan
+Norin 22,Norin 8,Norin 6,Japan,1943,japonica,Parent of Koshihikari,NARO Japan
+Koshihikari,Norin 22,Norin 1,Japan (Fukui),1956,japonica,Premier eating-quality cultivar worldwide (Hd1/Hd16),NARO Japan
+Nipponbare,Yamabiko,Sachikaze,Japan (Aichi),1963,japonica,IRGSP-1.0 International Reference Rice Genome,NARO Japan
+Sasanishiki,Hatsunishiki,Sasashigure,Japan (Miyagi),1963,japonica,Classic sushi grain quality,NARO Japan
+Akitakomachi,Koshihikari,Ou 292,Japan (Akita),1984,japonica,Cold-tolerant elite japonica,NARO Japan
+Hitomebore,Koshihikari,Hatsuboshi,Japan (Miyagi),1991,japonica,Cold tolerance & top eating quality,NARO Japan
+Kitaake,Kitaake-wase,Koshihikari,Japan (Hokkaido),1981,japonica,Ultra-early flowering model rice (Hd1/Ghd7/PRR37),NARO Japan
+Habataki,Milyang 23,Suweon 258,Japan / Korea,1989,indica,Gn1a high grain-number donor,NARO Japan
+Takanari,Milyang 42,Milyang 25,Japan (NARO),1990,indica,Ultra-high biomass & photosynthesis (GPS/APO1),NARO Japan
+Kasalath,Landrace,Landrace,India (Assam),1950,aus,PSTOL1 phosphorus-uptake & QTL reference donor,NARO / IRRI
+Mahsuri,Taichung 65,Mayang Ebos 80,Malaysia / India,1965,indica/japonica,"High grain quality, parent of Swarna & BPT 5204",ICAR / IRRI
+Swarna (MTU 7029),Vasishta,Mahsuri,India (ANGRAU),1982,indica,Mega-variety across Eastern India & Bangladesh,ICAR India
+Samba Mahsuri (BPT 5204),GEB 24,TN1//Mahsuri,India (ANGRAU),1986,indica,Fine-grain eating quality mega-variety,ICAR India
+Jaya,Taichung Native 1 (TN1),T141,India (ICAR),1968,indica,First Indian semi-dwarf high-yield variety,ICAR India
+Basmati 370,Landrace,Landrace,India / Pakistan (Punjab),1933,aromatic,Classic tall aromatic Basmati (badh2/fgr),ICAR / PARC
+Pusa Basmati 1,Pusa 150,Karnal Local,India (IARI),1989,aromatic,First semi-dwarf high-yield Basmati,ICAR-IARI
+Pusa Basmati 1121,Pusa 614-1-2,Pusa 614-2-4-3,India (IARI),2003,aromatic,Extra-long slender kernel elongation Basmati,ICAR-IARI
+Nagina 22 (N22),Rajbhog (selection),Landrace,India,1978,aus,Global gold-standard drought & heat tolerance donor,ICAR / IRRI
+Pokkali,Landrace,Landrace,India (Kerala),1950,indica,Saltol (SKC1) salinity tolerance donor,ICAR / IRRI
+FR13A,Landrace,Landrace,India (Odisha),1950,aus,Sub1A complete submergence tolerance donor,ICAR / IRRI
+BRRI dhan 28,BR6,Purbachi,Bangladesh (BRRI),1994,indica,Boro mega-variety in Bangladesh,BRRI
+BRRI dhan 29,BG90-2,BR51-46-5,Bangladesh (BRRI),1994,indica,High-yielding Boro mega-variety,BRRI
+Carolina Gold,Landrace,Landrace,USA (South Carolina),1690,tropical japonica,Historic US heirloom founder,USDA-ARS
+Rexoro,Marong-paroc (selection),Landrace,USA (Louisiana),1928,tropical japonica,US long-grain quality founder,USDA-ARS
+Bluebonnet,Rexoro,Fortuna,USA (Texas),1944,tropical japonica,Foundational US long-grain parent,USDA-ARS
+Lemont,Lebonnet,CI9881/PI331581,USA (Texas USDA),1983,tropical japonica,Landmark US semi-dwarf long-grain,USDA-ARS
+Cypress,Lemont,L-202,USA (LSU),1992,tropical japonica,High milling yield US cultivar,USDA-ARS
+Cocodrie,Cypress,L-202/Tebonnet,USA (LSU),1999,tropical japonica,Widely grown US Southern long-grain,USDA-ARS
+Wells,Newbonnet,3/Lebonnet//CI9902,USA (Arkansas),1999,tropical japonica,High-yield US long-grain,USDA-ARS
+Calrose,Caloro,Calady,USA (California),1948,temperate japonica,Foundational California medium-grain,UC Davis
+M-202,IR8/CS-M3*2,10-7*2/M-101,USA (California),1985,temperate japonica,Classic California medium-grain,UC Davis
+Azucena,Landrace,Landrace,Philippines,1950,tropical japonica,Deep-root drought QTL mapping parent (IR64×Azucena),IRRI IRIS
+Moroberekan,Landrace,Landrace,Guinea / West Africa,1950,tropical japonica,Durable blast & upland drought resistance donor,AfricaRice
+CG14,O. glaberrima,O. glaberrima,Senegal,1980,O. glaberrima,African rice weed-competitiveness & stress donor,AfricaRice
+NERICA 1,WAB56-104,CG14,West Africa (AfricaRice),2000,interspecific,Interspecific O. sativa × O. glaberrima upland cultivar,AfricaRice
+Carnaroli,Vialone,Lencino,Italy (Vercelli),1945,temperate japonica,Premier Italian risotto cultivar,CREA Italy
+Arborio,Vialone,Lady Wright,Italy (Piedmont),1946,temperate japonica,Large-grain Italian risotto cultivar,CREA Italy

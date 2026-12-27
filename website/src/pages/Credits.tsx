@@ -48,7 +48,7 @@ export default function Credits() {
       <section className="mt-10 space-y-3">
         <h2 className="text-xl font-semibold">Imagery</h2>
         <p className="text-sm text-wheat-700">
-          Home-page photograph: "Rice field north of Beech Grove, AR" by Brandonrush, Wikimedia Commons, released
+          Home-page photograph: "Blond and green rice fields.jpg" by Basile Morin, Wikimedia Commons, released
           under CC0 (<a className="underline" href="https://commons.wikimedia.org/wiki/File:Rice_field_north_of_Beech_Grove,_AR.jpg" target="_blank" rel="noreferrer">source</a>).
         </p>
       </section>
