@@ -97,8 +97,8 @@
    "file": "metaqtl.csv",
    "description": "Meta-QTL, each fitted from the loci of several studies.",
    "rows": 1442,
-   "columns": 16,
-   "bytes": 157322
+   "columns": 17,
+   "bytes": 171751
   },
   {
    "group": "Other",
@@ -107,8 +107,8 @@
    "file": "metaqtl_computed.csv",
    "description": "Metaqtl computed",
    "rows": 561,
-   "columns": 21,
-   "bytes": 202931
+   "columns": 22,
+   "bytes": 208550
   },
   {
    "group": "Other",
@@ -176,9 +176,9 @@
    "path": "pedigree_edges.csv",
    "file": "pedigree_edges.csv",
    "description": "Pedigree edges",
-   "rows": 298,
+   "rows": 1106,
    "columns": 4,
-   "bytes": 17612
+   "bytes": 85053
   },
   {
    "group": "Pedigree",
@@ -186,9 +186,9 @@
    "path": "pedigree_lines.csv",
    "file": "pedigree_lines.csv",
    "description": "Pedigree lines",
-   "rows": 298,
+   "rows": 1269,
    "columns": 9,
-   "bytes": 22719
+   "bytes": 121176
   },
   {
    "group": "Pedigree",
@@ -226,9 +226,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 119428,
+   "rows": 119083,
    "columns": 32,
-   "bytes": 30787452
+   "bytes": 30700912
   },
   {
    "group": "Other",
@@ -258,7 +258,7 @@
    "description": "Cross links",
    "rows": null,
    "columns": null,
-   "bytes": 17546
+   "bytes": 79547
   },
   {
    "group": "Other",
@@ -318,7 +318,7 @@
    "description": "Pedigree graph",
    "rows": null,
    "columns": null,
-   "bytes": 104784
+   "bytes": 104373
   },
   {
    "group": "Pedigree",
@@ -328,7 +328,7 @@
    "description": "Pedigree summary",
    "rows": null,
    "columns": null,
-   "bytes": 3521
+   "bytes": 3895
   },
   {
    "group": "Other",
@@ -379,6 +379,15 @@
    "rows": null,
    "columns": null,
    "bytes": 147795
+  },
+  {
+   "group": "Other",
+   "title": "Expression QTL (eQTL)",
+   "path": "eqtl.csv",
+   "description": "Published expression QTL from 4 studies: the gene controlled, the position of the eQTL on IRGSP-1.0, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
+   "rows": 82488,
+   "columns": 20,
+   "bytes": 15390857
   }
  ]
 }

@@ -1,127 +1,196 @@
 line,parent1,parent2,generation,n_children,is_founder,pedigree_string,source,top_founders
-62_355,Pachchaperumal,H5,1,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.50
+02428,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+2*IR262,,,0,1,yes,,named as a parent only,
+2067,Kanto100,,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kanto100 1.00
+2428,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+2480B,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+307T,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+32001S,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+37-A,,,0,1,yes,,named as a parent only,
+54 BC-68,Zenith,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Zenith 1.00
+62_355,Pachchaperumal,H5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; H5 0.50
+63-83,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+76F6-88,,,0,1,yes,,named as a parent only,
+98SQ1496,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 9_3R,,,0,1,yes,,named as a parent only,
+A58,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+AAV002863,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Abhaya,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 ACK 03002,,,0,1,yes,,named as a parent only,
+Admixture n = 5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 ADT (R) 45,,,0,1,yes,,named as a parent only,
 ADT 37,,,0,1,yes,,named as a parent only,
 ADT 43,,,0,3,yes,,named as a parent only,
 ADT 45,IR 50,ADT 37,1,0,,,open-access literature (PMC10882102),ADT 37 0.50; IR_50 0.50
 ADT 49,,,0,1,yes,,named as a parent only,
-ADT 51,BPT 5204,Improved White ponni,1,0,,,open-access literature (PMC10882102),Improved White ponni 0.50; BPT 5204 0.50
-ADT 52,CR 1009,ADT 49,1,0,,,open-access literature (PMC10882102),ADT 49 0.50; CR 1009 0.50
+ADT 51,BPT 5204,Improved White ponni,1,0,,,open-access literature (PMC10882102),BPT 5204 0.50; Improved White ponni 0.50
+ADT 52,CR 1009,ADT 49,1,0,,,open-access literature (PMC10882102),CR 1009 0.50; ADT 49 0.50
 ADT 53,ADT 43,JGL 384,1,0,,,open-access literature (PMC10882102),JGL 384 0.50; ADT 43 0.50
-ADT 54,I.W.Ponni,Banskathi,1,0,,,open-access literature (PMC10882102),I.W.Ponni 0.50; Banskathi 0.50
+ADT 54,I.W.Ponni,Banskathi,1,0,,,open-access literature (PMC10882102),Banskathi 0.50; I.W.Ponni 0.50
 ADT 56,WGL 14377,MDU 5,1,0,,,open-access literature (PMC10882102),WGL 14377 0.50; MDU 5 0.50
 ADT 57,ADT (R) 45,ACK 03002,1,0,,,open-access literature (PMC10882102),ACK 03002 0.50; ADT (R) 45 0.50
+Aichi37,Aichi6,Gwandong98,1,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Aichi6 0.50; Gwandong98 0.50
+Aichi6,,,0,1,yes,,named as a parent only,
 Ainantsao,,,0,1,yes,,named as a parent only,
-ANNA R 4,Pantdhan 10,IET 9911),1,0,,,open-access literature (PMC10882102),IET 9911) 0.50; Pantdhan 10 0.50
+AJNT,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Akichikara,Hokuriku101,Akihikari,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hokuriku101 0.50; Akihikari 0.50
+Akidagomachi,Koshihikari,Ou292,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ou292 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Akihikari,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+Akitsuho,,,0,2,yes,,named as a parent only,
+Akiyutaka,,,0,1,yes,,named as a parent only,
+Alchanmi,Junam,Chilbo,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.31; Chak48-1 0.08; Hokuriku101 0.06; Akihikari 0.06
+Andabyeo,Yongmunbyeo,SR14502F2,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.38; 2*IR262 0.12; IR8 0.12; IR127 0.12
+ANNA R 4,Pantdhan 10,IET 9911),1,0,,,open-access literature (PMC10882102),Pantdhan 10 0.50; IET 9911) 0.50
+Anpyeong,YR24982-9-1,Saeilmi,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 0.25; IR1545 0.12; Chugoku45 0.12; BL1 0.08
 ARC 6650,,,0,1,yes,,named as a parent only,
+ARC10313,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 ARD 6,,,0,1,yes,,named as a parent only,
+Aromi,Saeilmi,Princess Sari,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kanto150 0.25; Milyang96 0.25; Basmati370 0.12; Nipponbare 0.12
+AS20-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ASD16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Asemi,Jinmibyeo,Cheolweon46,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12; Milek Kuning 0.12
+Asemi1(Suweon576),IR77863-95-2-3,IR71667-19-4-2-4,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NEUG 89-366 0.12; IR65564-44-23 0.12; Tarehonami 0.09; Akiyutaka 0.06
+Asominori,Sachikase,,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sachikase 1.00
 At01,,,0,1,yes,,named as a parent only,
 At03_105,,,0,1,yes,,named as a parent only,
 At04,,,0,1,yes,,named as a parent only,
-At16,IR8,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR8 0.50; Murungakayan_302 0.25; Mas 0.25
+At16,IR8,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR8 0.50; Mas 0.25; Murungakayan_302 0.25
 At303,At66_2,Bg276_5,5,0,,,Sri Lankan rice pedigree (PMC7459290),At66_2 0.50; Ob678 0.25; IR246 0.12; H501 0.06
 At306,IR49517_41_1_2_3,At405,5,1,,,Sri Lankan rice pedigree (PMC7459290),IR49517_41_1_2_3 0.50; Basmathi_442 0.25; Ob678 0.12; IR4432_52_6_4 0.06
 At307,Bg2225_1,Bg96_3298,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3298 0.50; Bg2225_1 0.50
 At308,Bg2225_1,Bg2426_2,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg2426_2 0.50; Bg2225_1 0.50
 At309,IR70422_66_5_2,Bg98_2571,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR70422_66_5_2 0.50; Bg98_2571 0.50
 At311,At306,At03_105,6,0,,,Sri Lankan rice pedigree (PMC7459290),At03_105 0.50; IR49517_41_1_2_3 0.25; Basmathi_442 0.12; Ob678 0.06
-At353,Un13,Bg94_1,5,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.25; Bg94_1(R) 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
-At354,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
-At362,At85_2,Bg380,6,0,,,Sri Lankan rice pedigree (PMC7459290),At85_2 0.50; IR262 0.23; Remadja 0.23; Ob667 0.03
+At353,Un13,Bg94_1,5,0,,,Sri Lankan rice pedigree (PMC7459290),Bg94_1(R) 0.25; IR262 0.25; Ob678 0.12; Dee_Geo_Woo_Gen 0.12
+At354,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; Dee_Geo_Woo_Gen 0.12; H501 0.12
+At362,At85_2,Bg380,6,0,,,Sri Lankan rice pedigree (PMC7459290),At85_2 0.50; Remadja 0.23; IR262 0.23; Ob667 0.03
 At373,IR70422_66_5_2,Bg98_2571,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR70422_66_5_2 0.50; Bg98_2571 0.50
-At401,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
-At402,Un33,Un34,3,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR4432_52_6_4 0.25; IR262 0.12; Remadja 0.12
-At405,At402,Basmathi_442,4,1,,,Sri Lankan rice pedigree (PMC7459290),Basmathi_442 0.50; Ob678 0.25; IR4432_52_6_4 0.12; IR262 0.06
+At401,Bg94_1,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; IR262 0.25; Dee_Geo_Woo_Gen 0.12; H501 0.12
+At402,Un33,Un34,3,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR4432_52_6_4 0.25; Remadja 0.12; IR262 0.12
+At405,At402,Basmathi_442,4,1,,,Sri Lankan rice pedigree (PMC7459290),Basmathi_442 0.50; Ob678 0.25; IR4432_52_6_4 0.12; Remadja 0.06
 At66_2,,,0,1,yes,,named as a parent only,
 At85_2,,,0,1,yes,,named as a parent only,
+Aya,Tohoku43,Kitaake,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tohoku43 0.50; Kitaake 0.50
+Azucena,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+B,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+B14,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+B5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Baegilmi,Koshihikari,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Baegseolchal,Sobi,Dongjinchalbyeo,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Toyonishiki 0.50; Chugoku45 0.19; Calrose 0.06; Chak48-1 0.05
+Baegyangbyeo,,,0,1,yes,,named as a parent only,
+Bai Mi Fen,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 BaiXiang139,,,0,1,yes,,named as a parent only,
 BaiXiang139/GuiHui110,,,0,1,yes,,named as a parent only,
 BaiXiang139/HuangHuaZhan,,,0,1,yes,,named as a parent only,
+Bala,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Balilla,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Bangladesh,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Banskathi,,,0,1,yes,,named as a parent only,
 Basmathi_442,,,0,1,yes,,named as a parent only,
-Bg11_11,H8,Engkatek,3,1,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Murungakayan_302 0.12; Mas 0.12
+Basmati370,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+Bengal,,,0,1,yes,,named as a parent only,
+Bg11_11,H8,Engkatek,3,1,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Mas 0.12; Murungakayan_302 0.12
 Bg1203,,,0,1,yes,,named as a parent only,
 Bg12_1,,,0,2,yes,,named as a parent only,
 Bg1492,,,0,2,yes,,named as a parent only,
 Bg2225_1,,,0,2,yes,,named as a parent only,
 Bg2426_2,,,0,1,yes,,named as a parent only,
-Bg250,UnP1,UnP2,1,1,,,Sri Lankan rice pedigree (PMC7459290),UnP2 0.50; UnP1 0.50
+Bg250,UnP1,UnP2,1,1,,,Sri Lankan rice pedigree (PMC7459290),UnP1 0.50; UnP2 0.50
 Bg251,ZX788,ZX788,1,0,,,Sri Lankan rice pedigree (PMC7459290),ZX788 1.00
-Bg252,Bg250,Bg250,2,0,,,Sri Lankan rice pedigree (PMC7459290),UnP2 0.50; UnP1 0.50
+Bg252,Bg250,Bg250,2,0,,,Sri Lankan rice pedigree (PMC7459290),UnP1 0.50; UnP2 0.50
 Bg275_6,,,0,1,yes,,named as a parent only,
 Bg276_5,Ob678,Bg34_8,4,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR246 0.25; H501 0.12; Pachchaperumal 0.06
-Bg300,Bg367_7,Un12,2,4,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; Bg275_6 0.25; IR841 0.25
-Bg301,H4,,2,0,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+BG29,,,0,1,yes,,named as a parent only,
+Bg300,Bg367_7,Un12,2,4,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; IR841 0.25; Bg275_6 0.25
+Bg301,H4,,2,0,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; Murungakayan_302 0.50
 Bg304,Un31,Un32,2,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 0.50; Co_10 0.25; IR_50 0.25
 Bg305,Bg1203,Bg1492,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg1203 0.50; Bg1492 0.50
-Bg310,Bg300,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; Bg367_7 0.25; Bg275_6 0.12; IR841 0.12
+Bg310,Bg300,Pokkali,3,0,,,Sri Lankan rice pedigree (PMC7459290),Pokkali 0.50; Bg367_7 0.25; IR841 0.12; Bg275_6 0.12
 Bg34_6,IR8_246,Un21,3,0,,,Sri Lankan rice pedigree (PMC7459290),IR8_246 0.50; H501 0.25; Pachchaperumal 0.12; Mas 0.12
 Bg34_8,IR246,Un2,3,1,,,Sri Lankan rice pedigree (PMC7459290),IR246 0.50; H501 0.25; Pachchaperumal 0.12; Mas 0.12
-Bg350,Bg94_1,Un11,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.38; Bg401_1 0.25; H501 0.19; Dee_Geo_Woo_Gen 0.19
-Bg352,Bg380,Bg367_4,6,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.50; IR262 0.23; Remadja 0.23; Ob667 0.03
-Bg357,Un29,Un30,4,0,,,Sri Lankan rice pedigree (PMC7459290),Senerang_M_17 0.50; Bg797 0.25; Bg367_7 0.12; Bg275_6 0.06
+Bg350,Bg94_1,Un11,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.38; Bg401_1 0.25; Dee_Geo_Woo_Gen 0.19; H501 0.19
+Bg352,Bg380,Bg367_4,6,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.50; Remadja 0.23; IR262 0.23; Ob667 0.03
+Bg357,Un29,Un30,4,0,,,Sri Lankan rice pedigree (PMC7459290),Senerang_M_17 0.50; Bg797 0.25; Bg367_7 0.12; IR841 0.06
 Bg358,Bg12_1,Bg1492,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg12_1 0.50; Bg1492 0.50
 Bg359,Bg379_2,,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
-Bg360,Un14,Senerang,2,1,,,Sri Lankan rice pedigree (PMC7459290),Senerang 0.50; IR36 0.50
-Bg366,Un25,Un26,4,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.38; Bg275_6 0.19; IR841 0.19; Bg731_2 0.12
+Bg360,Un14,Senerang,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR36 0.50; Senerang 0.50
+Bg366,Un25,Un26,4,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.38; IR841 0.19; Bg275_6 0.19; Bg731_2 0.12
 Bg367_4,,,0,1,yes,,named as a parent only,
 Bg367_7,,,0,1,yes,,named as a parent only,
-Bg369,Bg94_1,Nonabokra,3,0,,,Sri Lankan rice pedigree (PMC7459290),Nonabokra 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
+Bg369,Bg94_1,Nonabokra,3,0,,,Sri Lankan rice pedigree (PMC7459290),Nonabokra 0.50; IR262 0.25; Dee_Geo_Woo_Gen 0.12; H501 0.12
 Bg370,Un16,IR65515_47_2_1_91,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR65515_47_2_1_91 0.50; IR555178 0.25; 9_3R 0.25
-Bg374,Ld12_38_1,Bg360,3,0,,,Sri Lankan rice pedigree (PMC7459290),Ld12_38_1 0.50; Senerang 0.25; IR36 0.25
+Bg374,Ld12_38_1,Bg360,3,0,,,Sri Lankan rice pedigree (PMC7459290),Ld12_38_1 0.50; IR36 0.25; Senerang 0.25
 Bg379_2,Un3,Bg96_3,2,2,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
-Bg38,Engkatek,Un6,3,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Murungakayan_302 0.12; Mas 0.12
-Bg380,Bg90_2,Un9,5,2,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.47; Remadja 0.47; Ob667 0.06
-Bg3_5,Un23,Engkatek,2,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Mas 0.25; Panduruwee 0.25
+Bg38,Engkatek,Un6,3,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Podiwee_A8 0.25; Mas 0.12; Murungakayan_302 0.12
+Bg380,Bg90_2,Un9,5,2,,,Sri Lankan rice pedigree (PMC7459290),Remadja 0.47; IR262 0.47; Ob667 0.06
+Bg3_5,Un23,Engkatek,2,0,,,Sri Lankan rice pedigree (PMC7459290),Engkatek 0.50; Panduruwee 0.25; Mas 0.25
 Bg400,,,0,1,yes,,named as a parent only,
-Bg400_1,Ob678,Un4,3,2,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR20 0.25; Murungakayan_302 0.12; Mas 0.12
+Bg400_1,Ob678,Un4,3,2,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; IR20 0.25; Mas 0.12; Murungakayan_302 0.12
 Bg401_1,,,0,2,yes,,named as a parent only,
 Bg403,Bg379_2,,3,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.75; Ptb33 0.25
-Bg406,Un19,Ob678,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; Bg73_797 0.25; Ptb33 0.25
-Bg407,IR5,Panduruwee,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR5 0.50; Panduruwee 0.50
-Bg407H,Bg_CMS_1A,IR54742_22_19_3R,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg_CMS_1A 0.50; IR54742_22_19_3R 0.50
+Bg406,Un19,Ob678,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ob678 0.50; Ptb33 0.25; Bg73_797 0.25
+Bg407,IR5,Panduruwee,1,0,,,Sri Lankan rice pedigree (PMC7459290),Panduruwee 0.50; IR5 0.50
+Bg407H,Bg_CMS_1A,IR54742_22_19_3R,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR54742_22_19_3R 0.50; Bg_CMS_1A 0.50
 Bg450,Bg12_1,IR42,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg12_1 0.50; IR42 0.50
 Bg454,MR1523,,1,0,,,Sri Lankan rice pedigree (PMC7459290),MR1523 1.00
-Bg455,Un27,Un28,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.25; IR46 0.25; Ob2547 0.25; CR9413 0.25
+Bg455,Un27,Un28,2,0,,,Sri Lankan rice pedigree (PMC7459290),CR9413 0.25; Ob2547 0.25; Ob2552 0.25; IR46 0.25
 Bg731_2,,,0,1,yes,,named as a parent only,
 Bg73_797,,,0,1,yes,,named as a parent only,
 Bg745,Podiwee_A8,,1,0,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 1.00
-Bg750,Ainantsao,Un5,2,0,,,Sri Lankan rice pedigree (PMC7459290),Ainantsao 0.50; Pachchaperumal 0.50
+Bg750,Ainantsao,Un5,2,0,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; Ainantsao 0.50
 Bg797,,,0,1,yes,,named as a parent only,
-Bg90_2,IR262,Remadja,1,7,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; Remadja 0.50
-Bg94_1,IR262,Ld66,2,6,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; H501 0.25; Dee_Geo_Woo_Gen 0.25
+Bg90_2,IR262,Remadja,1,7,,,Sri Lankan rice pedigree (PMC7459290),Remadja 0.50; IR262 0.50
+Bg94_1,IR262,Ld66,2,6,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; Dee_Geo_Woo_Gen 0.25; H501 0.25
 Bg94_1(R),,,0,1,yes,,named as a parent only,
-Bg94_2,IR262,Ld66,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; H501 0.25; Dee_Geo_Woo_Gen 0.25
+Bg94_2,IR262,Ld66,2,0,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.50; Dee_Geo_Woo_Gen 0.25; H501 0.25
 Bg96_1520,,,0,1,yes,,named as a parent only,
 Bg96_3,,,0,2,yes,,named as a parent only,
 Bg96_3298,,,0,1,yes,,named as a parent only,
 Bg98_2571,,,0,2,yes,,named as a parent only,
 Bg_CMS_1A,,,0,1,yes,,named as a parent only,
+Bhadua,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+BIL116,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Binhae#1,,,0,1,yes,,named as a parent only,
+BL1,,,0,3,yes,,named as a parent only,
+BL7,Milek Kuning,Fujisaka5,1,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fujisaka5 0.50; Milek Kuning 0.50
+Black Gora,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Bodrami,Hwaseongbyeo,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Aichi6 0.25; Gwandong98 0.25; BL1 0.25; Fuji280 0.25
+Boggwangbyeo,,,0,1,yes,,named as a parent only,
+Bonggwangbyeo,,,0,1,yes,,named as a parent only,
+Boramchal,Hopum,Baegseolchal,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.31; Toyonishiki 0.25; Chak48-1 0.08; Calrose 0.06
+Boramchan,HR21124-B-59,Gyehwa24,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR20577-B-1-2-5 0.50; HR15151-B-21-3 0.25; Chugoku45 0.12; Chak48-1 0.03
+Boseogheugchal,HeukmiH31,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HeukmiH31 1.00
 BPT 5204,,,0,1,yes,,named as a parent only,
-Bw100,H501,Un22,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; H5 0.25; Podiwee_A8 0.25
+BR No.1,,,0,1,yes,,named as a parent only,
+Bw100,H501,Un22,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Podiwee_A8 0.25; H5 0.25
 Bw242_5_5,,,0,4,yes,,named as a parent only,
 Bw248_1,,,0,1,yes,,named as a parent only,
 Bw259_3,,,0,3,yes,,named as a parent only,
-Bw266_7,Bw242_5_5,Un18,3,0,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Ob677 0.25; IR262 0.12; Remadja 0.12
+Bw266_7,Bw242_5_5,Un18,3,0,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Ob677 0.25; Remadja 0.12; IR262 0.12
 Bw267_3,Ld125,Bw248_1,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw248_1 0.50; Ld125 0.50
 Bw267_3_11M,,,0,2,yes,,named as a parent only,
-Bw272_6b,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
-Bw302,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
-Bw351,Bg90_2,Bg401_1,2,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; IR262 0.25; Remadja 0.25
-Bw361,IR36,Bw267_3_11M,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.50; IR36 0.50
-Bw363,IR36,Bw267_3_11M,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.50; IR36 0.50
-Bw364,Un15,Bg352,7,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.25; Ob2552 0.25; Bw259_3 0.12; Bw242_5_5 0.12
-Bw367,Bw361,Bg358,2,0,,,Sri Lankan rice pedigree (PMC7459290),Bw267_3_11M 0.25; IR36 0.25; Bg12_1 0.25; Bg1492 0.25
+Bw272_6b,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Bw259_3 0.50
+Bw302,Bw259_3,Bw242_5_5,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Bw259_3 0.50
+Bw351,Bg90_2,Bg401_1,2,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; Remadja 0.25; IR262 0.25
+Bw361,IR36,Bw267_3_11M,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR36 0.50; Bw267_3_11M 0.50
+Bw363,IR36,Bw267_3_11M,1,0,,,Sri Lankan rice pedigree (PMC7459290),IR36 0.50; Bw267_3_11M 0.50
+Bw364,Un15,Bg352,7,0,,,Sri Lankan rice pedigree (PMC7459290),Bg367_4 0.25; Ob2552 0.25; Bw242_5_5 0.12; Bw259_3 0.12
+Bw367,Bw361,Bg358,2,0,,,Sri Lankan rice pedigree (PMC7459290),Bg12_1 0.25; Bg1492 0.25; IR36 0.25; Bw267_3_11M 0.25
 Bw372,Bg359,Bw267_3,4,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.38; Bw248_1 0.25; Ld125 0.25; Ptb33 0.12
-Bw400,Bw259_3,Bw242_5_5,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw259_3 0.50; Bw242_5_5 0.50
-Bw451,Bg400,Bg11_11,4,2,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.50; Engkatek 0.25; Podiwee_A8 0.12; Murungakayan_302 0.06
-Bw452,Hondarawala_502,C104,1,0,,,Sri Lankan rice pedigree (PMC7459290),C104 0.50; Hondarawala_502 0.50
-Bw453,IR2071_586,Bg400_1,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR2071_586 0.50; Ob678 0.25; IR20 0.12; Murungakayan_302 0.06
-Bw78,H501,Un24,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; H5 0.25; Podiwee_A8 0.25
+Bw400,Bw259_3,Bw242_5_5,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bw242_5_5 0.50; Bw259_3 0.50
+Bw451,Bg400,Bg11_11,4,2,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.50; Engkatek 0.25; Podiwee_A8 0.12; Mas 0.06
+Bw452,Hondarawala_502,C104,1,0,,,Sri Lankan rice pedigree (PMC7459290),Hondarawala_502 0.50; C104 0.50
+Bw453,IR2071_586,Bg400_1,4,0,,,Sri Lankan rice pedigree (PMC7459290),IR2071_586 0.50; Ob678 0.25; IR20 0.12; Mas 0.06
+Bw78,H501,Un24,2,0,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Podiwee_A8 0.25; H5 0.25
 C 20,,,0,1,yes,,named as a parent only,
+C039,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+C101A51,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+C101PKT,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 C104,,,0,2,yes,,named as a parent only,
+C9285,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Caiapo,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Calrose,,,0,1,yes,,named as a parent only,
+CB,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 CB 04110,,,0,1,yes,,named as a parent only,
 CB 05501,,,0,1,yes,,named as a parent only,
 CB 08504,,,0,1,yes,,named as a parent only,
@@ -131,169 +200,1071 @@ CB 17561,CO 41,CB 08504,1,0,,,open-access literature (PMC10882102),CB 08504 0.50
 CB 17573,CO 1,EC 725255,1,0,,,open-access literature (PMC10882102),CO 1 0.50; EC 725255 0.50
 CB 17597,ARD 6,CO 41,1,0,,,open-access literature (PMC10882102),ARD 6 0.50; CO 41 0.50
 CB 22504,CO 51,CB 13805,2,0,,,open-access literature (PMC10882102),CB 13805 0.50; RR 272-1745 0.25; ADT 43 0.25
+CG14,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Chak48-1,,,0,1,yes,,named as a parent only,
+Changbai 9,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Cheolweon21,,,0,1,yes,,named as a parent only,
+Cheolweon29,,,0,1,yes,,named as a parent only,
+Cheolweon32,,,0,1,yes,,named as a parent only,
+Cheolweon35,Bonggwangbyeo,Fuji280,1,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji280 0.50; Bonggwangbyeo 0.50
+Cheolweon42,Fuji280,BL1,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.50; Fuji280 0.50
+Cheolweon46,Aichi37,Cheonmabyeo,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Aichi6 0.25; Gwandong98 0.25; Norin29 0.12; Ishikarishiroge 0.12
+Cheolweon47,Suweon302,Yamayudaka,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yamayudaka 0.50; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Cheolweon50,Cheolweon47,Namyang9,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yamayudaka 0.25; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Cheolweon54,Cheonmabyeo,,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.25; Ishikarishiroge 0.25; Fujisaka5 0.25; Milek Kuning 0.25
+Cheolweon60,,,0,1,yes,,named as a parent only,
+Cheolweon68,,,0,1,yes,,named as a parent only,
+Cheongho,Iri407,Iri417,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang110 0.25; Skikai PL1 0.12; Chugoku45 0.12; Norin6 0.06
+Cheonghyangheugmi,Josaengheugchal,HR14180-6-3-2,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.25; Chugoku57 0.12; Tachimimochi 0.12; Chugoku56 0.12
+Cheongpum,Jinbo,Samkwang,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Kinki9 0.08; Kinki15 0.08; Yukwoo132 0.08
+Cheongun,Suweon462,Milyang192,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Seolagbyeo 0.25; Kurota 0.12; BL1 0.09
+Cheongwoo,Mogwoo,Gayabyeo,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gayabyeo 0.50; IR747 0.12; IR8 0.09; IR127 0.09
+Cheonmabyeo,BL7,Nongbaeg,2,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.25; Ishikarishiroge 0.25; Fujisaka5 0.25; Milek Kuning 0.25
+Chilbo,Haepyeong,Koshihikari,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.12; Hokuriku101 0.12; Akihikari 0.12; Kinki9 0.12
+Chindeul,HR22538-GHB-36-4,Iksan471,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.31; Chak48-1 0.14; HR14028-AC5 0.12; Milyang122 0.12
+Chongqing 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Chubu2,,,0,1,yes,,named as a parent only,
+Chugoku173,,,0,1,yes,,named as a parent only,
+Chugoku45,,,0,2,yes,,named as a parent only,
+Chugoku56,,,0,1,yes,,named as a parent only,
+Chugoku57,,,0,1,yes,,named as a parent only,
+Chugoku61,,,0,1,yes,,named as a parent only,
+Chukei1016,Chugoku56,Chugoku61,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku56 0.50; Chugoku61 0.50
+Chukei314,,,0,1,yes,,named as a parent only,
+Chukei830,Chugoku45,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 1.00
+CJ06,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 CO 1,,,0,1,yes,,named as a parent only,
 CO 41,,,0,2,yes,,named as a parent only,
 CO 49,C 20,RNR 52147,1,0,,,open-access literature (PMC10882102),RNR 52147 0.50; C 20 0.50
 CO 51,ADT 43,RR 272-1745,1,2,,,open-access literature (PMC10882102),RR 272-1745 0.50; ADT 43 0.50
-CO 53,PMK (R ) 3,Norungan,1,0,,,open-access literature (PMC10882102),PMK (R ) 3 0.50; Norungan 0.50
-CO 54,CB 04110,CB 05501,1,0,,,open-access literature (PMC10882102),CB 04110 0.50; CB 05501 0.50
+CO 53,PMK (R ) 3,Norungan,1,0,,,open-access literature (PMC10882102),Norungan 0.50; PMK (R ) 3 0.50
+CO 54,CB 04110,CB 05501,1,0,,,open-access literature (PMC10882102),CB 05501 0.50; CB 04110 0.50
 CO 55,ADT 43,GEB 24,1,0,,,open-access literature (PMC10882102),ADT 43 0.50; GEB 24 0.50
+Co1.No.15,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Co39,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Co_10,,,0,1,yes,,named as a parent only,
+Col.5 T,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Conga,,,0,1,yes,,named as a parent only,
+Congguang 41,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Congguang 4lA,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+CPSLO17,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 CR 1009,,,0,1,yes,,named as a parent only,
 CR 94-721,,,0,1,yes,,named as a parent only,
 CR9413,,,0,1,yes,,named as a parent only,
+Cs-54,,,0,1,yes,,named as a parent only,
+CSSL29,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 CT 6510-24-1-2.,,,0,1,yes,,named as a parent only,
+CT6241,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+CT9993,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+CT9993-5-10-1-M,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+CW92MR(Cheolweon 92),SR32209,SR32210,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.25; IR31917-45-3-2 0.12; Tarehonami 0.12; Kinki9 0.08
+d11,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+D62B,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dabo,Yeongdeog31,Junam,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.31; Sanghaehyanghyeola 0.12; Gyehwa8 0.12; Chak48-1 0.08
+Daejinbyeo,Daseseongbyeo,Seomjinbyeo,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Daseseongbyeo 0.50; Sachikase 0.25; Saikai128 0.12; Palgweng 0.12
+Daeripbyeo1,Nipponmasari ms,BG29,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BG29 0.50; Nipponbare 0.25; Kankei332 0.25
+Daesanbyeo,,,0,1,yes,,named as a parent only,
+daeseongbyeo,Minehikari,Huji280,2,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Pi No.5 0.25; Reimei 0.25; BR No.1 0.25; Nakadeshinseubo 0.25
+Dahyangheungmi,Sanghaehanghella,,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sanghaehanghella 1.00
+Danghang-Shali,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dao Ren Qiao,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dasan1,Bengal,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Bengal 1.00
+Dasanbyeo,Yongmunbyeo,Yongjubyeo,7,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.25; IR8 0.17; IR127 0.17; IR1545 0.12
+Daseseongbyeo,,,0,1,yes,,named as a parent only,
+DB11A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Dee_Geo_Woo_Gen,,,0,1,yes,,named as a parent only,
+Delong 208,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Deulaehyang,Mipum,Mihyangbyeo,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Iri392 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Deuraechan,Junam,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+DH92,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dianjingyou 1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dianyu 1A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Digu,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dinalaga,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dodamssal,Goamibyeo,Goami2,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.12; Fuji280 0.12; Tarehonami 0.12; Chugoku56 0.12
+Dohuku149,,,0,1,yes,,named as a parent only,
+Dohuku34,,,0,1,yes,,named as a parent only,
+Domsephid,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dongbugna149,Jungbuna57,Tachimimochi,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tachimimochi 0.50; Jungbuna57 0.50
+Dongjin1,Hwayeongbyeo,HR12800-AC21,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR12800-AC21 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Dongjinbyeo,HR1276-7,Satominori,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Satominori 0.50; Kimmaze 0.25; Mineyutaka 0.12; Nonglim6 0.12
+Dongjinbyeo Mutant,,,0,2,yes,,named as a parent only,
+Dongjinchalbyeo,Toyonishiki,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Toyonishiki 1.00
+Duiai,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Dular,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+DV85,,,0,2,yes,,mapping parent in QTL records; parentage not recorded,
 EC 725255,,,0,1,yes,,named as a parent only,
+ehd2　mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+EM856,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+EM93-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Engkatek,,,0,3,yes,,named as a parent only,
+Etznan126,,,0,1,yes,,named as a parent only,
+Eunbangju,,,0,1,yes,,named as a parent only,
+ext-MlB,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Fengaizhan-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Fl1087,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+FR-Koshihikari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+FR13A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Fuji269,,,0,3,yes,,named as a parent only,
+Fuji280,,,0,5,yes,,named as a parent only,
+Fujisaka5,,,0,1,yes,,named as a parent only,
+Fukei 126,,,0,1,yes,,named as a parent only,
+Fukei 127,,,0,1,yes,,named as a parent only,
+Fukei 71,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Fukuhikari,Koshihikari,Fukunishiki,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Zenith 0.25; Kinki9 0.19; Kinki15 0.19; Yukwoo132 0.19
+Fukunishiki,54 BC-68,Hatsunishiki,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Zenith 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Gangbaek,Suweon345,DV85,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 0.50; Seolagbyeo 0.50
+Gangwon4,Hitomebore,Jinbubyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.17; Kinki15 0.17; Yukwoo132 0.17; Moritawase 0.17
+Gaochan 106,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Gayabyeo,,,0,7,yes,,named as a parent only,
 GEB 24,,,0,1,yes,,named as a parent only,
-GuiFeng18,GuiHeFeng,MeiXiangZhan,2,0,,,open-access literature (PMC12899404),MeiXiangZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
-GuiHeFeng,HeFengZhan,YueTaiZhan,1,9,,,open-access literature (PMC12899404),HeFengZhan 0.50; YueTaiZhan 0.50
-GuiNongFeng,GuiHeFeng,YeXiangZhan,2,0,,,open-access literature (PMC12899404),YeXiangZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
-GuiYaXiang,GuiHeFeng,XiangChangMang,2,0,,,open-access literature (PMC12899404),XiangChangMang 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+Genjah Wangkal,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Geonyang2,Chugoku173,Jumambyeo,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku173 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Gerdeh,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Geumgang1,Dasan1,Geumgangbyeo,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Bengal 0.50; Suweon232 0.25; IR8 0.12; IR127 0.12
+Geumgangbyeo,Suweon232,IR24,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon232 0.50; IR8 0.25; IR127 0.25
+Geumreungaengmi,,,0,1,yes,,named as a parent only,
+Gihobyeo,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Gillimsujip1ho,,,0,1,yes,,named as a parent only,
+Ginmasari,,,0,1,yes,,named as a parent only,
+Goai,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Goami2,Ilpumbyeo,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Tarehonami 0.25; Kinki9 0.06
+Goamibyeo,Milyang95,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku56 0.25; Chugoku61 0.25; Sin2 0.25; Satominori 0.12
+Gopum,,,0,1,yes,,named as a parent only,
+Guang Lu Ai 4,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Guanghui122,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Gudaenaejoseonguk3,,,0,1,yes,,named as a parent only,
+Gui630,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+GuiFeng18,GuiHeFeng,MeiXiangZhan,2,0,,,open-access literature (PMC12899404),MeiXiangZhan 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
+GuiHeFeng,HeFengZhan,YueTaiZhan,1,9,,,open-access literature (PMC12899404),YueTaiZhan 0.50; HeFengZhan 0.50
+GuiNongFeng,GuiHeFeng,YeXiangZhan,2,0,,,open-access literature (PMC12899404),YeXiangZhan 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
+GuiYaXiang,GuiHeFeng,XiangChangMang,2,0,,,open-access literature (PMC12899404),XiangChangMang 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
 GuiYu9Hao,,,0,1,yes,,named as a parent only,
+Gulfmont,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Gumei 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+GUNDIL KUNING(Indonesia),,,0,1,yes,,named as a parent only,
+Gurubyeo,Kuemobyeo,Cheolweon42,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji269 0.25; Akitsuho 0.25; BL1 0.25; Fuji280 0.25
+Gwandong98,,,0,1,yes,,named as a parent only,
+Gyehwa17,Iri399,Hwanambyeo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Iri399 0.50; Hwanambyeo 0.50
+Gyehwa24,HR20577-B-1-2-5,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR20577-B-1-2-5 1.00
+Gyehwa8,,,0,1,yes,,named as a parent only,
+Gyeonggi5,Samkwang,Jojeongdo,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Jojeongdo 0.50; Chugoku45 0.12; Sasashigure 0.06; Norin29 0.03
+Gyodong23,,,0,1,yes,,named as a parent only,
 H10,Un1,H5,2,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.25; Mas 0.25
-H4,Murungakayan_302,Mas,1,6,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+H125,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+H4,Murungakayan_302,Mas,1,6,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; Murungakayan_302 0.50
 H5,,,0,5,yes,,named as a parent only,
 H501,,,0,5,yes,,named as a parent only,
 H7,Un1,H5,2,0,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Pachchaperumal 0.25; Mas 0.25
-H8,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Murungakayan_302 0.25; Mas 0.25
-H9,Un17,Panduruwee,2,0,,,Sri Lankan rice pedigree (PMC7459290),Panduruwee 0.50; Mas 0.25; C104 0.25
-HeFengDao445,GuiHeFeng,GuiYu9Hao,2,0,,,open-access literature (PMC12899404),GuiYu9Hao 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+H8,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Mas 0.25; Murungakayan_302 0.25
+H9,Un17,Panduruwee,2,0,,,Sri Lankan rice pedigree (PMC7459290),Panduruwee 0.50; C104 0.25; Mas 0.25
+H94,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Habataki,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Habiganj Aman VIII,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Haedeul,Gopum,Gangwon4,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gopum 0.50; Kinki9 0.09; Kinki15 0.09; Yukwoo132 0.09
+Haepum,Iksan493,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 1.00
+Haepyeong,Akichikara,Hwayeongbyeo,5,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Hokuriku101 0.25; Akihikari 0.25; Chak48-1 0.06
+Hamasari,,,0,1,yes,,named as a parent only,
+Hana-echizen,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hanareum,Namcheonbyeo,Dasanbyeo,8,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Hanareum3,Hanareum,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Hanareum4,Geumgangbyeo,Hanareum,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon232 0.25; IR8 0.17; IR127 0.17; YR3299-34-2-2 0.12
+Hanareumbyeo,Namcheonbyeo,Dasanbyeo,8,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Hanareumchal,Odorokimochi,Hanareum,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Odorokimochi 0.50; YR3299-34-2-2 0.12; Suweon318 0.12; IR747 0.06
+Hangaru,Daeripbyeo1,Seolgaeng,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BG29 0.25; Nipponbare 0.12; Kankei332 0.12; BL1 0.12
+Hanmaeum,Junam,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Hapcheon1,,,0,1,yes,,named as a parent only,
+Hapcheonaengmi 3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hapchun 1,,,0,1,yes,,named as a parent only,
+Hatsuboshi,Koshihikari,Nov-40,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Nov-40 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Hatsunishiki,Norin22,Norin1,2,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Hayamasari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+HeFengDao445,GuiHeFeng,GuiYu9Hao,2,0,,,open-access literature (PMC12899404),GuiYu9Hao 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
 HeFengZhan,,,0,1,yes,,named as a parent only,
-HeXiFengZhan2Hao,HeXiXiang,GuiHeFeng,2,0,,,open-access literature (PMC12899404),HeXiXiang 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+Heughyang,Iri390,SX864,4,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.50; Skikai PL1 0.25; Norin6 0.12; Mineyudaka 0.12
+Heugjinmi,Boseogheugchal,HONGJINJU,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HeukmiH31 0.50; BL1 0.19; Fuji280 0.19; Jakwangdo 0.12
+Heugnambyeo,Tamjinbyeo,Sanghaehyanghyeola,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sanghaehyanghyeola 0.50; HR1591 0.25; HR1590 0.25
+Heugsujeong,Heughyang,HR14834-11-4-3-4,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; SX864 0.25; Skikai PL1 0.12; Chak48-1 0.06
+HeukmiH31,,,0,1,yes,,named as a parent only,
+HeXiFengZhan2Hao,HeXiXiang,GuiHeFeng,2,0,,,open-access literature (PMC12899404),HeXiXiang 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
 HeXiXiang,,,0,1,yes,,named as a parent only,
+HG101,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hinohikari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hitomebore,Koshihikari,Hatsuboshi,4,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Nov-40 0.25; Kinki9 0.19; Kinki15 0.19; Yukwoo132 0.19
+Hiyokumochi,,,0,3,yes,,named as a parent only,
+Hoanbyeo,,,0,1,yes,,named as a parent only,
+Hokkai 188,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hokkai-PL9,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hokkai241,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hokkai287,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hokuriku,,,0,1,yes,,named as a parent only,
+Hokuriku100,Koshihikari,,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Hokuriku101,,,0,1,yes,,named as a parent only,
+Hokuriku109,Inabawase,,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tarehonami 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Hokuriku174,Shuu4885,Shuu4695,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shuu4695 0.50; Shuu4885 0.50
 Hondarawala_502,,,0,1,yes,,named as a parent only,
+Honengwase,,,0,1,yes,,named as a parent only,
+HONGJINJU,SR18164F2,Suweon383,4,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.38; Fuji280 0.38; Jakwangdo 0.25
+Hopum,Sindongjin,Junam,8,6,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Chak48-1 0.11; Calrose 0.06; BL1 0.05
+Hoshinoyume,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+HR11299-B-B-52,Milyang95,Ou316,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 0.50; Chugoku56 0.12; Chugoku61 0.12; Sin2 0.12
+HR11306,,,0,1,yes,,named as a parent only,
+HR11735,Mangeumbyeo,Milyang95,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chubu2 0.12; Chugoku45 0.12; Norin6 0.12; Mineyudaka 0.12
+HR11752,,,0,1,yes,,named as a parent only,
+HR1276-7,Kimmaze,Milyang15,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kimmaze 0.50; Mineyutaka 0.25; Nonglim6 0.25
+HR1280-AC21,,,0,1,yes,,named as a parent only,
+HR12800-AC21,,,0,2,yes,,named as a parent only,
+HR1308-13,,,0,1,yes,,named as a parent only,
+HR14018-B-1-1,Hwayeongbyeo,YR13604-Acp22,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Calrose 0.12; Chak48-1 0.09; BL1 0.05
+HR14018-B-17-10,,,0,1,yes,,named as a parent only,
+HR14026-B-68-6-1-5,Hwayeongbyeo,HR12800-AC21,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR12800-AC21 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14026-B-B-B-6-1-5,Hwayeongbyeo,HR1280-AC21,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR1280-AC21 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14027-36-1,Hwayeongbyeo,Dongjinbyeo Mutant,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Dongjinbyeo Mutant 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14027-36-2-1-1,Hwayeongbyeo,Dongjinbyeo Mutant,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Dongjinbyeo Mutant 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14028-AC5,,,0,1,yes,,named as a parent only,
+HR14073,Dongjinbyeo,YR11423-10-3,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR11423-10-3 0.50; Satominori 0.25; Kimmaze 0.12; Mineyutaka 0.06
+HR14180-6-3-2,Milyang95,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku56 0.25; Chugoku61 0.25; Sin2 0.25; Satominori 0.12
+HR14700,Ilmibyeo,,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 1.00
+HR14732,Hwayeongbyeo,Hapchun 1,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hapchun 1 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14732-B-67-2-3,Hapcheon1,Hwayeongbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hapcheon1 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR14834-11-4-3-4,Hwayeongbyeo,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+HR15003-69-B-3,Hwayeongbyeo,,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+HR15151,HR11752,HR11306,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR11306 0.50; HR11752 0.50
+HR15151-B-21-3,,,0,1,yes,,named as a parent only,
+HR15204-38-3,DV85,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 1.00
+HR15490-34,Nampyeongbyeo,Sinunbongbyeo,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Akiyutaka 0.25; 37-A 0.25; Chubu2 0.06; Chugoku45 0.06
+HR1590,,,0,1,yes,,named as a parent only,
+HR1591,,,0,1,yes,,named as a parent only,
+HR16683-46-3-1,Sangjubyeo,Unbong17,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Conga 0.50; Fuji269 0.12; Akitsuho 0.12; Norin29 0.06
+HR1702-65-3-4,Satominori,HR1308-13,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Satominori 0.50; HR1308-13 0.50
+HR17261-B-20,HR14018-B-17-10,Iksan429,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR14018-B-17-10 0.50; Chugoku56 0.12; Chugoku61 0.12; Sin2 0.12
+HR17829,Hwayeongbyeo,Fukei 126,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fukei 126 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR17870,Sobi,Sangju17,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sangju17 0.50; Chugoku45 0.19; Calrose 0.06; Chak48-1 0.05
+HR18129-B-16-1-4,Sindongjin,,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Calrose 0.12; Chak48-1 0.09; BL1 0.05
+HR20376-20-B-4,Sindongjin,YR18114-Acp19,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.31; Hoanbyeo 0.25; Chak48-1 0.08; Calrose 0.06
+HR20577-B-1-2-5,,,0,1,yes,,named as a parent only,
+HR21036-B-105-4,Junam,HR14027-36-2-1-1,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Dongjinbyeo Mutant 0.25; Chak48-1 0.09; BL1 0.05
+HR21050-B-50-1,Junam,HR17261-B-20,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; HR14018-B-17-10 0.25; Satominori 0.06; Chak48-1 0.06
+HR21124-B-59,Junam,HR15151-B-21-3,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR15151-B-21-3 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR22538-GHB-36-4,Iksan450,YR21258-GH3,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR14028-AC5 0.25; Milyang122 0.25; Chak48-1 0.16; Chugoku45 0.12
+HR22646,,,0,1,yes,,named as a parent only,
+HR23156,Jinbubyeo,Unkwang,9,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tarehonami 0.12; Chugoku45 0.09; Kinki9 0.09; Kinki15 0.09
+HR23609,HR22646,Sambaegbyeo,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR22646 0.50; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+HR23966-22-1-2,Suweon345,IRBB5,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Seolagbyeo 0.50; IRBB5 0.50
+HR24670-9-3-1,Suweon345,IRBB21,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB21 0.50; Seolagbyeo 0.50
+HR24787-26-5-2,HR21036-B-105-4,HR20376-20-B-4,9,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.34; Hoanbyeo 0.12; Dongjinbyeo Mutant 0.12; Chak48-1 0.09
+HR25425,HR17829,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fukei 126 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+HR28021,Unkwang,SR31206-12,10,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.17; IRBB5 0.12; Norin29 0.09; Ishikarishiroge 0.09
+Huji280,Pi No.5,Reimei,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Pi No.5 0.50; Reimei 0.50
+Hukkei126,,,0,1,yes,,named as a parent only,
+Hukunishiki,,,0,1,yes,,named as a parent only,
+Hwacheongbyeo,Suweon298,Milyang64,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon298 0.50; Chak48-1 0.25; Mineyutaka 0.12; Nonglim6 0.12
+Hwanambyeo,,,0,1,yes,,named as a parent only,
+Hwasambyeo,Hwayeongbyeo,Iri389,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Sachikase 0.25; Saikai128 0.12; Palgweng 0.12
+Hwaseongbyeo,Aichi37,Samnambyeo,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Aichi6 0.25; Gwandong98 0.25; BL1 0.25; Fuji280 0.25
+Hwayeong,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Hwayeongbyeo,Chukei830,YR4811-Acp8,4,32,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Hyangmibyeo2,IR841-76-1,Suweon334,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Manseogbyeo 0.25; Baegyangbyeo 0.25; KDM105 0.25; IR262 0.25
+Hyeonpum,Iksan469,,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Hapcheon1 0.25; Chak48-1 0.09; BL1 0.05
 I.W.Ponni,,,0,1,yes,,named as a parent only,
+IAC165,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IAS39,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IET 16611,,,0,1,yes,,named as a parent only,
 IET 9911),,,0,1,yes,,named as a parent only,
+IET10346,,,0,1,yes,,named as a parent only,
+Ikkumotchi38,,,0,1,yes,,named as a parent only,
+Iksan429,Milyang95,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku56 0.25; Chugoku61 0.25; Sin2 0.25; Satominori 0.12
+Iksan433,Milyang123,Iri413,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Iri413 0.50; Chugoku45 0.12; Sachikase 0.12; Saikai128 0.06
+Iksan450,HR14028-AC5,Milyang122,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR14028-AC5 0.50; Milyang122 0.50
+Iksan456,Sindongjin,HR15003-69-B-3,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Chak48-1 0.11; Calrose 0.06; BL1 0.05
+Iksan457,Sindongjin,HR15003-69-B-3,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Chak48-1 0.11; Calrose 0.06; BL1 0.05
+Iksan469,Junam,HR14732-B-67-2-3,6,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Hapcheon1 0.25; Chak48-1 0.09; BL1 0.05
+Iksan471,Junam,,6,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Iksan482,Iksan433,Miyatamamochi,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Iri413 0.25; Minotamamochi 0.25; Nankai76 0.25; Chugoku45 0.06
+Iksan488,Junam,HR15151,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR11306 0.25; HR11752 0.25; Chugoku45 0.25; Chak48-1 0.06
+Iksan493,HR15204-38-3,,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 1.00
+Iksan495,Iksan450,YR21258-GH3,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR14028-AC5 0.25; Milyang122 0.25; Chak48-1 0.16; Chugoku45 0.12
+Iksan496,Junam,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Iksan537,Iksan493,,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 1.00
+Iksan549,Iksan493,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 1.00
+Iksan555,Iksan496,Milyang172,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Iksan559,Unkwang,Iksan482,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.12; Iri413 0.12; Minotamamochi 0.12; Nankai76 0.12
+Iksan590,HR24787-26-5-2,Hopum,10,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.39; Chak48-1 0.10; Hoanbyeo 0.06; Dongjinbyeo Mutant 0.06
+IL55,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Iljin,Gudaenaejoseonguk3,Eunbangju,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Eunbangju 0.50; Gudaenaejoseonguk3 0.50
+Ilmibyeo,Milyang96,,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 1.00
+Ilpumbyeo,Suweon295-SV3,Inabawase,4,14,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Tarehonami 0.25; Kinki9 0.06
 Improved White ponni,,,0,1,yes,,named as a parent only,
+Inabawase,Koshihikari,Tarehonami,3,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tarehonami 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Indica cultivar,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Indica n = 52,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR 58025A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR 72022-46-2-3-2,,,0,1,yes,,named as a parent only,
 IR 78875,,,0,1,yes,,named as a parent only,
 IR 78877,,,0,1,yes,,named as a parent only,
-IR20,,,0,1,yes,,named as a parent only,
+IR-BB1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR127,,,0,1,yes,,named as a parent only,
+IR1317,Jinheung,IR262,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR262 0.50; Norin13 0.25; Ssangyeop 0.25
+IR15324-,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR1545,,,0,1,yes,,named as a parent only,
+IR1552,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR20,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+IR2061,,,0,1,yes,,named as a parent only,
 IR2071_586,,,0,1,yes,,named as a parent only,
+IR20965-26-1-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR24,IR8,IR127,1,6,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.50; IR127 0.50
+IR24 and CO39,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR246,,,0,1,yes,,named as a parent only,
-IR262,,,0,3,yes,,named as a parent only,
-IR36,,,0,3,yes,,named as a parent only,
-IR42,,,0,1,yes,,named as a parent only,
+IR262,,,0,5,yes,,named as a parent only,
+IR26760-27-1-3-2-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR29,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR31,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR31917-45-3-2,,,0,2,yes,,named as a parent only,
+IR34686R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR36,,,0,3,yes,,mapping parent in QTL records; parentage not recorded,
+IR36mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR40931-26,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR40931-26-3-3-5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR42,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
 IR4432_52_6_4,,,0,1,yes,,named as a parent only,
 IR46,,,0,1,yes,,named as a parent only,
+IR4630-,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR49517_41_1_2_3,,,0,1,yes,,named as a parent only,
+IR49830,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR5,,,0,1,yes,,named as a parent only,
+IR52561,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR52561-UBN-1-1-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR54742_22_19_3R,,,0,1,yes,,named as a parent only,
+IR54950-181-2-1-2-3,,,0,1,yes,,named as a parent only,
+IR55178-3B-9-3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR5533,,,0,1,yes,,named as a parent only,
+IR5533-56,,,0,1,yes,,named as a parent only,
 IR555178,,,0,1,yes,,named as a parent only,
+IR58821,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR58821-23-B-1-2-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR60080-46A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR62266,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR62266-42-6-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR64,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR64 and Azucena,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR65482-4-136-2-2,IR31917-45-3-2,O. austratiensis,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR31917-45-3-2 0.50; O. austratiensis 0.50
+IR65482-7-216-1-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR65515_47_2_1_91,,,0,1,yes,,named as a parent only,
+IR65564-44-23,,,0,1,yes,,named as a parent only,
+IR65598-112-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR65600-1-2-3,SHEN NUNG 89-366,KETAN LUMBU(Indonesia),1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NUNG 89-366 0.50; KETAN LUMBU(Indonesia) 0.50
+IR66160-118-1-2,,,0,2,yes,,named as a parent only,
+IR66738,,,0,2,yes,,named as a parent only,
+IR66738-118-1-2,,,0,2,yes,,named as a parent only,
+IR66750-6-2-1,SHEN NUNG 89-366,SRI KUNING(Indonesia),1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NUNG 89-366 0.50; SRI KUNING(Indonesia) 0.50
+IR68077-82-22-2-3R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR68444R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR69092-60-2,IR65600-1-2-3,GUNDIL KUNING(Indonesia),2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),GUNDIL KUNING(Indonesia) 0.50; SHEN NUNG 89-366 0.25; KETAN LUMBU(Indonesia) 0.25
+IR69093-41-3-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 IR70422_66_5_2,,,0,2,yes,,named as a parent only,
-IR8,,,0,1,yes,,named as a parent only,
+IR70511 F2,,,0,1,yes,,named as a parent only,
+IR71033-121-15,IR31917-45-3-2,O. Minuta,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),O. Minuta 0.50; IR31917-45-3-2 0.50
+IR71121,Jinmibyeo,IR65564-44-23,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR65564-44-23 0.50; Tarehonami 0.12; Norin29 0.06; Ishikarishiroge 0.06
+IR71667-19-4-2-4,Jinmibyeo,IR71121,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR65564-44-23 0.25; Tarehonami 0.19; Norin29 0.09; Ishikarishiroge 0.09
+IR72,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR72225-29-1-1,IR66750-6-2-1,IR69092-60-2,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NUNG 89-366 0.38; GUNDIL KUNING(Indonesia) 0.25; SRI KUNING(Indonesia) 0.25; KETAN LUMBU(Indonesia) 0.12
+IR74,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR747,,,0,1,yes,,named as a parent only,
+IR75596A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR75601A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IR77863-95-2-3,YR17082-R-R-B-4-2,HR15490-34,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NEUG 89-366 0.25; Akiyutaka 0.12; 37-A 0.12; Chugoku56 0.09
+IR8,,,0,2,yes,,named as a parent only,
 IR841,,,0,1,yes,,named as a parent only,
+IR841-76-1,IR262,KDM105,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),KDM105 0.50; IR262 0.50
 IR8_246,,,0,1,yes,,named as a parent only,
-IR_50,,,0,3,yes,,named as a parent only,
+IR_50,,,0,4,yes,,mapping parent in QTL records; parentage not recorded,
+IRAT109,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB10A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB13,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB21,,,0,1,yes,,named as a parent only,
+IRBB3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB4,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB5,,,0,2,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB57,IRBB5,,1,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 1.00
+IRBB7,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRBB8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRGC 103544,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRGC 105668,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRGC Acc. No. 105668,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+IRGC103977,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Iri355,Milyang20,Hiyokumochi,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hiyokumochi 0.50; Saikai128 0.25; Palgweng 0.25
+Iri369,Nagdongbyeo,Seohae159,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Seohae159 0.50; Norin6 0.25; Mineyudaka 0.25
+Iri389,Seomjin,,4,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sachikase 0.50; Saikai128 0.25; Palgweng 0.25
+Iri390,Milyang71,Skikai PL1,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Skikai PL1 0.50; Norin6 0.25; Mineyudaka 0.25
+Iri392,,,0,1,yes,,named as a parent only,
+Iri399,,,0,1,yes,,named as a parent only,
+Iri407,Iri390,Milyang110,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang110 0.50; Skikai PL1 0.25; Norin6 0.12; Mineyudaka 0.12
+Iri412,Gyehwa8,Sanghaehyanghyeola,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sanghaehyanghyeola 0.50; Gyehwa8 0.50
+Iri413,,,0,1,yes,,named as a parent only,
+Iri417,Milyang95,Hwayeongbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Chugoku56 0.12; Chugoku61 0.12; Sin2 0.12
 IRRI 105,,,0,1,yes,,named as a parent only,
 IRRI 76569-259-1-2-1,,,0,1,yes,,named as a parent only,
+Irumi,Boramchan,,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR20577-B-1-2-5 0.50; HR15151-B-21-3 0.25; Chugoku45 0.12; Chak48-1 0.03
+IS592BB,Unkwang,HR28021,11,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.18; Norin29 0.11; Ishikarishiroge 0.11; Fujisaka5 0.11
+Ishikarishiroge,,,0,1,yes,,named as a parent only,
+Italica Livorno,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jakwangdo,,,0,1,yes,,named as a parent only,
+Jalmagna,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jangwang,,,0,1,yes,,named as a parent only,
+Jao Hom Nin,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Japonica n = 80,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jasmine 85,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jefferson,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jeogjinju2,HONGJINJU,,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.38; Fuji280 0.38; Jakwangdo 0.25
+Jeonbuk5,JR1-2-7-2-2,Heughyang,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.25; Dohuku149 0.12; Sanghaehyanghyeola 0.12; Skikai PL1 0.12
+Jeonju603,Heughyang,,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.50; Skikai PL1 0.25; Norin6 0.12; Mineyudaka 0.12
+Jeonnam3,Koshihikari,Onnuri,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Hapchun 1 0.12; Kinki9 0.12; Kinki15 0.12
 JGL 384,,,0,1,yes,,named as a parent only,
-JingYouXiang139,BaiXiang139,GuiHeFeng,2,0,,,open-access literature (PMC12899404),BaiXiang139 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+Jileng 1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Jinbaek,Gangbaek,,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 0.50; Seolagbyeo 0.50
+Jinbo,Haepyeong,Koshihikari,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.12; Hokuriku101 0.12; Akihikari 0.12; Kinki9 0.12
+Jinbu19,SR10119-182-2-4,SR13683-210,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 0.25; Fuji280 0.19; Bonggwangbyeo 0.12; Cheolweon32 0.12
+Jinbu22,SR10119-147-1-1,Wx2296-1Sa-Sa-B,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Wx2296-1Sa-Sa-B 0.50; Shimokita 0.25; Honengwase 0.06; Shuu921 0.06
+Jinbu31,Suweon329,Jinbuolbyeo,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ikkumotchi38 0.50; Dohuku34 0.25; Watariku213 0.25
+Jinbu48,Jinbu31,Gyodong23,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gyodong23 0.50; Ikkumotchi38 0.25; Dohuku34 0.12; Watariku213 0.12
+Jinbubyeo,Fukuhikari,Hokuriku109,5,7,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tarehonami 0.25; Kinki9 0.16; Kinki15 0.16; Yukwoo132 0.16
+Jinbuchalbyeo,Wasetoramochi,,2,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 1.00
+Jinbuolbyeo,Ikkumotchi38,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ikkumotchi38 1.00
+Jingxi 17,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+JingYouXiang139,BaiXiang139,GuiHeFeng,2,0,,,open-access literature (PMC12899404),BaiXiang139 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
+Jinhan,Cheolweon68,Junghwabyeo,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon68 0.50; Skikai PL1 0.25; Pi No.5 0.06; Reimei 0.06
+Jinheung,Norin13,Ssangyeop,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin13 0.50; Ssangyeop 0.50
+Jinkwang,Hopum,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Chak48-1 0.11; Calrose 0.06; BL1 0.05
+Jinmibyeo,Inabawase,SR4084,4,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Tarehonami 0.25; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Jinok,Taeseongbyeo,Unbong31,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SR12051 0.25; Chugoku45 0.09; Norin29 0.06; Ishikarishiroge 0.06
+Jinseolchal,Jinbuchalbyeo,Jinbu22,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 0.62; Wx2296-1Sa-Sa-B 0.25; Honengwase 0.03; Shuu921 0.03
+Jodam,Unkwang,HR25425,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fukei 126 0.25; Chugoku45 0.22; Norin29 0.06; Ishikarishiroge 0.06
+Joil,Unbong37,HR23156,10,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sangju17 0.12; Hukkei126 0.12; Unbongbyeo 0.12; Chugoku45 0.09
+Jojeongdo,,,0,1,yes,,named as a parent only,
+Jonong,Binhae#1,Deuraechan,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Binhae#1 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Jopum(Cheolweon88),Cheolweon60,Daejinbyeo,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon60 0.50; Daseseongbyeo 0.25; Sachikase 0.12; Saikai128 0.06
+Joryeongbyeo,Milyang79,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sin2 0.50; Satominori 0.25; Kimmaze 0.12; Mineyutaka 0.06
+Josaengheugchal,Tohoku149,Sx864,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.50; Chugoku57 0.25; Tachimimochi 0.25
+Jowoo,Mogwoo,Gayabyeo,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gayabyeo 0.50; IR747 0.12; IR8 0.09; IR127 0.09
+JR1-2-7-2-2,Heugnambyeo,Milyang153,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Dohuku149 0.25; Sanghaehyanghyeola 0.25; HR1591 0.12; HR1590 0.12
+Juanbyeo,Samnambyeo,,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.50; Fuji280 0.50
+Jumambyeo,Hwayeongbyeo,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Junam,Hwayeongbyeo,,5,22,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Jungbuna57,,,0,1,yes,,named as a parent only,
+Junghwabyeo,Daeseongbyeo,Skikai PL1,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Skikai PL1 0.50; Pi No.5 0.12; Reimei 0.12; BR No.1 0.12
+Jungmo1006,YR21556,Nakdongbyeo,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.44; Mineyudaka 0.44; YR20635 0.12
+Jungmo1024,Suweon472,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Jungmo1026,Iksan471,Iksan469,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Hapcheon1 0.12; Chak48-1 0.11; BL1 0.05
+Jungmo1027,Miyakaori,Jinbuchalbyeo,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Miyakaori 0.50; Shimokita 0.50
+Jungmo1028,Hanareum,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Jungmo1031,Sangmibyeo,Unbong31,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 0.25; Chugoku45 0.09; YR2406-2-1-1 0.06; Hokuriku 0.06
+Jungmo1032,Nampyeongbyeo,,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chubu2 0.12; Chugoku45 0.12; Norin6 0.12; Mineyudaka 0.12
+Jungmo1035,Iksan488,HR21050-B-50-1,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; HR11306 0.12; HR11752 0.12; HR14018-B-17-10 0.12
+Jungmo1036,Hanareumbyeo,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Jungmo1037,Milyang175,Kanto170,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kanto170 0.50; SX864 0.25; Kokonoemochi 0.12; Tachimimochi 0.12
+Jungmo1040(Suweon555),Junam,Manho,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Kyokukei872 0.12; Fuji280 0.09; Chak48-1 0.06
+Jungmo1042,Namil,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Jungmo1043,Joryeongbyeo,Seohyangchal,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sin2 0.25; Miyagaori 0.25; Satominori 0.12; Kimmaze 0.06
+Kahei,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kankei332,,,0,1,yes,,named as a parent only,
+Kanto100,,,0,1,yes,,named as a parent only,
+Kanto150,,,0,1,yes,,named as a parent only,
+Kanto154,Nipponbare,Basmati370,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Basmati370 0.50; Nipponbare 0.50
+Kanto163,,,0,1,yes,,named as a parent only,
+Kanto170,,,0,1,yes,,named as a parent only,
+Kasalath,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kaybonnet’ lpa1 mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+KDM105,,,0,1,yes,,named as a parent only,
 KDML 105/PSBRC 60,,,0,1,yes,,named as a parent only,
+KDML105,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+KETAN LUMBU(Indonesia),,,0,1,yes,,named as a parent only,
+Ketan Nangka,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Keunnun,Ilpumbyeo,,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Tarehonami 0.25; Kinki9 0.06
+KGIR1,Senpidao,SACG4,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SACG4 0.50; IR54950-181-2-1-2-3 0.25; IET10346 0.25
+Khaow Dawk Mali 105,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kimmaze,,,0,1,yes,,named as a parent only,
+Kinandang Patong,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kinki15,,,0,1,yes,,named as a parent only,
+Kinki9,,,0,1,yes,,named as a parent only,
+Kinmaze,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kinuhikari,Hokuriku100,,4,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Kinumusume,Kinuhikari,Matsubare,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Matsubare 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Kirara397,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kitaake,,,0,1,yes,,named as a parent only,
+Ko272,,,0,1,yes,,named as a parent only,
+Kogyoku,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kokonoemochi,,,0,1,yes,,named as a parent only,
+Koshihikari,Norin22,Norin1,2,15,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Kuemobyeo,Akitsuho,Fuji269,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji269 0.50; Akitsuho 0.50
+Kunmingxiaobaigu,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kurota,,,0,1,yes,,named as a parent only,
+Kyeema,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Kyehwa26,HR14700,YR18009-Acp60,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 0.50; BL1 0.07; Fuji280 0.07; Chugoku45 0.06
+Kyokukei872,,,0,1,yes,,named as a parent only,
+Labelle,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Ld125,,,0,1,yes,,named as a parent only,
 Ld12_38_1,,,0,1,yes,,named as a parent only,
 Ld253,At04,At04,1,0,,,Sri Lankan rice pedigree (PMC7459290),At04 1.00
 Ld335,,,0,1,yes,,named as a parent only,
 Ld355,Bw451,IR50,5,1,,,Sri Lankan rice pedigree (PMC7459290),IR_50 0.50; Bg400 0.25; Engkatek 0.12; Podiwee_A8 0.06
-Ld356,Bw451,Bw351,5,0,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.25; Bg401_1 0.25; Engkatek 0.12; IR262 0.12
+Ld356,Bw451,Bw351,5,0,,,Sri Lankan rice pedigree (PMC7459290),Bg400 0.25; Bg401_1 0.25; Engkatek 0.12; Remadja 0.12
 Ld365,Ld335,Ld355,6,0,,,Sri Lankan rice pedigree (PMC7459290),Ld335 0.50; IR_50 0.25; Bg400 0.12; Engkatek 0.06
-Ld368,Ld4_9_11,Ld99_17_4,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld99_17_4 0.50; Ld4_9_11 0.50
-Ld371,Ld99_11_48,Bg96_1520,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld99_11_48 0.50; Bg96_1520 0.50
+Ld368,Ld4_9_11,Ld99_17_4,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld4_9_11 0.50; Ld99_17_4 0.50
+Ld371,Ld99_11_48,Bg96_1520,1,0,,,Sri Lankan rice pedigree (PMC7459290),Bg96_1520 0.50; Ld99_11_48 0.50
 Ld408,At01,Ld98_152,1,0,,,Sri Lankan rice pedigree (PMC7459290),Ld98_152 0.50; At01 0.50
 Ld4_9_11,,,0,1,yes,,named as a parent only,
-Ld66,H501,Dee_Geo_Woo_Gen,1,2,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Dee_Geo_Woo_Gen 0.50
+Ld66,H501,Dee_Geo_Woo_Gen,1,2,,,Sri Lankan rice pedigree (PMC7459290),Dee_Geo_Woo_Gen 0.50; H501 0.50
 Ld98_152,,,0,1,yes,,named as a parent only,
 Ld99_11_48,,,0,1,yes,,named as a parent only,
 Ld99_17_4,,,0,1,yes,,named as a parent only,
+Lemont,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Lijiangxintuanheigu,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+LK1A-2-12-1-1,,,0,1,yes,,named as a parent only,
+LN-0Na,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+LN-60Na,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Luanheden,,,0,1,yes,,named as a parent only,
+Luhui-17,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+M-202,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+M142,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Manbaek,Hopum,SR30075-2-1-21-2-2-1,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.28; IRBB5 0.25; Chubu2 0.06; Norin6 0.06
+Mangeumbyeo,Milyang71,Saikai PL1,3,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chubu2 0.25; Chugoku45 0.25; Norin6 0.25; Mineyudaka 0.25
+Manho,Shinkeumo,HR11299-B-B-52,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 0.25; Norin6 0.12; Mineyudaka 0.12; Fuji280 0.12
+Manseogbyeo,,,0,1,yes,,named as a parent only,
 Mas,,,0,5,yes,,named as a parent only,
+Matsubare,,,0,1,yes,,named as a parent only,
 MDU 5,,,0,1,yes,,named as a parent only,
 MeiXiangZhan,,,0,1,yes,,named as a parent only,
-Mi273,H4,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),Murungakayan_302 0.50; Mas 0.50
+Mi273,H4,H4,2,0,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; Murungakayan_302 0.50
+Miho,Hopum,Milky Princess,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ko272 0.25; Kanto163 0.25; Chugoku45 0.22; Chak48-1 0.05
+Mihyangbyeo,Iri392,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Iri392 1.00
+Milek Kuning,,,0,1,yes,,named as a parent only,
+Milky Princess,Kanto163,Ko272,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ko272 0.50; Kanto163 0.50
+Milyang 25,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Milyang 27,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Milyang 46,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Milyang110,,,0,1,yes,,named as a parent only,
+Milyang122,,,0,1,yes,,named as a parent only,
+Milyang123,Hwayeongbyeo,Iri389,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Sachikase 0.25; Saikai128 0.12; Palgweng 0.12
+Milyang15,Nonglim6,Mineyutaka,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Mineyutaka 0.50; Nonglim6 0.50
+Milyang153,Dohuku149,Ilpumbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Dohuku149 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Milyang172,Hwayeongbyeo,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Milyang175,Tohoku194,SX864,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.50; Kokonoemochi 0.25; Tachimimochi 0.25
+Milyang192,Junam,,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+Milyang20,YR91-24-7,Saikai128,2,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Saikai128 0.50; Palgweng 0.50
+Milyang21,Suweon231,IR24,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),2*IR262 0.25; IR8 0.25; IR127 0.25; Norin13 0.12
+Milyang216,Geumgangbyeo,Dasanbyeo,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon232 0.25; IR8 0.21; IR127 0.21; IR747 0.12
+Milyang23,IR1317,IR24,3,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.25; IR127 0.25; IR262 0.25; Norin13 0.12
+Milyang29,Suweon231,IR24,3,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),2*IR262 0.25; IR8 0.25; IR127 0.25; Norin13 0.12
+Milyang30,,,0,1,yes,,named as a parent only,
+Milyang64,Milyang15,Chak48-1,2,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chak48-1 0.50; Mineyutaka 0.25; Nonglim6 0.25
+Milyang71,Nakdongbyeo,,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.50; Mineyudaka 0.50
+Milyang79,Dongjinbyeo,Sin2,4,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sin2 0.50; Satominori 0.25; Kimmaze 0.12; Mineyutaka 0.06
+Milyang95,Chukei1016,Milyang79,5,8,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku56 0.25; Chugoku61 0.25; Sin2 0.25; Satominori 0.12
+Milyang96,,,0,1,yes,,named as a parent only,
+Mimyeon,Hyangmibyeo2,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Manseogbyeo 0.25; Baegyangbyeo 0.25; KDM105 0.25; IR262 0.25
+Minehikari,BR No.1,Nakadeshinseubo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BR No.1 0.50; Nakadeshinseubo 0.50
+Mineyudaka,,,0,2,yes,,named as a parent only,
+Mineyutaka,,,0,1,yes,,named as a parent only,
+Minghui,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Minghui 6,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Minghui 63,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Minotamamochi,,,0,1,yes,,named as a parent only,
+Mipum,Koshihikari,,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Misiru,Daeripbyeo1,Seolgaeng,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BG29 0.25; Nipponbare 0.12; Kankei332 0.12; BL1 0.12
+Misomi,Sobi,SR21110,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Fuji280 0.13; BL1 0.09; Shimokita 0.06
+Miyagaori,,,0,1,yes,,named as a parent only,
+Miyakaori,,,0,1,yes,,named as a parent only,
+Miyang 46,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Miyatamamochi,Nankai76,Minotamamochi,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Minotamamochi 0.50; Nankai76 0.50
+Miyukimochi,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Mogwoo,Dasanbyeo,,8,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.25; IR8 0.17; IR127 0.17; IR1545 0.12
+Moritawase,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+Moroberekan,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 MR1523,,,0,1,yes,,named as a parent only,
+MS-Koshihikari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+MTC-10A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+MTC-10R,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 MTU 15,,,0,1,yes,,named as a parent only,
 Murungakayan_302,,,0,1,yes,,named as a parent only,
-NaFengZhan,GuiHeFeng,ZaoHui3Hao/GuiHui1561,2,0,,,open-access literature (PMC12899404),ZaoHui3Hao/GuiHui1561 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
-NaGuXiang,GuiHeFeng,BaiXiang139/HuangHuaZhan,2,0,,,open-access literature (PMC12899404),BaiXiang139/HuangHuaZhan 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
-NaXiangSiMiao,GuiHeFeng,BaiXiang139/GuiHui110,2,0,,,open-access literature (PMC12899404),BaiXiang139/GuiHui110 0.50; HeFengZhan 0.25; YueTaiZhan 0.25
+Musashino7,,,0,1,yes,,named as a parent only,
+MY298BB,Junam,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+MY299BK,YR24982-9-1,Ilpumbyeo,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.19; Fuji280 0.19; Tarehonami 0.19; IR1545 0.12
+MY46,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+N15,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+N16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+N22,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+NaFengZhan,GuiHeFeng,ZaoHui3Hao/GuiHui1561,2,0,,,open-access literature (PMC12899404),ZaoHui3Hao/GuiHui1561 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
+Nagdong,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nagdongbyeo,Norin6,Mineyudaka,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.50; Mineyudaka 0.50
+Nagoyutaka,Todorikiwase,Ginmasari,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ginmasari 0.50; Todorikiwase 0.50
+NaGuXiang,GuiHeFeng,BaiXiang139/HuangHuaZhan,2,0,,,open-access literature (PMC12899404),BaiXiang139/HuangHuaZhan 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
+Nakadeshinseubo,,,0,1,yes,,named as a parent only,
+Nakdongbyeo,Norin6,Mineyudaka,1,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.50; Mineyudaka 0.50
+Namchan,Nikomaru,Saenuri,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR12800-AC21 0.12; Iri399 0.12; Hwanambyeo 0.12; Shuu4695 0.12
+Namcheonbyeo,YR3299-34-2-2,Suweon318,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.50; Suweon318 0.50
+Namil,Ilpumbyeo,Namyang7,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Nampyeongbyeo,Milyang95,Mangeumbyeo,6,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chubu2 0.12; Chugoku45 0.12; Norin6 0.12; Mineyudaka 0.12
+Namyang7,Cheolweon21,,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 1.00
+Namyang9,SR4084,Seomjinbyeo,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sachikase 0.25; Saikai128 0.12; Palgweng 0.12; Norin29 0.12
+Nanjing 35,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nanjing11,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nanjing12,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nanjing15,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nankai76,,,0,1,yes,,named as a parent only,
+Nantehao,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+NaXiangSiMiao,GuiHeFeng,BaiXiang139/GuiHui110,2,0,,,open-access literature (PMC12899404),BaiXiang139/GuiHui110 0.50; YueTaiZhan 0.25; HeFengZhan 0.25
 NDR 9370018,,,0,1,yes,,named as a parent only,
-Nonabokra,,,0,1,yes,,named as a parent only,
+Nekken-1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nekken2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Niigatawase,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nikomaru,Kinumusume,Hokuriku174,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shuu4695 0.25; Shuu4885 0.25; Matsubare 0.25; Kinki9 0.06
+Nipponbare,,,0,2,yes,,mapping parent in QTL records; parentage not recorded,
+Nipponmasari,Kankei332,Nipponbare,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Nipponbare 0.50; Kankei332 0.50
+Nipponmasari ms,Nipponmasari,,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Nipponbare 0.50; Kankei332 0.50
+Nokwoo,LK1A-2-12-1-1,IR72225-29-1-1,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),LK1A-2-12-1-1 0.50; SHEN NUNG 89-366 0.19; GUNDIL KUNING(Indonesia) 0.12; SRI KUNING(Indonesia) 0.12
+Nonabokra,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+Nongbaeg,Norin29,Ishikarishiroge,1,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.50; Ishikarishiroge 0.50
+Nonghobyeo,Milyang79,Chukei314,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chukei314 0.50; Sin2 0.25; Satominori 0.12; Kimmaze 0.06
+Nonglim6,,,0,1,yes,,named as a parent only,
+Norin 12,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Norin-PL2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Norin-PL8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Norin1,Moritawase,Yukwoo132,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yukwoo132 0.50; Moritawase 0.50
+Norin13,,,0,1,yes,,named as a parent only,
+Norin22,Kinki15,Kinki9,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.50; Kinki15 0.50
+Norin29,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+Norin6,,,0,2,yes,,named as a parent only,
 Norungan,,,0,1,yes,,named as a parent only,
+Nov-40,,,0,1,yes,,named as a parent only,
+Nov-93,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 NR-12,IRRI 76569-259-1-2-1,CT 6510-24-1-2.,1,0,,,open-access literature (PMC11252161),CT 6510-24-1-2. 0.50; IRRI 76569-259-1-2-1 0.50
 NR-18,NDR 9370018,KDML 105/PSBRC 60,1,0,,,open-access literature (PMC11252161),KDML 105/PSBRC 60 0.50; NDR 9370018 0.50
 NR-19,Udaya,IET 16611,1,0,,,open-access literature (PMC11252161),IET 16611 0.50; Udaya 0.50
-NR-2,Sneha,RR 149-1129,1,0,,,open-access literature (PMC11252161),RR 149-1129 0.50; Sneha 0.50
-NR-3,MTU 15,Waikyaku,1,0,,,open-access literature (PMC11252161),Waikyaku 0.50; MTU 15 0.50
-NR-46,Pankaj,Podumoni,1,0,,,open-access literature (PMC11252161),Podumoni 0.50; Pankaj 0.50
-NR-5,ARC 6650,CR 94-721,1,0,,,open-access literature (PMC11252161),ARC 6650 0.50; CR 94-721 0.50
+NR-2,Sneha,RR 149-1129,1,0,,,open-access literature (PMC11252161),Sneha 0.50; RR 149-1129 0.50
+NR-3,MTU 15,Waikyaku,1,0,,,open-access literature (PMC11252161),MTU 15 0.50; Waikyaku 0.50
+NR-46,Pankaj,Podumoni,1,0,,,open-access literature (PMC11252161),Pankaj 0.50; Podumoni 0.50
+NR-5,ARC 6650,CR 94-721,1,0,,,open-access literature (PMC11252161),CR 94-721 0.50; ARC 6650 0.50
 NR-7,IR 78875,IR 78877,1,0,,,open-access literature (PMC11252161),IR 78875 0.50; IR 78877 0.50
-NR-9,IR 72022-46-2-3-2,IRRI 105,1,0,,,open-access literature (PMC11252161),IR 72022-46-2-3-2 0.50; IRRI 105 0.50
+NR-9,IR 72022-46-2-3-2,IRRI 105,1,0,,,open-access literature (PMC11252161),IRRI 105 0.50; IR 72022-46-2-3-2 0.50
+NTH,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Nunkeunheugchal,Josaengheugchal,YR23517-Acp79,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.25; Chugoku57 0.12; Tachimimochi 0.12; Suweon298 0.12
+Nunkeunheugchal1,YR22517-Acp79(ge),Josaengheugchal,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SX864 0.25; Chugoku57 0.12; Tachimimochi 0.12; Suweon298 0.12
+O. austratiensis,,,0,1,yes,,named as a parent only,
+O. glumaepatula,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. glumaepatula RS-16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. meridionalis,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. meridionalis introgression,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. Minuta,,,0,1,yes,,named as a parent only,
+O. rufipogon,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. rufipogon accession,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. rufipogon Griff.,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O. sativa BG90-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O.glaberrima,,,0,1,yes,,mapping parent in QTL records; parentage not recorded,
+O.longistaminata,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+O.sativa,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Ob2547,,,0,1,yes,,named as a parent only,
 Ob2552,,,0,2,yes,,named as a parent only,
 Ob667,,,0,1,yes,,named as a parent only,
 Ob677,,,0,1,yes,,named as a parent only,
 Ob678,,,0,4,yes,,named as a parent only,
+Odaebyeo,Akitsuho,Fuji269,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji269 0.50; Akitsuho 0.50
+Odorokimochi,,,0,1,yes,,named as a parent only,
+Ondami,Hitomebore,Sangju27,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ou315 0.25; Nov-40 0.12; Kinki9 0.11; Kinki15 0.11
+Onnuri,Junam,HR14732,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Hapchun 1 0.25; Chak48-1 0.09; BL1 0.05
+Oryza rufipogon Griff.,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Otomemochi,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Ou292,,,0,1,yes,,named as a parent only,
+Ou315,,,0,1,yes,,named as a parent only,
+Ou316,Kyokukei872,,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 1.00
+Ou329,,,0,1,yes,,named as a parent only,
+PA64Sm,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Pachchaperumal,,,0,4,yes,,named as a parent only,
+Palawan,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Palbangmi,Milyang23,O.glaberrima,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),O.glaberrima 0.50; IR8 0.12; IR127 0.12; IR262 0.12
+Palgweng,,,0,1,yes,,named as a parent only,
 Panduruwee,,,0,3,yes,,named as a parent only,
 Pankaj,,,0,1,yes,,named as a parent only,
 Pantdhan 10,,,0,1,yes,,named as a parent only,
+Patnai 23,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Pei-Khu,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Pi No.5,,,0,1,yes,,named as a parent only,
+PI312777,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+PI543851,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Plant#14,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 PMK (R ) 3,,,0,1,yes,,named as a parent only,
 Podiwee_A8,,,0,5,yes,,named as a parent only,
+Podiwi A8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Podumoni,,,0,1,yes,,named as a parent only,
 Pokkali,,,0,3,yes,,named as a parent only,
+PR106,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Princess Sari,Kanto154,Kanto150,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kanto150 0.50; Basmati370 0.25; Nipponbare 0.25
+PS mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Ptb33,,,0,2,yes,,named as a parent only,
+Puang Rai 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Pungsanbyeo,Milyang23,IR1545,4,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR1545 0.50; IR8 0.12; IR127 0.12; IR262 0.12
+Pusa 1121,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Pusa 1342,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Q611,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Raekyung,IR24,Suweon231,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.25; IR127 0.25; 2*IR262 0.25; Norin13 0.12
+Rathu Heenati,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+RD21A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Reiho,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Reimei,,,0,1,yes,,named as a parent only,
 Remadja,,,0,1,yes,,named as a parent only,
+Rexmont,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+rl10,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 RNR 52147,,,0,1,yes,,named as a parent only,
+RP2333,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 RR 149-1129,,,0,1,yes,,named as a parent only,
 RR 272-1745,,,0,1,yes,,named as a parent only,
+RS-16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SACG4,,,0,1,yes,,named as a parent only,
+Sachikase,,,0,1,yes,,named as a parent only,
+Saechilbo,Kyehwa26,Yeongdeog44,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 0.25; Chugoku45 0.09; Kinki9 0.07; Kinki15 0.07
+Saegyewha,Ilpumbyeo,,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Tarehonami 0.25; Kinki9 0.06
+Saeilmi,Ilmibyeo,Hwayeongbyeo,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang96 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Saeilpum,Ilpumbyeo,SR30064-B2-B1-B8-20-2-1-61-21,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.25; Tarehonami 0.19; BL1 0.12; Fuji280 0.12
+Saemimyeon,Hanareumbyeo,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Saenuri,HR14026-B-68-6-1-5,Gyehwa17,6,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR12800-AC21 0.25; Iri399 0.25; Hwanambyeo 0.25; Chugoku45 0.12
+Saeodae,Gurubyeo,Suweon472,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 0.25; BL1 0.19; Fuji280 0.19; Fuji269 0.12
+Saesin,Iksan469,HR23966-22-1-2,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Seolagbyeo 0.25; IRBB5 0.25; Chugoku45 0.19; Hapcheon1 0.12
+Saikai PL1,Chugoku45,Chubu2,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chubu2 0.50; Chugoku45 0.50
+Saikai128,,,0,1,yes,,named as a parent only,
+Sambaegbyeo,YR3813,YR3810,4,6,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR2406-2-1-1 0.25; Hokuriku 0.25; Cheolweon29 0.25; Kinki9 0.06
+Samcheonbyeo,Unbongbyeo,Hukkei126,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hukkei126 0.50; Unbongbyeo 0.50
+Samdeog,YR12733-B-B-5-1,Hwayeongbyeo,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yeungnam 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Samjiyon4,,,0,1,yes,,named as a parent only,
+Samkwang,Suweon361,Hwayeongbyeo,5,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Sasashigure 0.12; Norin29 0.06; Ishikarishiroge 0.06
+Samkwang1ho,Samkwang,Suweon152,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ssangyeop 0.25; Eunbangju 0.12; Gudaenaejoseonguk3 0.12; Chugoku45 0.12
+Samnambyeo,Fuji280,BL1,1,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.50; Fuji280 0.50
+Sangbo,Yeongdeog32,Nampyeongbyeo,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yeungnam 0.25; Chugoku45 0.19; Chubu2 0.06; Norin6 0.06
+Sanghaehanghella,,,0,1,yes,,named as a parent only,
+Sanghaehyanghyeola,,,0,2,yes,,named as a parent only,
+Sangju13,Fukei 127,YR2404,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fukei 127 0.50; YR2404 0.50
+Sangju15,daeseongbyeo,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Pi No.5 0.25; Reimei 0.25; BR No.1 0.25; Nakadeshinseubo 0.25
+Sangju17,,,0,1,yes,,named as a parent only,
+Sangju24,Junghwabyeo,Sambaegbyeo,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Skikai PL1 0.25; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+Sangju27,Sambaegbyeo,Ou315,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ou315 0.50; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+Sangju40,Sambaegbyeo,Ou329,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ou329 0.50; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+Sangju48,Musashino7,,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Musashino7 1.00
+Sangjubyeo,Cheonmabyeo,Odaebyeo,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji269 0.25; Akitsuho 0.25; Norin29 0.12; Ishikarishiroge 0.12
+Sangjuchalbyeo,Sambaegbyeo,YR4200,5,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hukunishiki 0.25; Shimokita 0.25; YR2406-2-1-1 0.12; Hokuriku 0.12
+Sangmibyeo,Sambaegbyeo,Ou316,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 0.50; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+Sanhomi,Sangmibyeo,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kyokukei872 0.50; YR2406-2-1-1 0.12; Hokuriku 0.12; Cheolweon29 0.12
+Sasanishiki,Hatsunishiki,Sasashigure,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sasashigure 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Sasanishiki BL4,Sasanishiki,76F6-88,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),76F6-88 0.50; Sasashigure 0.25; Kinki9 0.06; Kinki15 0.06
+Sasashigure,,,0,1,yes,,named as a parent only,
+Satominori,,,0,2,yes,,named as a parent only,
+sd1NIL,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Senerang,,,0,1,yes,,named as a parent only,
 Senerang_M_17,,,0,1,yes,,named as a parent only,
+Senpidao,IET10346,IR54950-181-2-1-2-3,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR54950-181-2-1-2-3 0.50; IET10346 0.50
+Sensho,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Seohae159,,,0,1,yes,,named as a parent only,
+Seohyangchal,Miyagaori,Suweon357,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Miyagaori 0.50; Hiyokumochi 0.12; Chak48-1 0.12; Saikai128 0.06
+Seolagbyeo,,,0,1,yes,,named as a parent only,
+Seolgaeng,Ilpumbyeo,,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Tarehonami 0.25; Kinki9 0.06
+Seomjin,Milyang20,Asominori,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sachikase 0.50; Saikai128 0.25; Palgweng 0.25
+Seomjinbyeo,Milyang20,Asominori,3,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sachikase 0.50; Saikai128 0.25; Palgweng 0.25
+Seongsan,Unbong42,Sangju40,10,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ou329 0.25; Conga 0.12; Chugoku45 0.09; YR2406-2-1-1 0.06
+Seonpum(Suweon554),Junam,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+SHEN NEUG 89-366,,,0,1,yes,,named as a parent only,
+SHEN NUNG 89-366,,,0,2,yes,,named as a parent only,
+Shennong89-366,,,0,1,yes,,named as a parent only,
+Shimokita,,,0,1,yes,,named as a parent only,
+Shinkeumo,Milyang71,Cheolweon35,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.25; Mineyudaka 0.25; Fuji280 0.25; Bonggwangbyeo 0.25
+Shinkwang,Pungsanbyeo,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR1545 0.50; IR8 0.12; IR127 0.12; IR262 0.12
+Shinpyeong,Unkwang,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Shinseonchalbyeo,Milyang20,Hiyokumochi,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hiyokumochi 0.50; Saikai128 0.25; Palgweng 0.25
+Shiokari,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Sho2 heterozygote,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Shuu2800,Koshihikari,,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kinki9 0.25; Kinki15 0.25; Yukwoo132 0.25; Moritawase 0.25
+Shuu4695,,,0,1,yes,,named as a parent only,
+Shuu4885,,,0,1,yes,,named as a parent only,
+Shuu921,,,0,1,yes,,named as a parent only,
+Shyamala,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SHZ-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Siborunauli 1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Silewah,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Sin2,,,0,1,yes,,named as a parent only,
+Sinbo,Yeongdeog34,Saegyewha,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.14; Fuji280 0.14; Chugoku45 0.12; Tarehonami 0.12
+Sindongjin,Hwayeongbyeo,YR13604-Acp22,7,5,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Calrose 0.12; Chak48-1 0.09; BL1 0.05
+Singil,Hanareum,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR3299-34-2-2 0.25; Suweon318 0.25; IR747 0.12; IR8 0.09
+Sinjinbaek,Jinbaek,,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 0.50; Seolagbyeo 0.50
+Sinseonchalbyeo,Hiyokumochi,Milyang20,3,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hiyokumochi 0.50; Saikai128 0.25; Palgweng 0.25
+Sinunbongbyeo,37-A,Akiyutaka,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Akiyutaka 0.50; 37-A 0.50
+Skikai PL1,,,0,2,yes,,named as a parent only,
+SL-407,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SL14,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SL207,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SL2524,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SL3237,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SN-60Na,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Sneha,,,0,1,yes,,named as a parent only,
+SNU-SG1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Sobi,Hwayeongbyeo,YR13604-Acp22,7,6,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; Calrose 0.12; Chak48-1 0.09; BL1 0.05
+SR-5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+SR10119-147-1-1,SR9845,Wasetoramochi,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 0.50; Honengwase 0.12; Shuu921 0.12; Cs-54 0.12
+SR10119-182-2-4,SR9845,Wasetoramochi,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 0.50; Honengwase 0.12; Shuu921 0.12; Cs-54 0.12
+SR10249-270,SR6025,,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang30 0.50; 2*IR262 0.12; IR8 0.12; IR127 0.12
+SR10817F5,Suweon299,Raekyung,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon299 0.50; IR8 0.12; IR127 0.12; 2*IR262 0.12
+SR11139-19-1,Cheolweon32,Hamasari,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon32 0.50; Hamasari 0.50
+SR11532-4,SR10249-270,SR8102-127-5-1-1-1,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang30 0.25; IR5533 0.25; SR821-234-2-2G7-2 0.25; 2*IR262 0.06
+SR11878-14-4-1,Samnambyeo,Kurota,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kurota 0.50; BL1 0.25; Fuji280 0.25
+SR12051,,,0,1,yes,,named as a parent only,
+SR12234-54-1,Cheolweon35,Fuji269,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji269 0.50; Fuji280 0.25; Bonggwangbyeo 0.25
+SR13390-13-3-5-2,SR12051,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SR12051 1.00
+SR13683-210,SR11139-19-1,Cheolweon35,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji280 0.25; Bonggwangbyeo 0.25; Cheolweon32 0.25; Hamasari 0.25
+SR13904,,,0,1,yes,,named as a parent only,
+SR14502F2,Yongmunbyeo,SR10817F5,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.25; Suweon299 0.25; 2*IR262 0.12; IR8 0.12
+SR18164F2,Juanbyeo,Jakwangdo,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Jakwangdo 0.50; BL1 0.25; Fuji280 0.25
+SR21097-B-B-19-2-2,Samjiyon4,Hwasambyeo,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Samjiyon4 0.50; Chugoku45 0.12; Sachikase 0.12; Saikai128 0.06
+SR21110,Ilpumbyeo,Jinbu19,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Fuji280 0.22; Shimokita 0.12; BL1 0.12; Tarehonami 0.12
+SR25848-C99-1-2-1,Dasanbyeo,,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.25; IR8 0.17; IR127 0.17; IR1545 0.12
+SR30061,Jinbubyeo,IR71033-121-15,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),O. Minuta 0.25; IR31917-45-3-2 0.25; Tarehonami 0.12; Kinki9 0.08
+SR30062,Jinbubyeo,IR65482-4-136-2-2,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR31917-45-3-2 0.25; O. austratiensis 0.25; Tarehonami 0.12; Kinki9 0.08
+SR30064,Jinbubyeo,IRBB57,6,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.50; Tarehonami 0.12; Kinki9 0.08; Kinki15 0.08
+SR30064-B2-B1-B8-20-2-1-61-21,Jinbubyeo,IRBB57,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.50; Tarehonami 0.12; Kinki9 0.08; Kinki15 0.08
+SR30075,Mangeumbyeo,IRBB57,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.50; Chubu2 0.12; Chugoku45 0.12; Norin6 0.12
+SR30075-1-12-1-1-6-1-1,Mangeumbyeo,IRBB57,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.50; Chubu2 0.12; Chugoku45 0.12; Norin6 0.12
+SR30075-2-1-21-2-2-1,Mangeumbyeo,IRBB57,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.50; Chubu2 0.12; Chugoku45 0.12; Norin6 0.12
+SR31206-12,Unkwang,SR30075,9,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.25; Chugoku45 0.16; Chubu2 0.06; Norin6 0.06
+SR32209,SR30064,SR30062,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.25; Tarehonami 0.12; IR31917-45-3-2 0.12; O. austratiensis 0.12
+SR32210,SR30064,SR30061,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IRBB5 0.25; O. Minuta 0.12; IR31917-45-3-2 0.12; Tarehonami 0.12
+SR4084,BL 7,Nongbaeg,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.25; Ishikarishiroge 0.25; Fujisaka5 0.25; Milek Kuning 0.25
+SR4085,Fuji280,Cs-54,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cs-54 0.50; Fuji280 0.50
+SR6025,Milyang29,Milyang30,4,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Milyang30 0.50; 2*IR262 0.12; IR8 0.12; IR127 0.12
+SR8102-127-5-1-1-1,SR821-234-2-2G7-2,IR5533,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR5533 0.50; SR821-234-2-2G7-2 0.50
+SR821-234,,,0,1,yes,,named as a parent only,
+SR821-234-2-2G7-2,,,0,1,yes,,named as a parent only,
+SR9119,IR5533-56,Milyang29,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR5533-56 0.50; 2*IR262 0.12; IR8 0.12; IR127 0.12
+SR9373-71-3,SR9119,Suweon264,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.31; IR127 0.31; IR5533-56 0.25; 2*IR262 0.06
+SR9845,Todorokiwase,SR4085,2,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Honengwase 0.25; Shuu921 0.25; Cs-54 0.25; Fuji280 0.25
+SRI KUNING(Indonesia),,,0,1,yes,,named as a parent only,
+SRR10249-270,SR6025,SR821-234,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SR821-234 0.50; Milyang30 0.25; 2*IR262 0.06; IR8 0.06
+SRR4084-5-4-5-5,BL7,Nongbaeg,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.25; Ishikarishiroge 0.25; Fujisaka5 0.25; Milek Kuning 0.25
+SS18-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Ssangyeop,,,0,2,yes,,named as a parent only,
+Sujeong,Milyang23,,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.25; IR127 0.25; IR262 0.25; Norin13 0.12
+Surjumkhi,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Suweon152,Ssangyeop,Iljin,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Ssangyeop 0.50; Eunbangju 0.25; Gudaenaejoseonguk3 0.25
+Suweon229,Suweon268,,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon268 1.00
+Suweon231,Jinheung,2*IR262,2,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),2*IR262 0.50; Norin13 0.25; Ssangyeop 0.25
+Suweon232,,,0,1,yes,,named as a parent only,
+Suweon264,IR24,,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR8 0.50; IR127 0.50
+Suweon268,,,0,1,yes,,named as a parent only,
+Suweon295-SV3,Fuji280,BL1,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.50; Fuji280 0.50
+Suweon298,,,0,1,yes,,named as a parent only,
+Suweon299,,,0,1,yes,,named as a parent only,
+Suweon302,BL7,Nongbaeg,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin29 0.25; Ishikarishiroge 0.25; Fujisaka5 0.25; Milek Kuning 0.25
+Suweon318,,,0,1,yes,,named as a parent only,
+Suweon329,Watariku213,Dohuku34,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Dohuku34 0.50; Watariku213 0.50
+Suweon334,Manseogbyeo,Baegyangbyeo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Manseogbyeo 0.50; Baegyangbyeo 0.50
+Suweon345,Seolagbyeo,,1,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Seolagbyeo 1.00
+Suweon357,Milyang64,Iri355,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hiyokumochi 0.25; Chak48-1 0.25; Saikai128 0.12; Palgweng 0.12
+Suweon361,SR4084,Sasanishiki,4,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sasashigure 0.25; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Suweon366,Aichi37,Cheonmabyeo,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Aichi6 0.25; Gwandong98 0.25; Norin29 0.12; Ishikarishiroge 0.12
+Suweon383,Samnambyeo,,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.50; Fuji280 0.50
+Suweon384,Milyang64,Iri355,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hiyokumochi 0.25; Chak48-1 0.25; Saikai128 0.12; Palgweng 0.12
+Suweon416,,,0,1,yes,,named as a parent only,
+Suweon462,SR11878-14-4-1,Suweon345,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Seolagbyeo 0.50; Kurota 0.25; BL1 0.12; Fuji280 0.12
+Suweon472,Ilpumbyeo,Namyang7,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Cheolweon21 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Suweon534,Yeongdeog34,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Suweon544,Junam,Gillimsujip1ho,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gillimsujip1ho 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Suweon545,Ilpumbyeo,Geumreungaengmi,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Geumreungaengmi 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+Suweon547,Hwayeongbyeo,Jangwang,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Jangwang 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+SX864,,,0,3,yes,,named as a parent only,
+T65,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+T65 mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+T65wx,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+T65Wx-pat,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+T65WxS6,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+T65wxSe1S6,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tachimimochi,,,0,3,yes,,named as a parent only,
+Tadikan,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Taebaegbyeo,IR747,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 1.00
+Taeseongbyeo,SR13390-13-3-5-2,Jinbubyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SR12051 0.50; Tarehonami 0.12; Kinki9 0.08; Kinki15 0.08
+Taichung 65,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Taichung 65 crl1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Taichung 65 MORI1 heterozygous plant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Taichung Native 1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tamjinbyeo,HR1591,HR1590,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR1591 0.50; HR1590 0.50
+Tarehonami,,,0,1,yes,,named as a parent only,
+Tatsumimochi,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Teqing,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tesanai,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tesanai 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Texianzhan-13,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tid1-mutant,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+TN1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+TNAULFR831311,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Todorikiwase,,,0,1,yes,,named as a parent only,
+Todorokiwase,Shuu921,Honengwase,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Honengwase 0.50; Shuu921 0.50
+Tohoku149,Chugoku57,Tachimimochi,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku57 0.50; Tachimimochi 0.50
+Tohoku194,Kokonoemochi,Tachimimochi,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Kokonoemochi 0.50; Tachimimochi 0.50
+Tohoku43,,,0,1,yes,,named as a parent only,
+Towada,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Toyonishiki,,,0,1,yes,,named as a parent only,
+TR22183,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tsuyuake,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Tuanguzao,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Udaya,,,0,1,yes,,named as a parent only,
 Un1,Pachchaperumal,Mas,1,3,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; Mas 0.50
 Un10,Bg401_1,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 1.00
-Un11,Un10,Bg94_1,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; IR262 0.25; H501 0.12; Dee_Geo_Woo_Gen 0.12
-Un12,IR841,Bg275_6,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg275_6 0.50; IR841 0.50
-Un13,Bg94_1(R),Bg400_1,4,1,,,Sri Lankan rice pedigree (PMC7459290),Bg94_1(R) 0.50; Ob678 0.25; IR20 0.12; Murungakayan_302 0.06
+Un11,Un10,Bg94_1,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg401_1 0.50; IR262 0.25; Dee_Geo_Woo_Gen 0.12; H501 0.12
+Un12,IR841,Bg275_6,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR841 0.50; Bg275_6 0.50
+Un13,Bg94_1(R),Bg400_1,4,1,,,Sri Lankan rice pedigree (PMC7459290),Bg94_1(R) 0.50; Ob678 0.25; IR20 0.12; Mas 0.06
 Un14,IR36,,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR36 1.00
-Un15,Bw400,Ob2552,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.50; Bw259_3 0.25; Bw242_5_5 0.25
+Un15,Bw400,Ob2552,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.50; Bw242_5_5 0.25; Bw259_3 0.25
 Un16,IR555178,9_3R,1,1,,,Sri Lankan rice pedigree (PMC7459290),IR555178 0.50; 9_3R 0.50
-Un17,C104,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; C104 0.50
-Un18,Ob677,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob677 0.50; IR262 0.25; Remadja 0.25
-Un19,Bg73_797,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg73_797 0.50; Ptb33 0.50
+Un17,C104,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),C104 0.50; Mas 0.50
+Un18,Ob677,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob677 0.50; Remadja 0.25; IR262 0.25
+Un19,Bg73_797,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ptb33 0.50; Bg73_797 0.50
 Un2,Un1,H501,2,1,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Pachchaperumal 0.25; Mas 0.25
 Un20,Pachchaperumal,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 0.50; Mas 0.50
 Un21,Un20,H501,2,1,,,Sri Lankan rice pedigree (PMC7459290),H501 0.50; Pachchaperumal 0.25; Mas 0.25
-Un22,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Podiwee_A8 0.50
-Un23,Panduruwee,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Mas 0.50; Panduruwee 0.50
-Un24,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),H5 0.50; Podiwee_A8 0.50
-Un25,Bg300,,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; Bg275_6 0.25; IR841 0.25
+Un22,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; H5 0.50
+Un23,Panduruwee,Mas,1,1,,,Sri Lankan rice pedigree (PMC7459290),Panduruwee 0.50; Mas 0.50
+Un24,Podiwee_A8,H5,1,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; H5 0.50
+Un25,Bg300,,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg367_7 0.50; IR841 0.25; Bg275_6 0.25
 Un26,Bg300,Bg304,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 0.25; Bg367_7 0.25; Co_10 0.12; IR_50 0.12
-Un27,Ob2547,CR9413,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2547 0.50; CR9413 0.50
+Un27,Ob2547,CR9413,1,1,,,Sri Lankan rice pedigree (PMC7459290),CR9413 0.50; Ob2547 0.50
 Un28,IR46,Ob2552,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob2552 0.50; IR46 0.50
-Un29,Bg797,Bg300,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg797 0.50; Bg367_7 0.25; Bg275_6 0.12; IR841 0.12
-Un3,Bg96_3,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg96_3 0.50; Ptb33 0.50
+Un29,Bg797,Bg300,3,1,,,Sri Lankan rice pedigree (PMC7459290),Bg797 0.50; Bg367_7 0.25; IR841 0.12; Bg275_6 0.12
+Un3,Bg96_3,Ptb33,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ptb33 0.50; Bg96_3 0.50
 Un30,Senerang_M_17,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Senerang_M_17 1.00
 Un31,Co_10,IR_50,1,1,,,Sri Lankan rice pedigree (PMC7459290),Co_10 0.50; IR_50 0.50
 Un32,Bg731_2,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Bg731_2 1.00
-Un33,IR4432_52_6_4,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR4432_52_6_4 0.50; IR262 0.25; Remadja 0.25
+Un33,IR4432_52_6_4,Bg90_2,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR4432_52_6_4 0.50; Remadja 0.25; IR262 0.25
 Un34,Ob678,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Ob678 1.00
-Un4,IR20,H4,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR20 0.50; Murungakayan_302 0.25; Mas 0.25
+Un4,IR20,H4,2,1,,,Sri Lankan rice pedigree (PMC7459290),IR20 0.50; Mas 0.25; Murungakayan_302 0.25
 Un5,Pachchaperumal,,1,1,,,Sri Lankan rice pedigree (PMC7459290),Pachchaperumal 1.00
-Un6,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Murungakayan_302 0.25; Mas 0.25
-Un7,Bg90_2,Ob667,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob667 0.50; IR262 0.25; Remadja 0.25
-Un8,Bg90_2,Un7,3,1,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.38; Remadja 0.38; Ob667 0.25
-Un9,Bg90_2,Un8,4,1,,,Sri Lankan rice pedigree (PMC7459290),IR262 0.44; Remadja 0.44; Ob667 0.12
+Un6,H4,Podiwee_A8,2,1,,,Sri Lankan rice pedigree (PMC7459290),Podiwee_A8 0.50; Mas 0.25; Murungakayan_302 0.25
+Un7,Bg90_2,Ob667,2,1,,,Sri Lankan rice pedigree (PMC7459290),Ob667 0.50; Remadja 0.25; IR262 0.25
+Un8,Bg90_2,Un7,3,1,,,Sri Lankan rice pedigree (PMC7459290),Remadja 0.38; IR262 0.38; Ob667 0.25
+Un9,Bg90_2,Un8,4,1,,,Sri Lankan rice pedigree (PMC7459290),Remadja 0.44; IR262 0.44; Ob667 0.12
+Unbaekchal,Unkwang,,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Unbong17,Conga,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Conga 1.00
+Unbong31,Sobi,Cheolweon54,8,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
+Unbong36,HR14073,Suweon416,5,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon416 0.50; YR11423-10-3 0.25; Satominori 0.12; Kimmaze 0.06
+Unbong37,Samcheonbyeo,HR17870,9,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sangju17 0.25; Hukkei126 0.25; Unbongbyeo 0.25; Chugoku45 0.09
+Unbong42,HR16683-46-3-1,HR18129-B-16-1-4,9,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Conga 0.25; Chugoku45 0.19; Calrose 0.06; Fuji269 0.06
+Unbongbyeo,,,0,1,yes,,named as a parent only,
+unilchal,Unkwang,Sangjuchalbyeo,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hukunishiki 0.12; Shimokita 0.12; Chugoku45 0.09; YR2406-2-1-1 0.06
+Unkwang,Sobi,Cheolweon54,8,9,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.19; Norin29 0.12; Ishikarishiroge 0.12; Fujisaka5 0.12
 UnP1,,,0,1,yes,,named as a parent only,
 UnP2,,,0,1,yes,,named as a parent only,
+URK72,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+USSR5,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+V20A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Vandana,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W107,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W1944,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W1962,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W207-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W26,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+W630,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+WAB450-11-1-2-P61-HB,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+WAB450-16,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+WAB450-6,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+WAB56-104,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 Waikyaku,,,0,1,yes,,named as a parent only,
+Waiyin 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Wasetoramochi,Shimokita,,1,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shimokita 1.00
+Watariku213,,,0,1,yes,,named as a parent only,
+Way Rarem,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 WGL 14377,,,0,1,yes,,named as a parent only,
+WSS2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Wuyujing 2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Wx2296-1Sa-Sa-B,,,0,1,yes,,named as a parent only,
+WY3,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+XDX-BILs,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 XiangChangMang,,,0,1,yes,,named as a parent only,
+Xieqingzao B,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+XQZeB-2,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Y58S,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yamadanishiki,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yamayudaka,,,0,1,yes,,named as a parent only,
+Yanxian No.1,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yechan,Hopum,Iksan537,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),DV85 0.50; Chugoku45 0.22; Chak48-1 0.05; Calrose 0.03
+Yeongbo,Yeongdeog35,Saegyewha,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.22; BL1 0.15; Fuji280 0.15; Tarehonami 0.12
+Yeongdeog31,Iri412,Milyang123,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Sanghaehyanghyeola 0.25; Gyehwa8 0.25; Chugoku45 0.12; Sachikase 0.12
+Yeongdeog32,YR12733-B-B-5-1,Hwayeongbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yeungnam 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+Yeongdeog34,Hwayeongbyeo,Kinuhikari,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+Yeongdeog35,YR15664-Acp1,Sobi,8,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.44; Chak48-1 0.11; Calrose 0.06; BL1 0.05
+Yeongdeog44,Haepyeong,Koshihikari,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.12; Hokuriku101 0.12; Akihikari 0.12; Kinki9 0.12
+Yeongpung,Milyang23,IR2061,4,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR2061 0.50; IR8 0.12; IR127 0.12; IR262 0.12
+Yeongwoo,SR25848-C99-1-2-1,Yongmunbyeo,9,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.38; IR8 0.15; IR127 0.15; 2*IR262 0.10
+Yeungnam,,,0,1,yes,,named as a parent only,
 YeXiangZhan,,,0,1,yes,,named as a parent only,
+Yongjubyeo,SR9373-71-3,Pungsanbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR1545 0.25; IR8 0.22; IR127 0.22; IR5533-56 0.12
+Yongmunbyeo,Taebaegbyeo,Milyang29,4,4,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR747 0.50; 2*IR262 0.12; IR8 0.12; IR127 0.12
+Youngjin,Saenuri,,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),HR12800-AC21 0.25; Iri399 0.25; Hwanambyeo 0.25; Chugoku45 0.12
+YR019300F2,,,0,1,yes,,named as a parent only,
+YR11423-10-3,,,0,1,yes,,named as a parent only,
+YR12733-B-B-5-1,Yeungnam,,1,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Yeungnam 1.00
+YR12894,Calrose,Kinuhikari,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Calrose 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+YR13604-Acp22,Hwayeongbyeo,YR12894,6,3,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Calrose 0.25; Chugoku45 0.25; Kinki9 0.06; Kinki15 0.06
+YR13616-Acp1,Hwayeongbyeo,,5,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+YR15664-Acp1,Hwayeongbyeo,YR13616-Acp1,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.50; Chak48-1 0.12; BL1 0.06; Fuji280 0.06
+YR16465-Acp2,Suweon366,Hwayeongbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Aichi6 0.12; Gwandong98 0.12; Chak48-1 0.06
+YR16512-B-B-B,Shennong89-366,SR13904,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shennong89-366 0.50; SR13904 0.50
+YR17082-R-R-B-4-2,Milyang95,SHEN NEUG 89-366,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),SHEN NEUG 89-366 0.50; Chugoku56 0.12; Chugoku61 0.12; Sin2 0.12
+YR17260,IR70511 F2,Ilpumbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR70511 F2 0.50; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+YR17309,IR66738-118-1-2,Hwayeongbyeo,5,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738-118-1-2 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+YR17545,YR17309,YR17260,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738-118-1-2 0.25; IR70511 F2 0.25; Chugoku45 0.12; BL1 0.08
+YR18009-Acp60,YR16465-Acp2,Ilpumbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.14; Fuji280 0.14; Chugoku45 0.12; Tarehonami 0.12
+YR18114-Acp19,Hoanbyeo,YR13616-Acp1,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hoanbyeo 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+YR18241-B-B-115-1-1,IR66738-118-1-2,Gayabyeo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738-118-1-2 0.50; Gayabyeo 0.50
+YR18241-B-B-162-1-1,IR66738,Gayabyeo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738 0.50; Gayabyeo 0.50
+YR18241-B-B-210-1,IR66160-118-1-2,Gayabyeo,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gayabyeo 0.50; IR66160-118-1-2 0.50
+YR18241-B-B-47-1,IR66160-118-1-2,Gayabyeo,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Gayabyeo 0.50; IR66160-118-1-2 0.50
+YR18241-B-B-B-47-1,IR66738,Gayabyeo,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738 0.50; Gayabyeo 0.50
+YR18627,YR16512-B-B-B,YR17545,7,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Shennong89-366 0.25; SR13904 0.25; IR66738-118-1-2 0.12; IR70511 F2 0.12
+YR19105-Acp222,YR18627,Hwayeongbyeo,8,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.28; Shennong89-366 0.12; SR13904 0.12; Chak48-1 0.07
+YR20635,,,0,1,yes,,named as a parent only,
+YR20646-71-GH1,YR019300F2,Junam,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR019300F2 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+YR20649-B-B-B-GH2,Junam,Daesanbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Daesanbyeo 0.50; Chugoku45 0.25; Chak48-1 0.06; BL1 0.03
+YR21247-B-B-B-49-1,Junam,Koshihikari,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+YR21258-GH3,Milyang64,Junam,6,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chak48-1 0.31; Chugoku45 0.25; Mineyutaka 0.16; Nonglim6 0.16
+YR21279,YR20635,Nakdongbyeo,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR20635 0.50; Norin6 0.25; Mineyudaka 0.25
+YR21556,Nakdongbyeo,YR21279,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Norin6 0.38; Mineyudaka 0.38; YR20635 0.25
+YR22517-Acp79,Sangjuchalbyeo,,6,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hukunishiki 0.25; Shimokita 0.25; YR2406-2-1-1 0.12; Hokuriku 0.12
+YR22517-Acp79(ge),Hwacheongbyeo,Sangjuchalbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon298 0.25; Chak48-1 0.12; Hukunishiki 0.12; Shimokita 0.12
+YR22722-B-B-B-25-1,YR20649-B-B-B-GH2,YR20646-71-GH1,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.25; YR019300F2 0.25; Daesanbyeo 0.25; Chak48-1 0.06
+YR22791,YR18241-B-B-115-1-1,IR50,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR_50 0.50; IR66738-118-1-2 0.25; Gayabyeo 0.25
+YR22838,YR18241-B-B-B-47-1,YR18241-B-B-162-1-1,2,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR66738 0.50; Gayabyeo 0.50
+YR23517Acp79,Hwacheongbyeo,Sangjuchalbyeo,6,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Suweon298 0.25; Chak48-1 0.12; Hukunishiki 0.12; Shimokita 0.12
+YR2404,,,0,1,yes,,named as a parent only,
+YR2406-2-1-1,,,0,1,yes,,named as a parent only,
+YR24982-9-1,Ilpumbyeo,Shinkwang,6,2,,,Rice Pedigree Database (ricepedigree.plantprofile.net),IR1545 0.25; BL1 0.12; Fuji280 0.12; Tarehonami 0.12
+YR25779,YR21247-B-B-B-49-1,Sasanishiki BL4,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),76F6-88 0.25; Sasashigure 0.12; Chugoku45 0.12; Kinki9 0.09
+YR28322,Dongjin1,Hanmaeum,7,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chugoku45 0.38; HR12800-AC21 0.25; Chak48-1 0.09; BL1 0.05
+YR3299-34-2-2,,,0,1,yes,,named as a parent only,
+YR3810,Hokuriku,Cheolweon29,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hokuriku 0.50; Cheolweon29 0.50
+YR3813,Koshihikari,YR2406-2-1-1,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),YR2406-2-1-1 0.50; Kinki9 0.12; Kinki15 0.12; Yukwoo132 0.12
+YR4200,Wasetoramochi,Hukunishiki,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Hukunishiki 0.50; Shimokita 0.50
+YR4565,Samnambyeo,HR1702-65-3-4,2,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),BL1 0.25; Fuji280 0.25; Satominori 0.25; HR1308-13 0.25
+YR4811-Acp8,YR4565,Milyang64,3,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Chak48-1 0.25; BL1 0.12; Fuji280 0.12; Satominori 0.12
+YR6729,Etznan126,Boggwangbyeo,1,0,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Etznan126 0.50; Boggwangbyeo 0.50
+YR91-24-7,Palgweng,,1,1,,,Rice Pedigree Database (ricepedigree.plantprofile.net),Palgweng 1.00
+Yuefu,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Yuetai,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 YueTaiZhan,,,0,1,yes,,named as a parent only,
+Yukwoo132,,,0,1,yes,,named as a parent only,
+Yumenohatamochi,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Z9A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zaiyeqing 8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 ZaoHui3Hao/GuiHui1561,,,0,1,yes,,named as a parent only,
+Zenith,,,0,1,yes,,named as a parent only,
+ZHE733,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhenshan 97,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhenshan 97A,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhenshan 97B,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhenzhuai,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhong 156,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+Zhong158,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
+ZS,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,
 ZX788,,,0,1,yes,,named as a parent only,
+ZYQ8,,,0,0,yes,,mapping parent in QTL records; parentage not recorded,

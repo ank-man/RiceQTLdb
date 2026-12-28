@@ -1,121 +1,375 @@
 {
  "crosses": {
+  "IR64 x Azucena": {
+   "parents": [
+    {
+     "name": "IR64",
+     "node": "IR64",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 134
+  },
+  "Caiapo x Oryza glaberrima (accession IRGC No. 103544)": {
+   "parents": [
+    {
+     "name": "Caiapo",
+     "node": "Caiapo",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRGC 103544",
+     "node": "IRGC 103544",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 5
+  },
   "Nipponbare x T65": {
    "parents": [
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "T65",
-     "node": null,
-     "found": false
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "Azucena x Bala": {
+   "parents": [
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Bala",
+     "node": "Bala",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 26
+  },
+  "V20A x Oryza glaberrima (accession IRGC No. 103544)": {
+   "parents": [
+    {
+     "name": "V20A",
+     "node": "V20A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRGC 103544",
+     "node": "IRGC 103544",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
   },
   "Koshihikari x Nona Bokra": {
    "parents": [
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Nona Bokra",
      "node": "Nonabokra",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "IR24 and CO39 x IR36mutant": {
+   "parents": [
+    {
+     "name": "IR24 and CO39",
+     "node": "IR24 and CO39",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR36mutant",
+     "node": "IR36mutant",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Yuetai x Nov-93": {
+   "parents": [
+    {
+     "name": "Yuetai",
+     "node": "Yuetai",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nov-93",
+     "node": "Nov-93",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Congguang 41 x Milyang 23": {
    "parents": [
     {
      "name": "Congguang 41",
-     "node": null,
-     "found": false
+     "node": "Congguang 41",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
+  },
+  "Azucena x IR1552": {
+   "parents": [
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR1552",
+     "node": "IR1552",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
   },
   "IR36 x Genjah Wangkal (IRGC 35652)": {
    "parents": [
     {
      "name": "IR36",
      "node": "IR36",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "Genjah Wangkal (IRGC 35652)",
-     "node": null,
-     "found": false
+     "name": "Genjah Wangkal",
+     "node": "Genjah Wangkal",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 3
+  },
+  "Patnai 23 x Goai": {
+   "parents": [
+    {
+     "name": "Patnai 23",
+     "node": "Patnai 23",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Goai",
+     "node": "Goai",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Kirara397 x Norin-PL8": {
+   "parents": [
+    {
+     "name": "Kirara397",
+     "node": "Kirara397",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Norin-PL8",
+     "node": "Norin-PL8",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Nipponbare x Kasalath": {
    "parents": [
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Kasalath",
-     "node": null,
-     "found": false
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 108
+  },
+  "307T (eui/eui) x Zhenshan 97": {
+   "parents": [
+    {
+     "name": "307T",
+     "node": "307T",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Akihikari x IRAT109": {
    "parents": [
     {
      "name": "Akihikari",
      "node": "Akihikari",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IRAT109",
-     "node": null,
-     "found": false
+     "node": "IRAT109",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 13
+  },
+  "V20A x O. rufipogon accession,": {
+   "parents": [
+    {
+     "name": "V20A",
+     "node": "V20A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon accession",
+     "node": "O. rufipogon accession",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "MTC-10A x MTC-10R": {
+   "parents": [
+    {
+     "name": "MTC-10A",
+     "node": "MTC-10A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "MTC-10R",
+     "node": "MTC-10R",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "N15 x N16": {
+   "parents": [
+    {
+     "name": "N15",
+     "node": "N15",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "N16",
+     "node": "N16",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "Hwaseongbyeo x HG101": {
    "parents": [
     {
      "name": "Hwaseongbyeo",
      "node": "Hwaseongbyeo",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "HG101",
-     "node": null,
-     "found": false
+     "node": "HG101",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "Y58S x Q611": {
+   "parents": [
+    {
+     "name": "Y58S",
+     "node": "Y58S",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Q611",
+     "node": "Q611",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Asominori x IR24": {
    "parents": [
     {
      "name": "Asominori",
      "node": "Asominori",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 34
@@ -125,12 +379,14 @@
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Kasalath",
-     "node": null,
-     "found": false
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 12
@@ -140,12 +396,99 @@
     {
      "name": "IR36",
      "node": "IR36",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Dular",
-     "node": null,
-     "found": false
+     "node": "Dular",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "PA64Sm x Nov-93": {
+   "parents": [
+    {
+     "name": "PA64Sm",
+     "node": "PA64Sm",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nov-93",
+     "node": "Nov-93",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Danghang-Shali x Hokkai 188": {
+   "parents": [
+    {
+     "name": "Danghang-Shali",
+     "node": "Danghang-Shali",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Hokkai 188",
+     "node": "Hokkai 188",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Lemont x Teqing": {
+   "parents": [
+    {
+     "name": "Lemont",
+     "node": "Lemont",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Teqing",
+     "node": "Teqing",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 39
+  },
+  "Luhui-17 x PS mutant": {
+   "parents": [
+    {
+     "name": "Luhui-17",
+     "node": "Luhui-17",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "PS mutant",
+     "node": "PS mutant",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "2480B x ext-MlB": {
+   "parents": [
+    {
+     "name": "2480B",
+     "node": "2480B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ext-MlB",
+     "node": "ext-MlB",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -155,12 +498,82 @@
     {
      "name": "Jinbubyeo",
      "node": "Jinbubyeo",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "IR65482-7-216-1-2",
-     "node": null,
-     "found": false
+     "node": "IR65482-7-216-1-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Otomemochi x Yumenohatamochi": {
+   "parents": [
+    {
+     "name": "Otomemochi",
+     "node": "Otomemochi",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Yumenohatamochi",
+     "node": "Yumenohatamochi",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 33
+  },
+  "Taichung 65 x Oryza rufipogon Griff. (W1962)": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Oryza rufipogon Griff.",
+     "node": "Oryza rufipogon Griff.",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Digu x Lijiangxintuanheigu": {
+   "parents": [
+    {
+     "name": "Digu",
+     "node": "Digu",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Lijiangxintuanheigu",
+     "node": "Lijiangxintuanheigu",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "AS20-1 x Lijiangxintuanheigu": {
+   "parents": [
+    {
+     "name": "AS20-1",
+     "node": "AS20-1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Lijiangxintuanheigu",
+     "node": "Lijiangxintuanheigu",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -170,57 +583,269 @@
     {
      "name": "IR36",
      "node": "IR36",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Nekken2",
-     "node": null,
-     "found": false
+     "node": "Nekken2",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 8
+  },
+  "Zhenshan 97B x Milyang 46": {
+   "parents": [
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Milyang 46",
+     "node": "Milyang 46",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 39
+  },
+  "Zhenshan 97 x H94": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "H94",
+     "node": "H94",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "EM93-1 x Plant#14(CO39xSS18-2_F2)": {
+   "parents": [
+    {
+     "name": "EM93-1",
+     "node": "EM93-1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Plant#14",
+     "node": "Plant#14",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Kinmaze x DV85": {
    "parents": [
     {
      "name": "Kinmaze",
-     "node": null,
-     "found": false
+     "node": "Kinmaze",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "DV85",
      "node": "DV85",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 10
+  },
+  "Hwayeong x Nagdong": {
+   "parents": [
+    {
+     "name": "Hwayeong",
+     "node": "Hwayeong",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nagdong",
+     "node": "Nagdong",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IRAT109 x Yuefu": {
+   "parents": [
+    {
+     "name": "IRAT109",
+     "node": "IRAT109",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Yuefu",
+     "node": "Yuefu",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 10
+  },
+  "Zhenshan 97 x Minghui 63": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui 63",
+     "node": "Minghui 63",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 91
+  },
+  "IR 58025A x O. rufipogon (IC 22015)": {
+   "parents": [
+    {
+     "name": "IR 58025A",
+     "node": "IR 58025A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 12
+  },
+  "Taichung 65 x ARC10313": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ARC10313",
+     "node": "ARC10313",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Zhenshan 97 x IRAT109": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRAT109",
+     "node": "IRAT109",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 16
+  },
+  "IR74 x Jalmagna": {
+   "parents": [
+    {
+     "name": "IR74",
+     "node": "IR74",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jalmagna",
+     "node": "Jalmagna",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "ZS(f5-Du/f5-ZS) x Balilla": {
+   "parents": [
+    {
+     "name": "ZS",
+     "node": "ZS",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "IR72 x IR69093-41-3-2": {
    "parents": [
     {
      "name": "IR72",
      "node": "IR72",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR69093-41-3-2",
-     "node": null,
-     "found": false
+     "node": "IR69093-41-3-2",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 11
+  },
+  "Rexmont x PI312777": {
+   "parents": [
+    {
+     "name": "Rexmont",
+     "node": "Rexmont",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "PI312777",
+     "node": "PI312777",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Koshihikari x Kahei": {
    "parents": [
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Kahei",
-     "node": null,
-     "found": false
+     "node": "Kahei",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -230,72 +855,439 @@
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Akihikari",
      "node": "Akihikari",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
+  },
+  "Reiho x Yamadanishiki": {
+   "parents": [
+    {
+     "name": "Reiho",
+     "node": "Reiho",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Yamadanishiki",
+     "node": "Yamadanishiki",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 12
   },
   "Norin 29 x Sensho": {
    "parents": [
     {
      "name": "Norin 29",
      "node": "Norin29",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Sensho",
-     "node": null,
-     "found": false
+     "node": "Sensho",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "Dianyu 1A x WAB450-11-1-2-P61-HB": {
+   "parents": [
+    {
+     "name": "Dianyu 1A",
+     "node": "Dianyu 1A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "WAB450-11-1-2-P61-HB",
+     "node": "WAB450-11-1-2-P61-HB",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 crl1 x Kasalath": {
+   "parents": [
+    {
+     "name": "Taichung 65 crl1",
+     "node": "Taichung 65 crl1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Fukei 71(d50) x Kasalath": {
+   "parents": [
+    {
+     "name": "Fukei 71",
+     "node": "Fukei 71",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 x Oryza glumaepatula (IRGC 105668)introgression line": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRGC 105668",
+     "node": "IRGC 105668",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "EM856(Taichung 65 glup3 mutant) x Kasalath": {
+   "parents": [
+    {
+     "name": "EM856",
+     "node": "EM856",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 x O. rufipogon Griff. (Acc.IRGC105715)introgression line": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon Griff.",
+     "node": "O. rufipogon Griff.",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 x O. glaberrima (ACC IRGC104038)": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. glaberrima",
+     "node": "O.glaberrima",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 5
+  },
+  "Taichung 65 x O. meridionalis introgression line": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. meridionalis introgression",
+     "node": "O. meridionalis introgression",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "IR20965-26-1-2 x T65": {
+   "parents": [
+    {
+     "name": "IR20965-26-1-2",
+     "node": "IR20965-26-1-2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "PR106 x IRBB8": {
+   "parents": [
+    {
+     "name": "PR106",
+     "node": "PR106",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRBB8",
+     "node": "IRBB8",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 x O. meridionalis (Acc. W1625)introgression line": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. meridionalis",
+     "node": "O. meridionalis",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
+  },
+  "Taichung 65 x O. glumaepatula (IRGC Acc.No. 105668)introgression line": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. glumaepatula",
+     "node": "O. glumaepatula",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "O.sativa(BS125) x O.longistaminata(WLO2)": {
+   "parents": [
+    {
+     "name": "O.sativa",
+     "node": "O.sativa",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O.longistaminata",
+     "node": "O.longistaminata",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Abhaya x Shyamala": {
+   "parents": [
+    {
+     "name": "Abhaya",
+     "node": "Abhaya",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Shyamala",
+     "node": "Shyamala",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IR4630- x IR15324-": {
+   "parents": [
+    {
+     "name": "IR4630-",
+     "node": "IR4630-",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR15324-",
+     "node": "IR15324-",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
   },
   "IR24 x IRBB4": {
    "parents": [
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "IRBB4",
      "node": "IRBB4",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "Hokkai241 x Silewah": {
+   "parents": [
+    {
+     "name": "Hokkai241",
+     "node": "Hokkai241",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Silewah",
+     "node": "Silewah",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Fl1087 x Dao Ren Qiao": {
+   "parents": [
+    {
+     "name": "Fl1087",
+     "node": "Fl1087",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Dao Ren Qiao",
+     "node": "Dao Ren Qiao",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "Milyang 23 x Gihobyeo": {
    "parents": [
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Gihobyeo",
-     "node": null,
-     "found": false
+     "node": "Gihobyeo",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 9
+  },
+  "CT9993-5-10-1-M x IR62266-42-6-2": {
+   "parents": [
+    {
+     "name": "CT9993-5-10-1-M",
+     "node": "CT9993-5-10-1-M",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR62266-42-6-2",
+     "node": "IR62266-42-6-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 18
+  },
+  "Bala x Azucena": {
+   "parents": [
+    {
+     "name": "Bala",
+     "node": "Bala",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 55
+  },
+  "CT9993-5-10-1-M x KDML105": {
+   "parents": [
+    {
+     "name": "CT9993-5-10-1-M",
+     "node": "CT9993-5-10-1-M",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "KDML105",
+     "node": "KDML105",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 8
   },
   "Basmati 370 x ASD16": {
    "parents": [
     {
      "name": "Basmati 370",
      "node": "Basmati370",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "ASD16",
-     "node": null,
-     "found": false
+     "node": "ASD16",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -304,43 +1296,593 @@
    "parents": [
     {
      "name": "Palawan",
-     "node": null,
-     "found": false
+     "node": "Palawan",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR42",
      "node": "IR42",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 10
+  },
+  "Domsephid x Gerdeh": {
+   "parents": [
+    {
+     "name": "Domsephid",
+     "node": "Domsephid",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Gerdeh",
+     "node": "Gerdeh",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "Gui630 x 2428": {
+   "parents": [
+    {
+     "name": "Gui630",
+     "node": "Gui630",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "2428",
+     "node": "2428",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "IAC165 x Co39": {
+   "parents": [
+    {
+     "name": "IAC165",
+     "node": "IAC165",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Co39",
+     "node": "Co39",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 25
+  },
+  "Zhenshan 97A x Minghui": {
+   "parents": [
+    {
+     "name": "Zhenshan 97A",
+     "node": "Zhenshan 97A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui",
+     "node": "Minghui",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "ZYQ8 x Jingxi 17": {
+   "parents": [
+    {
+     "name": "ZYQ8",
+     "node": "ZYQ8",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jingxi 17",
+     "node": "Jingxi 17",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 11
+  },
+  "T65wx x T65Wx-pat": {
+   "parents": [
+    {
+     "name": "T65wx",
+     "node": "T65wx",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "T65Wx-pat",
+     "node": "T65Wx-pat",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 12
+  },
+  "T65 x Bhadua": {
+   "parents": [
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Bhadua",
+     "node": "Bhadua",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "W1962 (Oryza rufipogon) x T65": {
+   "parents": [
+    {
+     "name": "W1962",
+     "node": "W1962",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "T65 x Podiwi A8": {
+   "parents": [
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Podiwi A8",
+     "node": "Podiwi A8",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "WAB450-6 x WAB56-104": {
+   "parents": [
+    {
+     "name": "WAB450-6",
+     "node": "WAB450-6",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "WAB56-104",
+     "node": "WAB56-104",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Ketan Nangka x Bai Mi Fen": {
+   "parents": [
+    {
+     "name": "Ketan Nangka",
+     "node": "Ketan Nangka",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Bai Mi Fen",
+     "node": "Bai Mi Fen",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "N22 x Nanjing 35": {
+   "parents": [
+    {
+     "name": "N22",
+     "node": "N22",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nanjing 35",
+     "node": "Nanjing 35",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Tid1-mutant x Kasalath": {
+   "parents": [
+    {
+     "name": "Tid1-mutant",
+     "node": "Tid1-mutant",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Tuanguzao x Ketan Nangka": {
+   "parents": [
+    {
+     "name": "Tuanguzao",
+     "node": "Tuanguzao",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Ketan Nangka",
+     "node": "Ketan Nangka",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "W207-2 x Nipponbare": {
    "parents": [
     {
      "name": "W207-2",
-     "node": null,
-     "found": false
+     "node": "W207-2",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "IRGC103977 (O. glaberrima) x Dianjingyou 1 (O. sativa)": {
+   "parents": [
+    {
+     "name": "IRGC103977",
+     "node": "IRGC103977",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Dianjingyou 1",
+     "node": "Dianjingyou 1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "T65 mutant x Kasalath": {
+   "parents": [
+    {
+     "name": "T65 mutant",
+     "node": "T65 mutant",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "T65 x Bangladesh (N01)": {
+   "parents": [
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Bangladesh",
+     "node": "Bangladesh",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Yanxian No.1 x Lijiangxintuanheigu": {
+   "parents": [
+    {
+     "name": "Yanxian No.1",
+     "node": "Yanxian No.1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Lijiangxintuanheigu",
+     "node": "Lijiangxintuanheigu",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Zaiyeqing 8 x Jingxi 17": {
+   "parents": [
+    {
+     "name": "Zaiyeqing 8",
+     "node": "Zaiyeqing 8",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jingxi 17",
+     "node": "Jingxi 17",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
+  },
+  "IR64 x O. rufipogon (Acc 106424)": {
+   "parents": [
+    {
+     "name": "IR64",
+     "node": "IR64",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "IR62266-42-6-2 x IR60080-46A": {
+   "parents": [
+    {
+     "name": "IR62266-42-6-2",
+     "node": "IR62266-42-6-2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR60080-46A",
+     "node": "IR60080-46A",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "IR64 x O. rufipogon (IRGC 105491)": {
+   "parents": [
+    {
+     "name": "IR64",
+     "node": "IR64",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 18
   },
   "IRBB4 x IR24": {
    "parents": [
     {
      "name": "IRBB4",
      "node": "IRBB4",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 1
+  },
+  "Jefferson x O. rufipogon (IRGC 105491)": {
+   "parents": [
+    {
+     "name": "Jefferson",
+     "node": "Jefferson",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "IR49830 x CT6241": {
+   "parents": [
+    {
+     "name": "IR49830",
+     "node": "IR49830",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CT6241",
+     "node": "CT6241",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "FR13A x CT6241": {
+   "parents": [
+    {
+     "name": "FR13A",
+     "node": "FR13A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CT6241",
+     "node": "CT6241",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Jao Hom Nin x Khaow Dawk Mali 105": {
+   "parents": [
+    {
+     "name": "Jao Hom Nin",
+     "node": "Jao Hom Nin",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Khaow Dawk Mali 105",
+     "node": "Khaow Dawk Mali 105",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Zhong 156 x Gumei 2": {
+   "parents": [
+    {
+     "name": "Zhong 156",
+     "node": "Zhong 156",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Gumei 2",
+     "node": "Gumei 2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 12
+  },
+  "Balilla x NTH": {
+   "parents": [
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "NTH",
+     "node": "NTH",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
+  },
+  "IR1552 x Azucena": {
+   "parents": [
+    {
+     "name": "IR1552",
+     "node": "IR1552",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 17
+  },
+  "SHZ-2 x Texianzhan-13": {
+   "parents": [
+    {
+     "name": "SHZ-2",
+     "node": "SHZ-2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Texianzhan-13",
+     "node": "Texianzhan-13",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "sd1NIL x Shiokari": {
+   "parents": [
+    {
+     "name": "sd1NIL",
+     "node": "sd1NIL",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Shiokari",
+     "node": "Shiokari",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Dinalaga x SR-5": {
+   "parents": [
+    {
+     "name": "Dinalaga",
+     "node": "Dinalaga",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "SR-5",
+     "node": "SR-5",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -349,13 +1891,15 @@
    "parents": [
     {
      "name": "Norin-PL2",
-     "node": null,
-     "found": false
+     "node": "Norin-PL2",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Kinuhikari",
      "node": "Kinuhikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
@@ -364,13 +1908,134 @@
    "parents": [
     {
      "name": "Congguang 4lA",
-     "node": null,
-     "found": false
+     "node": "Congguang 4lA",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 1
+  },
+  "Moroberekan x C039": {
+   "parents": [
+    {
+     "name": "Moroberekan",
+     "node": "Moroberekan",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "C039",
+     "node": "C039",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 10
+  },
+  "XQZeB-2 x AJNT": {
+   "parents": [
+    {
+     "name": "XQZeB-2",
+     "node": "XQZeB-2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "AJNT",
+     "node": "AJNT",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "d11 x SL14 (Substitution line of Nipponbare/Kasalath)": {
+   "parents": [
+    {
+     "name": "d11",
+     "node": "d11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "SL14",
+     "node": "SL14",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "T65WxS6 (W593A) x T65wxSe1S6 (W593C)": {
+   "parents": [
+    {
+     "name": "T65WxS6",
+     "node": "T65WxS6",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "T65wxSe1S6",
+     "node": "T65wxSe1S6",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IRGC Acc. No. 105668 x Taichung 65": {
+   "parents": [
+    {
+     "name": "IRGC Acc. No. 105668",
+     "node": "IRGC Acc. No. 105668",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Sho2 heterozygote (SHO2 / sho2) x Kasalath": {
+   "parents": [
+    {
+     "name": "Sho2 heterozygote",
+     "node": "Sho2 heterozygote",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 MORI1 heterozygous plant x Kasalath": {
+   "parents": [
+    {
+     "name": "Taichung 65 MORI1 heterozygous plant",
+     "node": "Taichung 65 MORI1 heterozygous plant",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -380,42 +2045,326 @@
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Asominori",
      "node": "Asominori",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 6
+  },
+  "Oryza glumaepatula (IRGC 105668)introgression line x Taichung 65": {
+   "parents": [
+    {
+     "name": "IRGC 105668",
+     "node": "IRGC 105668",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Minghui 63 x 32001S": {
+   "parents": [
+    {
+     "name": "Minghui 63",
+     "node": "Minghui 63",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "32001S",
+     "node": "32001S",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Balilla x Nantehao": {
+   "parents": [
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nantehao",
+     "node": "Nantehao",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "O. glumaepatula RS-16 x O. sativa BG90-2": {
+   "parents": [
+    {
+     "name": "O. glumaepatula RS-16",
+     "node": "O. glumaepatula RS-16",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. sativa BG90-2",
+     "node": "O. sativa BG90-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Zhenshan 97B x Minghui 63": {
+   "parents": [
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui 63",
+     "node": "Minghui 63",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IR58821 x IR52561": {
+   "parents": [
+    {
+     "name": "IR58821",
+     "node": "IR58821",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR52561",
+     "node": "IR52561",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
+  },
+  "CT9993 x IR62266": {
+   "parents": [
+    {
+     "name": "CT9993",
+     "node": "CT9993",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR62266",
+     "node": "IR62266",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 11
+  },
+  "RP2333 x Shyamala": {
+   "parents": [
+    {
+     "name": "RP2333",
+     "node": "RP2333",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Shyamala",
+     "node": "Shyamala",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Taichung 65 x Bhadua": {
+   "parents": [
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Bhadua",
+     "node": "Bhadua",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Xieqingzao B x B/Miyang 46": {
+   "parents": [
+    {
+     "name": "Xieqingzao B",
+     "node": "Xieqingzao B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "B",
+     "node": "B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Miyang 46",
+     "node": "Miyang 46",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "B14 x Taichung Native 1": {
+   "parents": [
+    {
+     "name": "B14",
+     "node": "B14",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Taichung Native 1",
+     "node": "Taichung Native 1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "KDML105 x CT9993-5-10-1-M": {
+   "parents": [
+    {
+     "name": "KDML105",
+     "node": "KDML105",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CT9993-5-10-1-M",
+     "node": "CT9993-5-10-1-M",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
+  },
+  "\u2018Kaybonnet\u2019 lpa1 mutant x ZHE733": {
+   "parents": [
+    {
+     "name": "Kaybonnet\u2019 lpa1 mutant",
+     "node": "Kaybonnet\u2019 lpa1 mutant",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "ZHE733",
+     "node": "ZHE733",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Azucena x IR64": {
+   "parents": [
+    {
+     "name": "Azucena",
+     "node": "Azucena",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR64",
+     "node": "IR64",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
   },
   "Norin 1 x Tadikan": {
    "parents": [
     {
      "name": "Norin 1",
      "node": "Norin1",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Tadikan",
-     "node": null,
-     "found": false
+     "node": "Tadikan",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "IR40931-26 x PI543851": {
+   "parents": [
+    {
+     "name": "IR40931-26",
+     "node": "IR40931-26",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "PI543851",
+     "node": "PI543851",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Nanjing11 x Duiai": {
+   "parents": [
+    {
+     "name": "Nanjing11",
+     "node": "Nanjing11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Duiai",
+     "node": "Duiai",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "IR20 x 63-83": {
    "parents": [
     {
      "name": "IR20",
      "node": "IR20",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "63-83",
-     "node": null,
-     "found": false
+     "node": "63-83",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -424,28 +2373,163 @@
    "parents": [
     {
      "name": "M-202",
-     "node": null,
-     "found": false
+     "node": "M-202",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR50",
      "node": "IR_50",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
   },
-  "Milyang 23 x Milyang 23": {
+  "Co1.No.15 x W26": {
    "parents": [
     {
-     "name": "Milyang 23",
-     "node": "Milyang23",
-     "found": true
+     "name": "Co1.No.15",
+     "node": "Co1.No.15",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "Milyang 23",
-     "node": "Milyang23",
-     "found": true
+     "name": "W26",
+     "node": "W26",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "W26 x Siborunauli 1": {
+   "parents": [
+    {
+     "name": "W26",
+     "node": "W26",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Siborunauli 1",
+     "node": "Siborunauli 1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IR65598-112-2 x IRBB13": {
+   "parents": [
+    {
+     "name": "IR65598-112-2",
+     "node": "IR65598-112-2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRBB13",
+     "node": "IRBB13",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "O. rufipogon(W1944) x Pei-Khu": {
+   "parents": [
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Pei-Khu",
+     "node": "Pei-Khu",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "O. glumaepatula x Taichung 65": {
+   "parents": [
+    {
+     "name": "O. glumaepatula",
+     "node": "O. glumaepatula",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Taichung 65",
+     "node": "Taichung 65",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Zhong158 x Gumei 2": {
+   "parents": [
+    {
+     "name": "Zhong158",
+     "node": "Zhong158",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Gumei 2",
+     "node": "Gumei 2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "02428/Nanjing15 x Balilla": {
+   "parents": [
+    {
+     "name": "02428",
+     "node": "02428",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nanjing15",
+     "node": "Nanjing15",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "02428/Nanjing12 x Balilla": {
+   "parents": [
+    {
+     "name": "02428",
+     "node": "02428",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Nanjing12",
+     "node": "Nanjing12",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -455,32 +2539,71 @@
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Akihikari",
      "node": "Akihikari",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
+  },
+  "Teqing x Lemont": {
+   "parents": [
+    {
+     "name": "Teqing",
+     "node": "Teqing",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Lemont",
+     "node": "Lemont",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 5
+  },
+  "d11 x SL14(KasalathSLchr4)": {
+   "parents": [
+    {
+     "name": "d11",
+     "node": "d11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "SL14",
+     "node": "SL14",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "IR50/Tatsumimochi x Miyukimochi": {
    "parents": [
     {
      "name": "IR50",
      "node": "IR_50",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Tatsumimochi",
-     "node": null,
-     "found": false
+     "node": "Tatsumimochi",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Miyukimochi",
-     "node": null,
-     "found": false
+     "node": "Miyukimochi",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -490,12 +2613,14 @@
     {
      "name": "Asominori",
      "node": "Asominori",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "IR29",
      "node": "IR29",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -505,12 +2630,65 @@
     {
      "name": "Asominori",
      "node": "Asominori",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "IR31",
-     "node": null,
-     "found": false
+     "node": "IR31",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "CPSLO17 x W207-2": {
+   "parents": [
+    {
+     "name": "CPSLO17",
+     "node": "CPSLO17",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "W207-2",
+     "node": "W207-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Zhenshan 97B x IRAT109": {
+   "parents": [
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRAT109",
+     "node": "IRAT109",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
+  },
+  "Hayamasari x Italica Livorno": {
+   "parents": [
+    {
+     "name": "Hayamasari",
+     "node": "Hayamasari",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Italica Livorno",
+     "node": "Italica Livorno",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -519,13 +2697,15 @@
    "parents": [
     {
      "name": "Norin 12",
-     "node": null,
-     "found": false
+     "node": "Norin 12",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
@@ -535,42 +2715,167 @@
     {
      "name": "Moritawase",
      "node": "Moritawase",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 3
   },
-  "Nipponbare x NIL (Hd4)": {
+  "Labelle x Black Gora": {
    "parents": [
     {
-     "name": "Nipponbare",
-     "node": "Nipponbare",
-     "found": true
+     "name": "Labelle",
+     "node": "Labelle",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "NIL (Hd4)",
-     "node": null,
-     "found": false
+     "name": "Black Gora",
+     "node": "Black Gora",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 30
+  },
+  "Co39 x C101A51": {
+   "parents": [
+    {
+     "name": "Co39",
+     "node": "Co39",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "C101A51",
+     "node": "C101A51",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
   },
-  "Nipponbare x NIL (Hd5)": {
+  "Co39 x C101PKT": {
    "parents": [
     {
-     "name": "Nipponbare",
-     "node": "Nipponbare",
-     "found": true
+     "name": "Co39",
+     "node": "Co39",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "NIL (Hd5)",
-     "node": null,
-     "found": false
+     "name": "C101PKT",
+     "node": "C101PKT",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IR40931-26-3-3-5 x PI543851": {
+   "parents": [
+    {
+     "name": "IR40931-26-3-3-5",
+     "node": "IR40931-26-3-3-5",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "PI543851",
+     "node": "PI543851",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Waiyin 2 x CB": {
+   "parents": [
+    {
+     "name": "Waiyin 2",
+     "node": "Waiyin 2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CB",
+     "node": "CB",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "Tesanai 2 x CB": {
+   "parents": [
+    {
+     "name": "Tesanai 2",
+     "node": "Tesanai 2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CB",
+     "node": "CB",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 13
+  },
+  "Surjumkhi x Dao Ren Qiao": {
+   "parents": [
+    {
+     "name": "Surjumkhi",
+     "node": "Surjumkhi",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Dao Ren Qiao",
+     "node": "Dao Ren Qiao",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Tesanai x CB": {
+   "parents": [
+    {
+     "name": "Tesanai",
+     "node": "Tesanai",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CB",
+     "node": "CB",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 11
+  },
+  "Indica cultivar x O. rufipogon": {
+   "parents": [
+    {
+     "name": "Indica cultivar",
+     "node": "Indica cultivar",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -580,12 +2885,14 @@
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Hapcheonaengmi 3",
-     "node": null,
-     "found": false
+     "node": "Hapcheonaengmi 3",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -595,27 +2902,213 @@
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "URK72",
-     "node": null,
-     "found": false
+     "node": "URK72",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "Hinohikari x WSS2": {
+   "parents": [
+    {
+     "name": "Hinohikari",
+     "node": "Hinohikari",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "WSS2",
+     "node": "WSS2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Kunmingxiaobaigu x Towada": {
+   "parents": [
+    {
+     "name": "Kunmingxiaobaigu",
+     "node": "Kunmingxiaobaigu",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Towada",
+     "node": "Towada",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Habiganj Aman VIII x Patnai 23": {
+   "parents": [
+    {
+     "name": "Habiganj Aman VIII",
+     "node": "Habiganj Aman VIII",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Patnai 23",
+     "node": "Patnai 23",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Rathu Heenati x 2428": {
+   "parents": [
+    {
+     "name": "Rathu Heenati",
+     "node": "Rathu Heenati",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "2428",
+     "node": "2428",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "H125 x Kasalath": {
+   "parents": [
+    {
+     "name": "H125",
+     "node": "H125",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "Koshihikari x Habataki": {
    "parents": [
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Habataki",
-     "node": null,
-     "found": false
+     "node": "Habataki",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Hokkai-PL9 x Hokkai287": {
+   "parents": [
+    {
+     "name": "Hokkai-PL9",
+     "node": "Hokkai-PL9",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Hokkai287",
+     "node": "Hokkai287",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Tsuyuake x AS20-1, M142, Kasalath\"": {
+   "parents": [
+    {
+     "name": "Tsuyuake",
+     "node": "Tsuyuake",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "AS20-1",
+     "node": "AS20-1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "M142",
+     "node": "M142",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Zhenshan 97B x AAV002863": {
+   "parents": [
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "AAV002863",
+     "node": "AAV002863",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Col.5 T x 2428": {
+   "parents": [
+    {
+     "name": "Col.5 T",
+     "node": "Col.5 T",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "2428",
+     "node": "2428",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "WY3 x Fengaizhan-1": {
+   "parents": [
+    {
+     "name": "WY3",
+     "node": "WY3",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Fengaizhan-1",
+     "node": "Fengaizhan-1",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -625,57 +3118,224 @@
     {
      "name": "Dasanbyeo",
      "node": "Dasanbyeo",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "TR22183",
-     "node": null,
-     "found": false
+     "node": "TR22183",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "Chongqing 2 x Zhenshan 97B": {
+   "parents": [
+    {
+     "name": "Chongqing 2",
+     "node": "Chongqing 2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Y58S x Guanghui122": {
+   "parents": [
+    {
+     "name": "Y58S",
+     "node": "Y58S",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Guanghui122",
+     "node": "Guanghui122",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "IRBB3 x IR24": {
    "parents": [
     {
      "name": "IRBB3",
-     "node": null,
-     "found": false
+     "node": "IRBB3",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
   },
+  "Zhenzhuai x IRBB2": {
+   "parents": [
+    {
+     "name": "Zhenzhuai",
+     "node": "Zhenzhuai",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRBB2",
+     "node": "IRBB2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "A58 x W107 (o. rufipogon)": {
+   "parents": [
+    {
+     "name": "A58",
+     "node": "A58",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "W107",
+     "node": "W107",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "A58 x W630 (o. rufipogon)": {
+   "parents": [
+    {
+     "name": "A58",
+     "node": "A58",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "W630",
+     "node": "W630",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "EM93-1 x SS18-2": {
+   "parents": [
+    {
+     "name": "EM93-1",
+     "node": "EM93-1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "SS18-2",
+     "node": "SS18-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Zhenshan 97 x Wuyujing 2": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Wuyujing 2",
+     "node": "Wuyujing 2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 11
+  },
   "MS-Koshihikari,FR-Koshihikari\" x Koshihikari": {
    "parents": [
     {
-     "name": "MS-Koshihikari,FR-Koshihikari\"",
-     "node": null,
-     "found": false
+     "name": "MS-Koshihikari",
+     "node": "MS-Koshihikari",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "FR-Koshihikari",
+     "node": "FR-Koshihikari",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
+  },
+  "Puang Rai 2 x IR26760-27-1-3-2-1": {
+   "parents": [
+    {
+     "name": "Puang Rai 2",
+     "node": "Puang Rai 2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR26760-27-1-3-2-1",
+     "node": "IR26760-27-1-3-2-1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "IRBB- 5 x IR24": {
    "parents": [
     {
      "name": "IRBB- 5",
      "node": "IRBB5",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 1
+  },
+  "Yuefu x IRAT109": {
+   "parents": [
+    {
+     "name": "Yuefu",
+     "node": "Yuefu",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IRAT109",
+     "node": "IRAT109",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -685,67 +3345,252 @@
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "Jileng 1",
-     "node": null,
-     "found": false
+     "node": "Jileng 1",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "Milyang 27 x Jileng 1": {
+   "parents": [
+    {
+     "name": "Milyang 27",
+     "node": "Milyang 27",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jileng 1",
+     "node": "Jileng 1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "USSR5 x N22": {
+   "parents": [
+    {
+     "name": "USSR5",
+     "node": "USSR5",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "N22",
+     "node": "N22",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Milyang 25 x Jileng 1": {
+   "parents": [
+    {
+     "name": "Milyang 25",
+     "node": "Milyang 25",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Jileng 1",
+     "node": "Jileng 1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Way Rarem x Vandana": {
+   "parents": [
+    {
+     "name": "Way Rarem",
+     "node": "Way Rarem",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Vandana",
+     "node": "Vandana",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 8
+  },
+  "Hana-echizen x Niigatawase": {
+   "parents": [
+    {
+     "name": "Hana-echizen",
+     "node": "Hana-echizen",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Niigatawase",
+     "node": "Niigatawase",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
+  },
+  "Nanjing11 x Balilla": {
+   "parents": [
+    {
+     "name": "Nanjing11",
+     "node": "Nanjing11",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Balilla",
+     "node": "Balilla",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "Nona Bokra x Koshihikari": {
    "parents": [
     {
      "name": "Nona Bokra",
      "node": "Nonabokra",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 2
+  },
+  "Rathu Heenati x KDML105": {
+   "parents": [
+    {
+     "name": "Rathu Heenati",
+     "node": "Rathu Heenati",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "KDML105",
+     "node": "KDML105",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
   },
   "98SQ1496 x Koshihikari": {
    "parents": [
     {
      "name": "98SQ1496",
-     "node": null,
-     "found": false
+     "node": "98SQ1496",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 3
   },
+  "Zhenshan 97 x Delong 208": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Delong 208",
+     "node": "Delong 208",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "IR58025A x IR34686R": {
+   "parents": [
+    {
+     "name": "IR58025A",
+     "node": "IR 58025A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR34686R",
+     "node": "IR34686R",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "IR75596A x IR68077-82-22-2-3R": {
+   "parents": [
+    {
+     "name": "IR75596A",
+     "node": "IR75596A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR68077-82-22-2-3R",
+     "node": "IR68077-82-22-2-3R",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "IR75601A x IR68444R": {
+   "parents": [
+    {
+     "name": "IR75601A",
+     "node": "IR75601A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR68444R",
+     "node": "IR68444R",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
   "SL-407 (Sasanishiki/Habataki//Sasanishiki) x Sasanishiki": {
    "parents": [
     {
-     "name": "SL-407 (Sasanishiki",
-     "node": null,
-     "found": false
-    },
-    {
-     "name": "Habataki",
-     "node": null,
-     "found": false
-    },
-    {
-     "name": "Sasanishiki)",
-     "node": "Sasanishiki",
-     "found": true
+     "name": "SL-407",
+     "node": "SL-407",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Sasanishiki",
      "node": "Sasanishiki",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
@@ -753,39 +3598,169 @@
   "SL-407 (Sasanishiki/Habataki//Sasanishiki) x Habataki": {
    "parents": [
     {
-     "name": "SL-407 (Sasanishiki",
-     "node": null,
-     "found": false
+     "name": "SL-407",
+     "node": "SL-407",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Habataki",
-     "node": null,
-     "found": false
-    },
-    {
-     "name": "Sasanishiki)",
-     "node": "Sasanishiki",
-     "found": true
-    },
-    {
-     "name": "Habataki",
-     "node": null,
-     "found": false
+     "node": "Habataki",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "Pusa 1121 x Pusa 1342": {
+   "parents": [
+    {
+     "name": "Pusa 1121",
+     "node": "Pusa 1121",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Pusa 1342",
+     "node": "Pusa 1342",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "Wuyujing 2 x Zhenshan 97B": {
+   "parents": [
+    {
+     "name": "Wuyujing 2",
+     "node": "Wuyujing 2",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 6
+  },
+  "IR58821-23-B-1-2-1 x IR52561-UBN-1-1-2": {
+   "parents": [
+    {
+     "name": "IR58821-23-B-1-2-1",
+     "node": "IR58821-23-B-1-2-1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR52561-UBN-1-1-2",
+     "node": "IR52561-UBN-1-1-2",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 10
+  },
+  "Kyeema (Pelde//Della/ Kulu) x Gulfmont (Lebonnet//CI9881/PI 331581)": {
+   "parents": [
+    {
+     "name": "Kyeema",
+     "node": "Kyeema",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Gulfmont",
+     "node": "Gulfmont",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Pei-Khu x W1944(O. rufipogon Griff.)": {
+   "parents": [
+    {
+     "name": "Pei-Khu",
+     "node": "Pei-Khu",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "W1944",
+     "node": "W1944",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Co39 x Moroberekan": {
+   "parents": [
+    {
+     "name": "Co39",
+     "node": "Co39",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Moroberekan",
+     "node": "Moroberekan",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
   },
   "IRBB7 x IR24": {
    "parents": [
     {
      "name": "IRBB7",
-     "node": null,
-     "found": false
+     "node": "IRBB7",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 1
+  },
+  "Zhenshan 97A x Minghui 63": {
+   "parents": [
+    {
+     "name": "Zhenshan 97A",
+     "node": "Zhenshan 97A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui 63",
+     "node": "Minghui 63",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 5
+  },
+  "BIL116 x Hayamasari": {
+   "parents": [
+    {
+     "name": "BIL116",
+     "node": "BIL116",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Hayamasari",
+     "node": "Hayamasari",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -794,13 +3769,49 @@
    "parents": [
     {
      "name": "IRBB10A",
-     "node": null,
-     "found": false
+     "node": "IRBB10A",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
+    }
+   ],
+   "records": 1
+  },
+  "C039 x Moroberekan": {
+   "parents": [
+    {
+     "name": "C039",
+     "node": "C039",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Moroberekan",
+     "node": "Moroberekan",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "B5 x Minghui 63": {
+   "parents": [
+    {
+     "name": "B5",
+     "node": "B5",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui 63",
+     "node": "Minghui 63",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -810,57 +3821,235 @@
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IRBB5",
      "node": "IRBB5",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "V20A x O. rufipogon (IRGC 105491)": {
+   "parents": [
+    {
+     "name": "V20A",
+     "node": "V20A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Lemont x Dular": {
+   "parents": [
+    {
+     "name": "Lemont",
+     "node": "Lemont",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Dular",
+     "node": "Dular",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "WAB450-16(O. sativa) x CG14,(O. glaberrima)\"": {
+   "parents": [
+    {
+     "name": "WAB450-16",
+     "node": "WAB450-16",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "CG14",
+     "node": "CG14",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Zhenshan 97 x Minghui 6": {
+   "parents": [
+    {
+     "name": "Zhenshan 97",
+     "node": "Zhenshan 97",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Minghui 6",
+     "node": "Minghui 6",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
+  },
+  "rl10 x D62B": {
+   "parents": [
+    {
+     "name": "rl10",
+     "node": "rl10",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "D62B",
+     "node": "D62B",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "ehd2\u3000mutant x Guang Lu Ai 4": {
+   "parents": [
+    {
+     "name": "ehd2\u3000mutant",
+     "node": "ehd2\u3000mutant",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Guang Lu Ai 4",
+     "node": "Guang Lu Ai 4",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Caiapo x O. rufipogon (IRGC 105491)": {
+   "parents": [
+    {
+     "name": "Caiapo",
+     "node": "Caiapo",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "O. rufipogon",
+     "node": "O. rufipogon",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 7
   },
   "IR20 x IR55178-3B-9-3": {
    "parents": [
     {
      "name": "IR20",
      "node": "IR20",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR55178-3B-9-3",
-     "node": null,
-     "found": false
+     "node": "IR55178-3B-9-3",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 7
+  },
+  "Hoshinoyume x Kasalath": {
+   "parents": [
+    {
+     "name": "Hoshinoyume",
+     "node": "Hoshinoyume",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kasalath",
+     "node": "Kasalath",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
   },
   "Nekken-1 x IR36": {
    "parents": [
     {
      "name": "Nekken-1",
-     "node": null,
-     "found": false
+     "node": "Nekken-1",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR36",
      "node": "IR36",
-     "found": true
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
+  },
+  "Zhenshan 97B x MY46": {
+   "parents": [
+    {
+     "name": "Zhenshan 97B",
+     "node": "Zhenshan 97B",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "MY46",
+     "node": "MY46",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "Gaochan 106 x Changbai 9": {
+   "parents": [
+    {
+     "name": "Gaochan 106",
+     "node": "Gaochan 106",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Changbai 9",
+     "node": "Changbai 9",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 8
   },
   "BG90-2 x RS-16(Oryza glumaepatula)": {
    "parents": [
     {
      "name": "BG90-2",
      "node": "Bg90_2",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
-     "name": "RS-16(Oryza glumaepatula)",
-     "node": null,
-     "found": false
+     "name": "RS-16",
+     "node": "RS-16",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -870,12 +4059,14 @@
     {
      "name": "IR36",
      "node": "IR36",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "TNAULFR831311",
-     "node": null,
-     "found": false
+     "node": "TNAULFR831311",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 6
@@ -885,12 +4076,14 @@
     {
      "name": "Nipponbare",
      "node": "Nipponbare",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "CSSL29",
-     "node": null,
-     "found": false
+     "node": "CSSL29",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -900,12 +4093,14 @@
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
-     "name": "Oryza glaberrima (accession IRGC No. 103544)",
-     "node": null,
-     "found": false
+     "name": "IRGC 103544",
+     "node": "IRGC 103544",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 8
@@ -914,13 +4109,15 @@
    "parents": [
     {
      "name": "RD21A",
-     "node": null,
-     "found": false
+     "node": "RD21A",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 3
@@ -930,12 +4127,14 @@
     {
      "name": "IR42",
      "node": "IR42",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Palawan",
-     "node": null,
-     "found": false
+     "node": "Palawan",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -944,13 +4143,15 @@
    "parents": [
     {
      "name": "SNU-SG1",
-     "node": null,
-     "found": false
+     "node": "SNU-SG1",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Milyang 23",
      "node": "Milyang23",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 6
@@ -960,12 +4161,20 @@
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
-     "name": "IR-BB1, Kogyoku\"",
-     "node": null,
-     "found": false
+     "name": "IR-BB1",
+     "node": "IR-BB1",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kogyoku",
+     "node": "Kogyoku",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
@@ -975,97 +4184,241 @@
     {
      "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
-     "name": "introgressed line, IL55, derived from japonica rice Asominori\"",
-     "node": null,
-     "found": false
+     "name": "IL55",
+     "node": "IL55",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
   },
-  "ostd(t) x Nipponbare": {
+  "CJ06 x TN1": {
    "parents": [
     {
-     "name": "ostd(t)",
-     "node": null,
-     "found": false
+     "name": "CJ06",
+     "node": "CJ06",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "Nipponbare",
-     "node": "Nipponbare",
-     "found": true
+     "name": "TN1",
+     "node": "TN1",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Jasmine 85 x Lemont": {
+   "parents": [
+    {
+     "name": "Jasmine 85",
+     "node": "Jasmine 85",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Lemont",
+     "node": "Lemont",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
+  },
+  "T65 x C9285": {
+   "parents": [
+    {
+     "name": "T65",
+     "node": "T65",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "C9285",
+     "node": "C9285",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 5
   },
   "SL207 x Koshihikari": {
    "parents": [
     {
      "name": "SL207",
-     "node": null,
-     "found": false
+     "node": "SL207",
+     "found": true,
+     "parentage_known": false
     },
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 3
+  },
+  "IR64 x Kinandang Patong": {
+   "parents": [
+    {
+     "name": "IR64",
+     "node": "IR64",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "Kinandang Patong",
+     "node": "Kinandang Patong",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 4
   },
   "Akihikari x DH92(Koshihikari x Akihikari DHL line)": {
    "parents": [
     {
      "name": "Akihikari",
      "node": "Akihikari",
-     "found": true
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "DH92(Koshihikari",
-     "node": null,
-     "found": false
-    },
-    {
-     "name": "Akihikari DHL line)",
-     "node": null,
-     "found": false
+     "name": "DH92",
+     "node": "DH92",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
   },
-  "CSSL(Koshihikari x Kasalath) x Koshihikari": {
+  "Japonica n = 80, Indica n = 52, Admixture n = 5;": {
    "parents": [
     {
-     "name": "CSSL(Koshihikari",
-     "node": null,
-     "found": false
+     "name": "Japonica n = 80",
+     "node": "Japonica n = 80",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "Kasalath)",
-     "node": null,
-     "found": false
+     "name": "Indica n = 52",
+     "node": "Indica n = 52",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "Koshihikari",
-     "node": "Koshihikari",
-     "found": true
+     "name": "Admixture n = 5",
+     "node": "Admixture n = 5",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 16
+  },
+  "Nipponbare, IR64 and Azucena": {
+   "parents": [
+    {
+     "name": "Nipponbare",
+     "node": "Nipponbare",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "IR64 and Azucena",
+     "node": "IR64 and Azucena",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 520
+  },
+  "LN-60Na/SN-60Na": {
+   "parents": [
+    {
+     "name": "LN-60Na",
+     "node": "LN-60Na",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "SN-60Na",
+     "node": "SN-60Na",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 1
+  },
+  "LN-60Na/LN-0Na": {
+   "parents": [
+    {
+     "name": "LN-60Na",
+     "node": "LN-60Na",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "LN-0Na",
+     "node": "LN-0Na",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 2
+  },
+  "Z9A/XDX-BILs(CMS-ID)": {
+   "parents": [
+    {
+     "name": "Z9A",
+     "node": "Z9A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "XDX-BILs",
+     "node": "XDX-BILs",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 4
+  },
+  "DB11A/XDX-BILs(CMS-DWR)": {
+   "parents": [
+    {
+     "name": "DB11A",
+     "node": "DB11A",
+     "found": true,
+     "parentage_known": false
+    },
+    {
+     "name": "XDX-BILs",
+     "node": "XDX-BILs",
+     "found": true,
+     "parentage_known": false
+    }
+   ],
+   "records": 3
   },
   "F2 (IAS39/\u200bIR24)": {
    "parents": [
     {
-     "name": "F2 (IAS39",
-     "node": null,
-     "found": false
+     "name": "IAS39",
+     "node": "IAS39",
+     "found": true,
+     "parentage_known": false
     },
     {
-     "name": "\u200bIR24)",
+     "name": "IR24",
      "node": "IR24",
-     "found": true
+     "found": true,
+     "parentage_known": true
     }
    ],
    "records": 1
@@ -1075,12 +4428,14 @@
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "SL2524",
-     "node": null,
-     "found": false
+     "node": "SL2524",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 2
@@ -1090,21 +4445,25 @@
     {
      "name": "Koshihikari",
      "node": "Koshihikari",
-     "found": true
+     "found": true,
+     "parentage_known": true
     },
     {
      "name": "SL3237",
-     "node": null,
-     "found": false
+     "node": "SL3237",
+     "found": true,
+     "parentage_known": false
     }
    ],
    "records": 1
   }
  },
  "n_crosses_seen": 374,
- "n_crosses_linked": 71,
- "n_parents": 555,
- "n_resolved": 85,
- "coverage_percent": 15.3,
+ "n_crosses_linked": 259,
+ "n_parents": 527,
+ "n_resolved": 527,
+ "coverage_percent": 100.0,
+ "n_parentage_known": 44,
+ "parentage_known_percent": 8.3,
  "note": "a parent with found=false is not in this pedigree; the compilations cover their own breeding programmes and not the whole of the species"
 }

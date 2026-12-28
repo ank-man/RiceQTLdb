@@ -1,3 +1,4 @@
+import { SPECIES } from './species'
 import { DEFAULT_ASSEMBLY } from './assemblies'
 import { dataUrl } from './dataUrl'
 
@@ -9,7 +10,7 @@ import { dataUrl } from './dataUrl'
 
 const PHYTO = 'https://phytozome-next.jgi.doe.gov'
 
-/** Search page for a gene symbol, marker or QTL name (NCBI, restricted to Glycine). Kept under the old name for callers. */
+/** Search page for a gene symbol, marker or QTL name (NCBI, restricted to Oryza). Kept under the old name for callers. */
 export function grainGenesUrl(
   name: string,
   _cls: 'gene' | 'marker' | 'qtl' | 'locus' | 'map' = 'gene'
@@ -35,7 +36,7 @@ export type GeneKind = 'symbol' | 'model' | 'text'
  */
 export function geneKind(value: string): GeneKind {
   const g = (value || '').trim().replace(/^\((?:HC|LC)\)\s*/i, '')
-  if (/^Glyma\.?\d{2}G\d{6}/i.test(g)) return 'model'
+  if (new RegExp(SPECIES.geneId.source.replace(/\$$/, ''), 'i').test(g)) return 'model'
   if (/^[A-Za-z][\w.-]{1,17}$/.test(g) && /\d|-/.test(g) && !/^\d/.test(g)) return 'symbol'
   return 'text'
 }
@@ -103,11 +104,10 @@ export function doiUrl(doi?: string | null): string | null {
   return m ? `https://doi.org/${m[0]}` : null
 }
 
-/** Phytozome gene report for a IRGSP-1.0 gene model (Os01g0543400, with or without transcript suffix). */
+/** Page of a IRGSP-1.0 gene model in RAP-DB (with or without a transcript suffix). */
 export function ensemblGeneUrl(gene: string): string | null {
-  const g = (gene || '').trim().replace(/\.\d+(\.p)?$/, '').replace(/\.Wm82\.a4\.v1$/i, '')
-  if (!/^Os\\d{2}g\\d{7}$/i.test(g)) return null
-  return `https://rapdb.dna.affrc.go.jp/locus/?name=${g}`
+  const g = (gene || '').trim().replace(/\.\d+(\.p)?$/, '').replace(/_T\d+$/, '')
+  return SPECIES.geneId.test(g) ? SPECIES.links.gene(g) : null
 }
 
 export function ensemblSearchUrl(gene: string, _species = ''): string | null {
@@ -121,10 +121,10 @@ export function ncbiNucleotideUrl(accession: string): string | null {
   return a ? `https://www.ncbi.nlm.nih.gov/nuccore/${encodeURIComponent(a)}` : null
 }
 
-/** NCBI Nucleotide search restricted to Glycine, for a marker or sequence name. */
+/** NCBI Nucleotide search restricted to Oryza, for a marker or sequence name. */
 export function ncbiNucleotideSearchUrl(term: string): string | null {
   const t = (term || '').trim()
-  return t ? `https://www.ncbi.nlm.nih.gov/nuccore/?term=${encodeURIComponent(`${t} AND Glycine[Organism]`)}` : null
+  return t ? `https://www.ncbi.nlm.nih.gov/nuccore/?term=${encodeURIComponent(`${t} AND Oryza[Organism]`)}` : null
 }
 
 /** A GenBank-style nucleotide accession: 1 letter + 5 digits or 2 letters + 6 digits (optionally .version). */
@@ -153,8 +153,8 @@ export function loadVerifiedAccessions(): Promise<Set<string>> {
 /**
  * Split a markers field into its parts and link each part only where the target is known to work:
  *  - a base-pair position or interval on a known chromosome -> Phytozome JBrowse (IRGSP-1.0);
- *  - a GenBank accession verified as a Glycine sequence -> NCBI Nucleotide;
- *  - a named marker (Satt632, BARC-062429-17772, ss715..) -> NCBI search restricted to Oryza sativa.
+ *  - a GenBank accession verified as a Oryza sequence -> NCBI Nucleotide;
+ *  - a named marker (umc1542, RM223, Xtxp12) -> NCBI search restricted to Oryza sativa.
  */
 let idStudies: Set<string> | null = null
 export function loadIdStudies(): Promise<Set<string>> {
@@ -185,7 +185,7 @@ export function markerLinks(raw: string | null | undefined, chromosome?: string,
       out.push({ label: p, url: ncbiNucleotideUrl(t), title: `Open ${t} in NCBI Nucleotide`, ncbi: null })
       continue
     }
-    if (/^(Satt|Sat_|Satt_|BARC|Sct|Sctt|AW|ss\d|Gm\d{2}_|Glyma)/i.test(t) || /\d/.test(t)) {
+    if (/^(umc|bnlg|phi|RM\d|Xtxp|SSR|SNP|PZ[AEB]|S\d+_)/i.test(t) || /\d/.test(t)) {
       out.push({ label: p, url: grainGenesUrl(t, 'marker'), title: `Search ${t} at NCBI (Oryza sativa)`, ncbi: null })
       continue
     }
@@ -222,10 +222,10 @@ export function referenceUrl(doi?: string | null, reference?: string | null): st
 }
 
 // ---- PGDD 2.0 (Plant Genome Duplication Database) ---------------------------------------------------
-// Rice there is genome "Glyma": IRGSP-1.0 a4 (Nipponbare reference genome, IRGSP-1.0 (GCF_001433935.1)) genes, ids Glyma_<gene>.1.
+// Rice there is genome "Osat".
 export const PGDD = 'https://chibba.agtec.uga.edu'
 export const PGDD_CODE = 'Osat'
-/** Genomes with precomputed collinearity against Glyma in PGDD. */
+/** Genomes with precomputed collinearity against Osat in PGDD. */
 export const PGDD_PARTNERS: [string, string][] = [
   ['Sbic', 'sorghum'], ['ZmayB735', 'maize'], ['HvulMorex', 'barley'], ['Bdis', 'Brachypodium'], ['Sita', 'foxtail millet'],
 ]
@@ -233,11 +233,11 @@ export function loadPgdd(): Promise<void> {
   return Promise.resolve()
 }
 function bareGene(id: string): string | null {
-  const g = id.trim().replace(/^Glyma_/, '').replace(/\.Wm82\.a4\.v1$/i, '').replace(/\.\d+(\.p)?$/, '')
-  return /^Os\\d{2}g\\d{7}$/.test(g) ? g : null
+  const g = id.trim().replace(/^[A-Za-z0-9]+_(?=\w)/, (m) => (SPECIES.geneId.test(id.trim()) ? m : '')).replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
+  return SPECIES.geneId.test(g) ? g : null
 }
 /** PGDD locus page of a IRGSP-1.0 gene. PGDD 2.0 keys loci by the bare gene id
- *  (Os01g0100100); the transcript form Glyma_<gene>.1 redirects to /results
+ *  (Os01g0100100); the transcript form genome-prefixed id redirects to /results
  *  and the locus API answers 404 for it. */
 export function pgddGeneUrl(id: string): string | null {
   const g = bareGene(id)

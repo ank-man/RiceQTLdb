@@ -22,6 +22,7 @@ export type ExprMeta = {
   assembly: string
   source: string
   doi: string
+  accession?: string
   project: string
 }
 
@@ -81,7 +82,7 @@ export async function genesIn(chr: string, start: number, end: number): Promise<
 
 /** Chromosome encoded in a IRGSP-1.0 gene id: Os01g0543400 -> 5. */
 export function chrOfGene(id: string): string | null {
-  const m = id.trim().match(/^Os(\\d{2})g\\d{7}/i)
+  const m = id.trim().match(/^Os(\d{2})g\d{7}/i)
   return m && +m[1] >= 1 && +m[1] <= 12 ? `Chr${String(+m[1]).padStart(2, '0')}` : null
 }
 
@@ -91,7 +92,7 @@ export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
 export async function findGenes(ids: string[]): Promise<GeneHit[]> {
   const out: GeneHit[] = []
   for (const raw of ids) {
-    const q = raw.trim().replace(/^Glyma_/, '').replace(/\.Wm82\.a4\.v1$/i, '').replace(/\.\d+(\.p)?$/, '')
+    const q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
     const chr = chrOfGene(q)
     const chrs = chr ? [chr] : Array.from({ length: 12 }, (_v, i) => `Chr${String(i + 1).padStart(2, '0')}`)
     let g: GeneExpr | null = null

@@ -114,7 +114,7 @@ export const SPECIES = {
     "Other": "leaf"
   } as Record<string, string>,
   /** Gene models of the reference annotation. */
-  geneId: /^Os\\d{2}g\\d{7}$/,
+  geneId: /^Os\d{2}g\d{7}$/,
   pgdd: {
     url: 'https://chibba.agtec.uga.edu',
     code: "Osat",
@@ -134,12 +134,21 @@ export const SPECIES = {
   },
   links: {
     gene: (g: string) => `https://rapdb.dna.affrc.go.jp/locus/?name=${g}`,
-    geneLabel: "RAP-DB",
-    genomeBrowser: "https://rapdb.dna.affrc.go.jp/viewer/gbrowse/irgsp1",
+    geneLabel: 'RAP-DB',
+    genomeBrowser: 'https://plants.ensembl.org/Oryza_sativa/Info/Index',
+    /** Other databases that hold a page for a gene of the reference annotation; shown beside every gene id. */
+    partners: [
+      { name: 'RAP-DB', url: (g: string) => `https://rapdb.dna.affrc.go.jp/locus/?name=${g}` },
+      { name: 'Ensembl', url: (g: string) => `https://plants.ensembl.org/Oryza_sativa/Gene/Summary?g=${g}` },
+    ] as { name: string; url: (g: string) => string }[],
     community: [
-      { name: "RAP-DB", url: "https://rapdb.dna.affrc.go.jp/" },
-      { name: "Gramene", url: "https://www.gramene.org/" },
-      { name: "funRiceGenes", url: "https://funricegenes.github.io/" },
+      { name: 'RAP-DB', url: 'https://rapdb.dna.affrc.go.jp/' },
+      { name: 'funRiceGenes', url: 'https://funricegenes.github.io/' },
+      { name: 'Oryzabase', url: 'https://shigen.nig.ac.jp/rice/oryzabase/' },
+      { name: 'Rice Genome Annotation Project', url: 'https://rice.uga.edu/' },
+      { name: 'Ensembl Plants: rice', url: 'https://plants.ensembl.org/Oryza_sativa/Info/Index' },
+      { name: 'Gramene', url: 'https://www.gramene.org/' },
+      { name: 'GWAS Atlas', url: 'https://ngdc.cncb.ac.cn/gwas/' },
     ],
   },
   contactEmail: '',

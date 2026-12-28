@@ -15,49 +15,70 @@ const resources: Resource[] = [
   {
     name: 'PGDD 2.0',
     url: 'https://chibba.agtec.uga.edu/',
-    desc: 'Plant Genome Duplication Database: synteny, whole-genome duplications and gene duplication types for 2,300+ plant genomes, including rice IRGSP-1.0 (Glyma), about 70 other rice genomes, wild rice and other legumes. Gene cards here load its collinear blocks; PlantQTLome is hosted there.',
+    desc: 'Plant Genome Duplication Database: gene duplication, collinear blocks and pangenomes across plants. Every rice gene here links to its PGDD locus page, and PlantQTLome is hosted there.',
     logo: `${BASE}images/logos/pgdd.png`,
     category: 'Database'
   },
   {
     name: 'RAP-DB',
-    url: 'https://www.soybase.org/',
-    desc: 'USDA-ARS rice genetics and genomics database: QTL and GWAS collections, genetic maps, markers, gene symbols, expression and genome browsers. The main source of the QTL here.',
+    url: 'https://rapdb.dna.affrc.go.jp/',
+    desc: 'Rice Annotation Project Database: the IRGSP-1.0 gene annotation used here. Every rice gene links to its RAP-DB page.',
     logo: '',
     category: 'Database'
   },
   {
-    name: 'SSBP (NJAU)',
-    url: 'https://biotec2.njau.edu.cn/ssbp/',
-    desc: 'Rice smart breeding platform with a meta-GWAS-based, pleiotropy-aware QTL atlas of the USDA rice collection (Liu et al. 2026, Molecular Plant). Its lead SNPs and QTL regions are included here, converted to IRGSP-1.0.',
+    name: 'funRiceGenes',
+    url: 'https://funricegenes.github.io/',
+    desc: 'Catalogue of functionally characterised rice genes with their publications.',
     logo: '',
     category: 'Database'
   },
   {
-    name: 'LegumeInfo / LIS datastore',
-    url: 'https://data.legumeinfo.org/Glycine/max/',
-    desc: 'Open datastore of the Legume Information System and RAP-DB: genomes, annotations, markers, QTL, GWAS, maps and expression for Oryza sativa, the files this database is built from.',
+    name: 'Oryzabase',
+    url: 'https://shigen.nig.ac.jp/rice/oryzabase/',
+    desc: 'Rice genes, mutants, strains and genetic maps (National BioResource Project, Japan).',
     logo: '',
-    category: 'Portal'
+    category: 'Database'
   },
   {
-    name: 'RAP-DB genome browser',
-    url: 'https://rapdb.dna.affrc.go.jp/viewer/gbrowse/irgsp1',
-    desc: 'JGI plant genomics portal: IRGSP-1.0 a4 genome, gene reports and JBrowse. Gene and position links here open in it.',
+    name: 'Rice Genome Annotation Project',
+    url: 'https://rice.uga.edu/',
+    desc: 'The MSU annotation of Nipponbare (LOC_Os gene identifiers).',
+    logo: '',
+    category: 'Database'
+  },
+  {
+    name: 'Ensembl Plants: rice',
+    url: 'https://plants.ensembl.org/Oryza_sativa/Info/Index',
+    desc: 'Genome browser, gene trees and variation for Nipponbare.',
     logo: '',
     category: 'Browser'
   },
   {
-    name: 'SoyKB',
-    url: 'https://soykb.org/',
-    desc: 'Rice Knowledge Base: integrated rice genomics, germplasm resequencing and breeding tools.',
+    name: 'Gramene',
+    url: 'https://www.gramene.org/',
+    desc: 'Comparative genomics for grasses, and the source of the archived Gramene QTL records.',
+    logo: '',
+    category: 'Portal'
+  },
+  {
+    name: 'GWAS Atlas',
+    url: 'https://ngdc.cncb.ac.cn/gwas/',
+    desc: 'Curated genome-wide association results from published studies (National Genomics Data Center, China).',
     logo: '',
     category: 'Database'
   },
   {
     name: 'WheatQTLdb v3.0',
     url: 'https://wheatqtldbv3.org/',
-    desc: 'The wheat database this site is built from: the same QTL-to-gene-to-synteny workflow for bread wheat and its relatives.',
+    desc: 'The sister database for wheat.',
+    logo: '',
+    category: 'Database'
+  },
+  {
+    name: 'SoybeanQTLdb',
+    url: 'https://soybeanqtldb.org/',
+    desc: 'The sister database for soybean.',
     logo: '',
     category: 'Database'
   },
@@ -119,7 +140,7 @@ export default function UsefulLinks() {
       <PageHero
         eyebrow="Resources"
         title="Useful Links"
-        subtitle="Rice and legume genomics databases, genome browsers and the companion resources of PlantQTLome."
+        subtitle="Rice databases, genome browsers and the companion resources of PlantQTLome."
         variant="side"
       />
 
