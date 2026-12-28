@@ -81,7 +81,7 @@ export function ensemblPlantsUrl(
   if (assembly !== DEFAULT_ASSEMBLY) return null
   const m = chromosome.match(/(\d{1,2})$/)
   if (!m || +m[1] < 1 || +m[1] > 20) return null
-  const chr = `Gm${m[1].padStart(2, '0')}`
+  const chr = `Chr${m[1].padStart(2, '0')}`
   return browserRange(chr, Math.max(1, positionBp - flankBp), positionBp + flankBp)
 }
 
@@ -164,7 +164,7 @@ export function loadIdStudies(): Promise<Set<string>> {
 
 function gmChr(c?: string): string | null {
   const m = String(c ?? '').match(/(\d{1,2})$/)
-  return m && +m[1] >= 1 && +m[1] <= 20 ? `Gm${m[1].padStart(2, '0')}` : null
+  return m && +m[1] >= 1 && +m[1] <= 20 ? `Chr${m[1].padStart(2, '0')}` : null
 }
 
 export function markerLinks(raw: string | null | undefined, chromosome?: string, ok: Set<string> = verified ?? new Set(), _numbersAreIds = false): MarkerLink[] {
@@ -225,9 +225,9 @@ export function referenceUrl(doi?: string | null, reference?: string | null): st
 // Rice there is genome "Osat".
 export const PGDD = 'https://chibba.agtec.uga.edu'
 export const PGDD_CODE = 'Osat'
-/** Genomes with precomputed collinearity against Osat in PGDD. */
+/** Genomes with a precomputed collinearity file against Osat in PGDD (checked 2026-12-28). */
 export const PGDD_PARTNERS: [string, string][] = [
-  ['Sbic', 'sorghum'], ['ZmayB735', 'maize'], ['HvulMorex', 'barley'], ['Bdis', 'Brachypodium'], ['Sita', 'foxtail millet'],
+  ['Sbic', 'sorghum'], ['Zmb73', 'maize'], ['Sita', 'foxtail millet'], ['Bdis', 'Brachypodium'], ['Triae', 'wheat'], ['Horvu', 'barley'],
 ]
 export function loadPgdd(): Promise<void> {
   return Promise.resolve()

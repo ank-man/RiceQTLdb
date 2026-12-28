@@ -80,12 +80,12 @@ export function ManhattanPage() {
 export function SyntenyPage() {
   const [gene, setGene] = useState('Os01g0883800')
   const comparisons = [
-    ['Sorbi', 'Sorghum bicolor (BTx623)'],
-    ['Zmay', 'Zea mays (B73)'],
-    ['Sita', 'Setaria italica (Foxtail Millet)'],
-    ['Triae', 'Triticum aestivum (Wheat)'],
-    ['Hvul', 'Hordeum vulgare (Barley)'],
-    ['Gmax', 'Glycine max (Soybean)'],
+    ['Sbic', 'Sorghum bicolor (BTx623)'],
+    ['Zmb73', 'Zea mays (B73)'],
+    ['Sita', 'Setaria italica (foxtail millet)'],
+    ['Bdis', 'Brachypodium distachyon'],
+    ['Triae', 'Triticum aestivum (wheat)'],
+    ['Horvu', 'Hordeum vulgare (barley)'],
   ]
   return (
     <div className="space-y-5">
@@ -108,8 +108,8 @@ export function SyntenyPage() {
             <div key={code} className="rounded-xl border p-4 text-xs dark:border-slate-800">
               <div className="font-bold text-indigo-900 dark:text-teal-300">Oryza (Osat) vs {label}</div>
               <div className="mt-2 flex gap-2">
-                <a href={`${PGDD}/dotplot/?sp1=Osat&sp2=${code}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-teal-50 px-2.5 py-1 font-semibold text-teal-800 hover:bg-teal-100">Dotplot <ExternalLink className="h-3 w-3" /></a>
-                <a href={`${PGDD}/riparian/?sp1=Osat&sp2=${code}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 font-semibold text-indigo-800 hover:bg-indigo-100">Riparian <ExternalLink className="h-3 w-3" /></a>
+                <a href={`${PGDD}/dotplot-app/?sp1=Osat&sp2=${code}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-teal-50 px-2.5 py-1 font-semibold text-teal-800 hover:bg-teal-100">Dotplot <ExternalLink className="h-3 w-3" /></a>
+                <a href={`${PGDD}/riparian-app/?sp1=Osat&sp2=${code}`} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-lg bg-indigo-50 px-2.5 py-1 font-semibold text-indigo-800 hover:bg-indigo-100">Riparian <ExternalLink className="h-3 w-3" /></a>
               </div>
             </div>
           ))}

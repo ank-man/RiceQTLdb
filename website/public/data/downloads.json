@@ -16,9 +16,9 @@
    "path": "cloned_genes.csv",
    "file": "cloned_genes.csv",
    "description": "Cloned genes",
-   "rows": 14459,
+   "rows": 3281,
    "columns": 17,
-   "bytes": 3809066
+   "bytes": 2037562
   },
   {
    "group": "Other",
@@ -26,7 +26,7 @@
    "path": "epistatic.csv",
    "file": "epistatic.csv",
    "description": "Epistatic",
-   "rows": null,
+   "rows": 0,
    "columns": 8,
    "bytes": 70
   },
@@ -58,7 +58,7 @@
    "description": "Regions where more independent studies map loci than chance gives.",
    "rows": 5,
    "columns": 15,
-   "bytes": 4033
+   "bytes": 5047
   },
   {
    "group": "Other",
@@ -146,9 +146,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 715,
+   "rows": 9565,
    "columns": 11,
-   "bytes": 108931
+   "bytes": 2616186
   },
   {
    "group": "Other",
@@ -166,7 +166,7 @@
    "path": "pedigree_conflicts.csv",
    "file": "pedigree_conflicts.csv",
    "description": "Pedigree conflicts",
-   "rows": null,
+   "rows": 0,
    "columns": 4,
    "bytes": 29
   },
@@ -226,9 +226,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 119083,
+   "rows": 118979,
    "columns": 32,
-   "bytes": 30700912
+   "bytes": 30670414
   },
   {
    "group": "Other",
@@ -387,7 +387,7 @@
    "description": "Published expression QTL from 4 studies: the gene controlled, the position of the eQTL on IRGSP-1.0, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
    "rows": 82488,
    "columns": 20,
-   "bytes": 15390857
+   "bytes": 15394361
   }
  ]
 }
