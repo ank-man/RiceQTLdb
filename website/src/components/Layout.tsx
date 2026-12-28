@@ -108,8 +108,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
         <Link to="/" className="flex items-center gap-2.5" aria-label="RiceQTLdb home">
-          <img src={`${BASE}images/logos/riceqtldb-mark.svg`} alt="" className="h-10 w-10 rounded-lg" />
-          <span className="text-xl font-extrabold sm:text-2xl tracking-tight text-wheat-900">Rice<span className="text-green-600">QTL</span>db</span>
+          <img src={`${BASE}images/logos/riceqtldb-logo.png`} alt="RiceQTLdb" className="h-9 w-auto object-contain sm:h-12" />
         </Link>
         <AssemblySelect className="ml-auto" />
       </header>
