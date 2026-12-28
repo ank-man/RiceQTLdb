@@ -3,7 +3,7 @@ import PgddGeneBadge from '../components/PgddGeneBadge'
 import { GeneStrip } from '../components/ExprProfile'
 import { Link } from 'react-router-dom'
 import { ExternalLink, Dna, MapPin, BarChart3 } from 'lucide-react'
-import { chrOfGene } from '../lib/expression'
+import { hasGeneCard } from '../lib/expression'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
@@ -56,9 +56,7 @@ export const columns: ColumnDef<CandidateGeneRecord, any>[] = [
     header: () => <GlossaryHeader label="Expression" term="gene_expression" />,
     cell: ({ row }) => {
       const r = row.original
-      const ids = (r.gene_type ?? '').startsWith('rice')
-        ? (String(r.gene).match(/Os\d{2}g\d{7}/g) ?? []).filter((x) => chrOfGene(x))
-        : []
+      const ids = String(r.gene).split(/[\s;,()|/]+/).filter(hasGeneCard)
       if (ids.length === 1) return <GeneStrip id={ids[0]} />
       return ids.length ? (
         <Link to={`/expression?genes=${encodeURIComponent(ids.join(','))}`}

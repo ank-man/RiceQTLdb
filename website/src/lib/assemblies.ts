@@ -17,8 +17,8 @@ export const ASSEMBLIES: Record<string, Assembly> = {
   'IRGSP-1.0': {
     accession: 'GCF_001433935.1',
     name: 'IRGSP-1.0',
-    cultivar: 'IRGSP-1.0',
-    year: 0,
+    cultivar: 'Nipponbare',
+    year: 2013,
     primary: true,
     lengths: {
       '1': 43270923,
@@ -35,6 +35,14 @@ export const ASSEMBLIES: Record<string, Assembly> = {
       '12': 27531856
     },
   },
+  'MSU6': {
+    accession: '',
+    name: 'MSU6',
+    cultivar: 'Nipponbare',
+    year: 2009,
+    primary: false,
+    lengths: {'1': 43268879, '2': 35930381, '3': 36406689, '4': 35278225, '5': 29894789, '6': 31246789, '7': 29696629, '8': 28439308, '9': 23011239, '10': 23134759, '11': 28512666, '12': 27497214},
+  },
 }
 
 /** The assembly every position on the site is on. */
@@ -45,12 +53,13 @@ export function assemblyFor(name?: string | null): Assembly | null {
   return ASSEMBLIES[name.trim()] ?? null
 }
 
-/** How far the same coordinate sits apart on two assemblies, when both are known. */
+/** Chromosomes are keyed by bare number; pages also pass "Chr03". */
+export const chromKey = (c: string) => String(+String(c).replace(/^\D+/, '') || c)
+
+/** How much two assemblies differ on one chromosome, as a fraction of the first. */
 export function lengthDelta(a: string, b: string, chromosome: string): number | null {
-  const x = assemblyFor(a), y = assemblyFor(b)
-  if (!x || !y) return null
-  const la = x.lengths[chromosome], lb = y.lengths[chromosome]
-  return la && lb ? lb - la : null
+  const la = ASSEMBLIES[a]?.lengths[chromKey(chromosome)], lb = ASSEMBLIES[b]?.lengths[chromKey(chromosome)]
+  return la && lb ? (lb - la) / la : null
 }
 
 export function sameAssembly(a?: string | null, b?: string | null): boolean {

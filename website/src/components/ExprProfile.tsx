@@ -11,10 +11,10 @@ import PgddSynteny from './PgddSynteny'
 
 /** One colour per tissue group (root, nodule, shoot, leaf, flower, grain), as in the heatmap. */
 export const GROUP_COLOR: Record<string, string> = { root: '#8d6e4a', nodule: '#b5651d', shoot: '#6b8e23', leaf: '#2e8b57', flower: '#9b59b6', grain: '#c2410c' }
-const SOURCE = 'IRGSP-1.0 gene atlas, 199 RNA-seq samples (Sreedasyam et al. 2023, Nucleic Acids Research 51:8383); TPM averaged over the replicates of each tissue.'
+const SOURCE = 'Oryza sativa (IRGSP-1.0 Nipponbare): 9 tissues from EMBL-EBI Expression Atlas experiment E-MTAB-2039; TPM per tissue.'
 
 /**
- * Compact profile for gene lists: 29 cells, one per tissue, coloured by tissue group with opacity
+ * Compact profile for gene lists: 9 cells, one per tissue, coloured by tissue group with opacity
  * log2(TPM+1) scaled to the gene's own maximum. Hover lists the values.
  */
 export function ExprStrip({ g, meta, onClick }: { g: GeneExpr; meta: ExprMeta; onClick?: () => void }) {
@@ -32,7 +32,7 @@ export function ExprStrip({ g, meta, onClick }: { g: GeneExpr; meta: ExprMeta; o
   )
 }
 
-/** One gene's TPM in the 29 tissues, grouped, with peak group, tissue specificity and grain preference. */
+/** One gene's TPM in the 9 tissues, grouped, with peak group, tissue specificity and grain preference. */
 export function GeneProfilePanel({ g, meta }: { g: GeneExpr; meta: ExprMeta }) {
   const max = Math.max(1, g.max)
   return (

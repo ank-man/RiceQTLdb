@@ -28,6 +28,7 @@ import ManhattanPage from './pages/ManhattanPage'
 import Credits from './pages/Credits'
 import PublicationsPage from './pages/PublicationsPage'
 import LinkageMapsPage from './pages/LinkageMapsPage'
+import ConvertPage from './pages/ConvertPage'
 import NewsPage from './pages/NewsPage'
 import NotFound from './pages/NotFound'
 
@@ -51,6 +52,7 @@ export default function App() {
         <Route path="/pangenome" element={<PangenomePage />} />
         <Route path="/pedigree" element={<PedigreePage />} />
         <Route path="/hotspots" element={<HotspotsPage />} />
+        <Route path="/convert" element={<ConvertPage />} />
         <Route path="/map" element={<Map />} />
         <Route path="/data/linkage-maps" element={<LinkageMapsPage />} />
         <Route path="/data/epistatic" element={<EpistaticPage />} />

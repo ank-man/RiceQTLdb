@@ -22,7 +22,7 @@ const TASKS = [
 
 const EXAMPLES = ["Heading date", "Plant height", "Stem thickness", "Os01g0100100", "1:2.9-10.8 Mb"]
 
-const CITATION = 'RiceQTLdb v1.0: a curated database of rice QTL, GWAS associations and meta-QTL on the IRGSP-1.0 a4 genome, part of PlantQTLome on PGDD 2.0. https://chibba.agtec.uga.edu/ (manuscript in preparation; until it appears, please cite the original studies and RAP-DB).'
+const CITATION = 'RiceQTLdb v1.0: a curated database of rice QTL, GWAS associations and meta-QTL on the IRGSP-1.0 genome, part of PlantQTLome on PGDD 2.0. https://chibba.agtec.uga.edu/ (manuscript in preparation; until it appears, please cite the original studies and RAP-DB).'
 
 export default function Home() {
   const news = useNews()

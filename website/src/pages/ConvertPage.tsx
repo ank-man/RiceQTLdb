@@ -17,15 +17,15 @@ function parseLine(line: string): { chr: string; start: number; end: number } | 
   return { chr: `Chr${m[1].padStart(2, '0')}`, start: Math.min(a, b), end: Math.max(a, b) }
 }
 
-/** Convert positions and intervals between rice reference assemblies (IRGSP-1.0, ZH13 v2 and IRGSP-1.0). */
+/** Convert positions and intervals between rice reference assemblies. */
 export default function ConvertPage() {
   const [manifest, setManifest] = useState<LiftoverManifest | null | undefined>(undefined)
-  const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('from') || 'IRGSP-1.0')
+  const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('from') || 'MSU6')
   const [to, setTo] = useState('IRGSP-1.0')
   // A record card can hand us its interval: ?region=6:1600000-1700000&from=IRGSP-1.0
   const [text, setText] = useState(() => {
     const q = new URLSearchParams(window.location.search).get('region')
-    return q || '6:1600000-1700000\n8:31-33 Mb\n8 8361000'
+    return q || '1:20-21 Mb\n6:1600000-1700000\n8 8361000'
   })
   const [rows, setRows] = useState<Out[]>([])
   const [busy, setBusy] = useState(false)
@@ -52,7 +52,7 @@ export default function ConvertPage() {
       <PageHero
         eyebrow="Tools"
         title="Assembly conversion"
-        subtitle="Convert rice positions and QTL intervals from IRGSP-1.0 a2 or Zhonghuang 13 v2 to IRGSP-1.0 a4 (and back), using blocks from a whole-chromosome alignment of the two assemblies, never a scaling of chromosome lengths."
+        subtitle="Convert rice positions and QTL intervals between MSU release 6 and IRGSP-1.0, in either direction, using the aligned blocks of the two assemblies, never a scaling of chromosome lengths."
         variant="side"
       />
       {manifest === null && (
@@ -108,11 +108,10 @@ export default function ConvertPage() {
           <section className="text-sm leading-relaxed text-wheat-700">
             <h2 className="mb-1 font-semibold text-wheat-900">Method</h2>
             <p>
-              Each chromosome of IRGSP-1.0 and of ZH13 v2 was aligned to the same chromosome of IRGSP-1.0 with minimap2 (asm5
-              preset for the two IRGSP-1.0 versions, asm10 for Zhonghuang 13, a different cultivar). Primary alignments with MAPQ ≥ 5 and ≥ 10 kb were kept and made disjoint on both
-              assemblies, longest first. A position inside a block is placed proportionally (99.9% of SoySNP50K markers
-              lifted from a2 land within 100 bp of their a4 position); a position in a gap between blocks is <strong>not converted</strong>, because a gap is where the
-              assemblies disagree. An interval is converted end by end and flagged if its length changes by more than 20%.
+              The conversion tables are cut from the assembly chains published by Ensembl Plants. Aligned blocks on the
+              same chromosome are kept and neighbouring blocks are joined only where that moves no position by more than 5 bp. A position in a gap
+              between blocks is <strong>not converted</strong>, because a gap is where the assemblies disagree. An interval is
+              converted end by end and flagged if its length changes by more than 20%.
             </p>
             <p className="mt-2 text-xs text-wheat-600">
               Lowest block coverage of any chromosome:{' '}

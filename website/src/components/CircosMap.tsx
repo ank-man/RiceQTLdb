@@ -588,7 +588,7 @@ export default function CircosMap({
               {focus ? `Chromosome ${focus}` : 'RiceQTLdb v1.0'}
             </text>
             <text x={CX} y={CY + 7} textAnchor="middle" className="pointer-events-none fill-current text-[9px] opacity-60">
-              {focus ? 'click it again to clear' : 'IRGSP-1.0 a4'}
+              {focus ? 'click it again to clear' : 'IRGSP-1.0'}
             </text>
           </svg>
         </div>

@@ -1,5 +1,79 @@
 {
- "pairs": [],
- "method": "No alternative assembly is published for this crop yet; every position is on the reference assembly.",
- "stats": {}
+ "pairs": [
+  {
+   "from": "MSU6",
+   "to": "IRGSP-1.0",
+   "file": "MSU6__IRGSP-1.0.tsv"
+  },
+  {
+   "from": "IRGSP-1.0",
+   "to": "MSU6",
+   "file": "IRGSP-1.0__MSU6.tsv"
+  }
+ ],
+ "method": "Ensembl Plants assembly chains, same-chromosome aligned blocks",
+ "stats": {
+  "MSU6": {
+   "1": {
+    "blocks": 3,
+    "cov_src": 1.0,
+    "cov_dst": 1.0
+   },
+   "2": {
+    "blocks": 2,
+    "cov_src": 1.0,
+    "cov_dst": 0.9998
+   },
+   "3": {
+    "blocks": 31,
+    "cov_src": 0.9998,
+    "cov_dst": 0.9996
+   },
+   "4": {
+    "blocks": 53,
+    "cov_src": 0.9972,
+    "cov_dst": 0.9909
+   },
+   "5": {
+    "blocks": 49,
+    "cov_src": 0.9989,
+    "cov_dst": 0.9967
+   },
+   "6": {
+    "blocks": 2,
+    "cov_src": 0.9994,
+    "cov_dst": 0.9994
+   },
+   "7": {
+    "blocks": 1,
+    "cov_src": 1.0,
+    "cov_dst": 1.0
+   },
+   "8": {
+    "blocks": 11,
+    "cov_src": 0.9995,
+    "cov_dst": 0.9993
+   },
+   "9": {
+    "blocks": 4,
+    "cov_src": 1.0,
+    "cov_dst": 0.9999
+   },
+   "10": {
+    "blocks": 21,
+    "cov_src": 0.9985,
+    "cov_dst": 0.9954
+   },
+   "11": {
+    "blocks": 41,
+    "cov_src": 0.9981,
+    "cov_dst": 0.9806
+   },
+   "12": {
+    "blocks": 27,
+    "cov_src": 0.9992,
+    "cov_dst": 0.998
+   }
+  }
+ }
 }

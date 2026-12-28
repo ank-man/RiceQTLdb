@@ -3,11 +3,9 @@ import { dataUrl } from './dataUrl'
 import { SPECIES } from './species'
 
 /**
- * Gene expression across rice organs (scripts/soy/build_expression.py): IRGSP-1.0 atlas, 29 tissues.
- *
- * Source: Sreedasyam et al. (2023) IRGSP-1.0 expression atlas (LIS datastore), 199 samples of IRGSP-1.0,
- * published TPM on Nipponbare reference genome, IRGSP-1.0 (GCF_001433935.1) gene models. One file per chromosome is fetched only when a view needs it.
- * `grainPref` / `n_grain_preferential` hold the grain-preferential call (field names shared with WheatQTLdb).
+ * Gene expression across tissues, IRGSP-1.0 gene models: 9 tissues, EMBL-EBI Expression Atlas E-MTAB-2039.
+ * One file per chromosome is fetched only when a view needs it. `grainPref` / `n_grain_preferential`
+ * hold the tissue-preferential call (field names shared with WheatQTLdb).
  */
 
 export type ExprMeta = {
@@ -86,13 +84,30 @@ export function chrOfGene(id: string): string | null {
   return m && +m[1] >= 1 && +m[1] <= 12 ? `Chr${String(+m[1]).padStart(2, '0')}` : null
 }
 
+const CURRENT_ID = /^Os\d\dg\d{7}/i
+const OLDER_ID = /^LOC_Os\d\dg\d{5}/i
+/** True for a gene name the gene card can look up: a current id, or an older one with a conversion table. */
+export const hasGeneCard = (id: string) => CURRENT_ID.test(id.trim()) || OLDER_ID.test(id.trim())
+
+type GeneIds = { ids: Record<string, string>; symbols: Record<string, string> }
+/** Older gene names and symbols -> current gene model (parity/build_gene_ids.py). */
+const geneIds = () => getJSON<GeneIds>('gene_ids.json')
+const loose = (id: string) => id.replace(/_(T|P)\d+$/i, '').replace(/_FG[PT]/i, '_FG').replace(/(\d{5})\.\d+$/, '$1')
+
 export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
 
 /** Look up IRGSP-1.0 gene ids (Os01g0543400, with or without a transcript suffix or the .Nipponbare reference genome, IRGSP-1.0 (GCF_001433935.1) tag). */
 export async function findGenes(ids: string[]): Promise<GeneHit[]> {
   const out: GeneHit[] = []
   for (const raw of ids) {
-    const q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
+    let q = raw.trim().replace(/_T\d+$/, '').replace(/\.\d+(\.p)?$/, '')
+    let from: string | null = null
+    if (!CURRENT_ID.test(q)) {
+      const t = await geneIds().catch(() => null)
+      const name = raw.trim()
+      const to = t && (t.ids[name] ?? t.ids[loose(name)] ?? t.symbols[name.toUpperCase()])
+      if (to) { from = name; q = to }
+    }
     const chr = chrOfGene(q)
     const chrs = chr ? [chr] : Array.from({ length: 12 }, (_v, i) => `Chr${String(i + 1).padStart(2, '0')}`)
     let g: GeneExpr | null = null
@@ -101,7 +116,7 @@ export async function findGenes(ids: string[]): Promise<GeneHit[]> {
       const hit = genes.find((x) => x.id.toLowerCase() === q.toLowerCase())
       if (hit) { g = hit; break }
     }
-    out.push({ query: raw, gene: g, note: !g ? 'no gene with this id in the IRGSP-1.0 expression atlas' : undefined })
+    out.push({ query: raw, gene: g, note: !g ? 'no gene with this id in the IRGSP-1.0 expression atlas' : from ? `converted from ${from}` : undefined })
   }
   return out
 }
