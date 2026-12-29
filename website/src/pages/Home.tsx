@@ -1,11 +1,12 @@
 import { FormEvent, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { ArrowRight, BarChart3, Check, Copy, Dna, Download, GitBranch, Map as MapIcon, Search, Sprout } from 'lucide-react'
+import { BarChart3, Check, Copy, Dna, Download, GitBranch, Map as MapIcon, Search, Sprout } from 'lucide-react'
 import { dataUrl } from '../lib/dataUrl'
-import CountUp from '../components/CountUp'
 import NewsList from '../components/NewsList'
 import { useNews } from '../lib/news'
-import { TRAIT_COLORS } from '../lib/map'
+
+import RicePaddy from '../components/RicePaddy'
+import ChromosomeFigure from '../components/ChromosomeFigure'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -49,89 +50,52 @@ export default function Home() {
   }
   const n = (v: number) => (!loaded ? '…' : v.toLocaleString())
 
-  return (
-    <div className="space-y-14">
-      {/* SEARCH FIRST */}
-      <section className="relative overflow-hidden rounded-2xl px-4 shadow-sm sm:px-6">
-        <img src={`${BASE}images/rice-hero.jpg`} alt="Ripening and green rice fields" className="hero-drift absolute inset-0 h-full w-full object-cover object-bottom" />
-        <div className="absolute inset-0 bg-gradient-to-b from-wheat-900/75 via-wheat-800/60 to-wheat-900/80" />
-        <a href="https://commons.wikimedia.org/wiki/File:Blond_and_green_rice_fields.jpg" target="_blank" rel="noreferrer"
-          className="absolute bottom-2 right-3 z-10 text-[11px] text-white/70 hover:text-white">Photo: Basile Morin, Wikimedia Commons (CC BY-SA 4.0)</a>
-        <div className="relative mx-auto max-w-4xl py-14 text-center sm:py-20 2xl:py-24">
-          <h1 className="hero-rise text-4xl font-extrabold tracking-tight text-white drop-shadow sm:text-5xl xl:text-6xl">
-            Rice trait loci, checked against <span className="text-green-300">genes of known function</span>
-          </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-white/90">
-            {n(stats.cloned)} functionally characterised rice genes sit beside {n(stats.qtl + stats.gwas)} mapped records on Nipponbare, so you can see at once whether a QTL covers a gene already shown to act on the trait.
-          </p>
-          <form onSubmit={onSearch} className="mx-auto mt-8 flex max-w-2xl items-center gap-2 rounded-xl border-2 border-wheat-200 bg-white p-2 shadow-lg shadow-wheat-900/5 transition focus-within:border-green-500">
-            <Search className="ml-2 h-5 w-5 flex-shrink-0 text-wheat-400" />
-            <input value={q} onChange={(e) => setQ(e.target.value)} autoFocus
-              placeholder="Heading date, sd1, LOC_Os06g04200…"
-              className="min-w-0 flex-1 bg-transparent px-1 py-2.5 text-base outline-none placeholder:text-wheat-400" aria-label="Search RiceQTLdb" />
-            <button type="submit" className="btn-primary px-5 py-2.5 text-base">Search</button>
-          </form>
-          <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm">
-            <span className="py-1 text-white/80">Try:</span>
-            {EXAMPLES.map((t) => (
-              <button key={t} onClick={() => navigate(`/search?q=${encodeURIComponent(t)}`)}
-                className="rounded-full border border-white/30 bg-white/15 px-3 py-1 font-medium text-white backdrop-blur transition hover:bg-white hover:text-green-800">{t}</button>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* COUNTS */}
-      <section aria-label="Database counts" className="grid grid-cols-[repeat(auto-fit,minmax(9.5rem,1fr))] gap-4">
-        {([
-          ['QTL', stats.qtl, '/search?type=QTL'],
-          ['GWAS associations', stats.gwas, '/search?type=GWAS'],
-          ['Meta-QTL', stats.mqtl, '/data/metaqtl'],
-          ['QTL hotspots', hs?.n_hotspots ?? 0, '/hotspots'],
-          ['Cloned genes', stats.cloned, '/data/cloned-genes'],
-          ['Publications with records', stats.pubs, '/publications'],
-          ['Pedigree lines', ped?.n_lines ?? 0, '/pedigree'],
-        ] as [string, number, string][]).filter(([, v]) => !loaded || v > 0).map(([label, v, to]) => (
-          <Link key={label} to={to} className="card card-hover p-4 text-center">
-            <div className="text-3xl font-extrabold tabular-nums text-wheat-900">{!loaded ? '…' : <CountUp value={v} />}</div>
-            <div className="mt-0.5 text-sm text-wheat-500">{label}</div>
-          </Link>
+  const sceneCounts = Object.fromEntries(stats.traits)
+  const below = (<><dl className="grid grid-cols-2 gap-x-6 gap-y-4 xl:grid-cols-[repeat(4,auto)]">
+        {([['QTL', stats.qtl, '/search?type=QTL'], ['GWAS loci', stats.gwas, '/search?type=GWAS'], ['Meta-QTL', stats.mqtl, '/data/metaqtl'], ['Cloned genes', stats.cloned, '/data/cloned-genes']] as [string, number | undefined, string][]).map(([l, v, to]) => (
+          <Link key={l} to={to} className="group"><dd className="font-serif text-3xl font-bold tabular-nums">{n(v as number)}</dd><dt className="text-[15px] opacity-85 group-hover:underline">{l}</dt></Link>
         ))}
-      </section>
+      </dl>
+      <p className="flex flex-wrap items-center gap-x-4 text-[15px]"><span className="opacity-80">Try</span>
+        {EXAMPLES.map((t) => <button key={t} onClick={() => navigate(`/search?q=${encodeURIComponent(t)}`)} className="py-1.5 underline decoration-current/40 underline-offset-4 hover:decoration-current">{t}</button>)}
+      </p></>)
 
-      {/* TASKS */}
+  return (
+    <div className="-mx-4 -mt-6 sm:-mx-6 lg:-mx-10 lg:-mt-8 2xl:-mx-14">
+      <section className="relative">
+        <div className="relative z-10 bg-[#fdf6df] px-5 pb-6 pt-10 sm:px-8 lg:absolute lg:left-12 lg:top-10 lg:w-[36%] lg:max-w-xl lg:bg-transparent lg:p-0">
+              <h1 className="font-serif text-4xl font-normal leading-[1.06] text-wheat-900 sm:text-5xl xl:text-[3.7rem]">Rice loci, from water to grain</h1>
+              <p className="mt-4 max-w-xl text-lg text-wheat-800">{`Search ${n(stats.qtl + stats.gwas)} published loci on Nipponbare, beside ${n(stats.cloned)} genes whose function is known.`}</p>
+              <form onSubmit={onSearch} className="mt-6 flex max-w-xl overflow-hidden rounded-md bg-white shadow-[0_2px_0_rgba(0,0,0,.25)]">
+                <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Trait, gene, marker or region" aria-label="Search RiceQTLdb" className="h-14 min-w-0 flex-1 bg-transparent px-4 text-lg text-wheat-900 outline-none" />
+                <button type="submit" className="flex w-16 items-center justify-center bg-[#0c3b3a] text-white" aria-label="Search"><Search className="h-6 w-6" /></button>
+              </form>
+        </div>
+        <RicePaddy counts={sceneCounts} />
+        <div className="space-y-4 bg-[#0c3b3a] px-5 py-8 text-white sm:px-8 lg:px-12"><div className="grid gap-6 lg:grid-cols-2 lg:items-end">{below}</div></div>
+      </section>
+      <div className="mx-auto max-w-[1600px] space-y-16 px-5 py-14 sm:px-8 lg:px-12">
       <section>
-        <h2 className="text-2xl font-bold text-wheat-900">Start with a rice question</h2>
-        <div className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3 min-[2400px]:grid-cols-6">
-          {TASKS.map(({ icon: Icon, title, text, to, example }) => (
-            <Link key={title} to={to} className="card card-hover group flex gap-4">
-              <span className="grid h-11 w-11 flex-shrink-0 place-items-center rounded-xl bg-green-50 text-green-600"><Icon className="h-5 w-5" /></span>
-              <div>
-                <h3 className="font-bold text-wheat-900 group-hover:text-green-700">{title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-wheat-600">{text}</p>
-                <p className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-green-700">{example} <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" /></p>
-              </div>
-            </Link>
+        <h2 className="font-serif text-3xl font-bold text-wheat-900">Twelve chromosomes, terraced</h2>
+        <p className="mb-6 mt-2 max-w-3xl text-lg text-wheat-600">The higher the terrace wall, the more independent studies mapped a trait to that megabase. Select a stretch to open its loci.</p>
+        <ChromosomeFigure kind="terrace" />
+      </section>
+      <section>
+        <h2 className="font-serif text-3xl font-bold text-wheat-900">Start with a question</h2>
+        <div className="mt-6 grid gap-x-12 gap-y-9 md:grid-cols-2 xl:grid-cols-3">
+          {TASKS.map(({ title, text, to, example }) => (
+            <div key={title} className="border-t-[3px] border-wheat-900 pt-3"><h3 className="font-serif text-xl font-bold text-wheat-900">{title}</h3><p className="mt-1 text-wheat-700">{text}</p><Link to={to} className="mt-2 inline-block py-1 font-semibold text-green-700 underline underline-offset-4 hover:text-green-900">{example}</Link></div>
           ))}
         </div>
       </section>
 
-      {/* TRAITS */}
       <section>
-        <div className="flex items-end justify-between">
-          <h2 className="text-2xl font-bold text-wheat-900">From heading date to blast resistance</h2>
-          <Link to="/statistics" className="text-sm font-semibold text-green-700 hover:underline">All statistics</Link>
-        </div>
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+        <h2 className="font-serif text-3xl font-bold text-wheat-900">All trait groups</h2>
+        <ul className="mt-4 columns-1 gap-12 sm:columns-2 xl:columns-3">
           {stats.traits.map(([name, count]) => (
-            <Link key={name} to={`/search?trait=${encodeURIComponent(name)}`}
-              className="flex items-center gap-3 rounded-xl border border-wheat-200 bg-white px-4 py-3 transition hover:border-green-400 hover:bg-green-50/40">
-              <span className="h-3 w-3 flex-shrink-0 rounded-full" style={{ background: TRAIT_COLORS[name as keyof typeof TRAIT_COLORS] ?? '#888' }} />
-              <span className="flex-1 font-medium text-wheat-800">{name}</span>
-              <span className="text-sm tabular-nums text-wheat-500">{count.toLocaleString()}</span>
-            </Link>
+            <li key={name} className="break-inside-avoid border-b border-wheat-200"><Link to={`/search?trait=${encodeURIComponent(name)}`} className="flex justify-between gap-4 py-2 hover:underline"><span>{name}</span><span className="tabular-nums text-wheat-600">{count.toLocaleString()}</span></Link></li>
           ))}
-        </div>
+        </ul>
       </section>
 
       {/* PGDD */}
@@ -192,6 +156,7 @@ export default function Home() {
             </button>
           </div>
         </section>
+      </div>
       </div>
     </div>
   )

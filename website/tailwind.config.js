@@ -41,7 +41,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Manrope"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['"Manrope"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        serif: ['"Young Serif"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
       borderRadius: { card: '1rem' },
