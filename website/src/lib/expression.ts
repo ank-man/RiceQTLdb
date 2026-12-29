@@ -94,6 +94,14 @@ type GeneIds = { ids: Record<string, string>; symbols: Record<string, string> }
 const geneIds = () => getJSON<GeneIds>('gene_ids.json')
 const loose = (id: string) => id.replace(/_(T|P)\d+$/i, '').replace(/_FG[PT]/i, '_FG').replace(/(\d{5})\.\d+$/, '$1')
 
+/** The current gene model of an older gene name, or null. */
+export async function currentId(name: string): Promise<string | null> {
+  const n = name.trim()
+  if (CURRENT_ID.test(n)) return n
+  const t = await geneIds().catch(() => null)
+  return (t && (t.ids[n] ?? t.ids[loose(n)])) || null
+}
+
 export type GeneHit = { query: string; gene: GeneExpr | null; note?: string }
 
 /** Look up IRGSP-1.0 gene ids (Os01g0543400, with or without a transcript suffix or the .Nipponbare reference genome, IRGSP-1.0 (GCF_001433935.1) tag). */

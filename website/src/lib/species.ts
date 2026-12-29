@@ -116,12 +116,16 @@ export const SPECIES = {
   /** Gene models of the reference annotation. */
   geneId: /^Os\d{2}g\d{7}$/,
   pgdd: {
+    /** Genomes offered in synteny search, each with an example gene that has a match. */
+    syntenyGenomes: [["SbiBtx", "Sorghum", "Sobic.003G379500"], ["Orysa", "Kitaake rice", "OsKitaake07g258500"], ["Oruf", "Wild rice (O. rufipogon)", "Oru_Y476_01G042350"]] as [string, string, string][],
+    /** True when the gene pairs are tables on this site (public/data/synteny) instead of live PGDD queries. */
+    pairTables: false,
     url: 'https://chibba.agtec.uga.edu',
     code: "Osat",
     /** PGDD 2.0 locus id of a gene of the reference annotation. */
     locus: (gene: string) => `Osat_${gene}`,
     partners: [
-      ["Hvul", "barley"],
+      ["Horvu", "barley"],
       ["Sbic", "sorghum"],
       ["Bdis", "Brachypodium distachyon"],
       ["ZmayB735", "maize"],
