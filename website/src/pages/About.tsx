@@ -8,8 +8,8 @@ export default function About() {
     <div>
       <PageHero
         eyebrow="About"
-        title="A curated QTL and GWAS database for rice"
-        subtitle="RiceQTLdb brings published rice QTL, GWAS associations and meta-QTL onto one reference genome, IRGSP-1.0, and connects each interval to its genes, their expression and their synteny in PGDD 2.0."
+        title="Rice QTL read against cloned genes"
+        subtitle="RiceQTLdb sets published rice loci beside the genes whose function has been demonstrated, all on the Nipponbare genome."
         image="rice-field.jpg"
         variant="side"
       />
