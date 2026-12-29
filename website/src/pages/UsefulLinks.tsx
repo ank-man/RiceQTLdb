@@ -15,7 +15,7 @@ const resources: Resource[] = [
   {
     name: 'PGDD 2.0',
     url: 'https://chibba.agtec.uga.edu/',
-    desc: 'Plant Genome Duplication Database: gene duplication, collinear blocks and pangenomes across plants. Every rice gene here links to its PGDD locus page, and PlantQTLome is hosted there.',
+    desc: 'Plant Genome Duplication Database: gene duplication, collinear blocks and pangenomes across plants. Every rice gene here links to its PGDD locus page, and PlantQTLdb is hosted there.',
     logo: `${BASE}images/logos/pgdd.png`,
     category: 'Database'
   },
@@ -140,7 +140,7 @@ export default function UsefulLinks() {
       <PageHero
         eyebrow="Resources"
         title="Useful Links"
-        subtitle="Rice databases, genome browsers and the companion resources of PlantQTLome."
+        subtitle="Rice databases, genome browsers and the companion resources of the PlantQTLdb consortium."
         variant="side"
       />
 
