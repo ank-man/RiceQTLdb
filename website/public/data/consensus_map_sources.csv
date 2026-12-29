@@ -1,0 +1,11 @@
+map,role,groups,groups_used,markers,anchors,added,loo_median_cM,loo_p90_cM
+JRGP Nipponbare/Kasalath RFLP 2000,framework,12,12,3017,,,,
+AijiaoNante/P16 1997,projected,12,12,419,211,161,1.13,4.09
+Cornell BS125/2/BS125/WLO2 RFLP 2001,projected,12,12,920,178,620,2.45,6.76
+Cornell BS125/2/BS125/WLO2 RFLP 1994,projected,12,12,614,381,31,1.29,4.53
+ZhaiYeQing8/JingXi17 1998,projected,12,12,443,143,233,2.81,8.28
+Cornell IR64/Azucena SSR 2001,projected,12,12,601,160,348,2.84,9.03
+Milyang23/Gihobyeo 1998,projected,12,11,533,150,253,2.65,11.74
+IR58821/IR52561 2000,left out: positions do not agree well enough,13,0,399,44,,4.77,
+CT9993/IR6226 2000,left out: positions do not agree well enough,12,0,303,12,,9.56,
+Morphological 2000,not linked: too few shared markers,13,0,211,2,,3.07,
