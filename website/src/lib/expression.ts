@@ -60,15 +60,24 @@ export const exprMeta = () => getJSON<ExprMeta>('meta.json')
 // a hard-coded rice list, which every ported site then showed as its own.
 export const CHROMOSOMES = SPECIES.chromosomes.map(String)
 
+/**
+ * The spelling the expression files are named by. The rest of the site calls rice chromosomes
+ * "1" to "12" (SPECIES.chromosomes, the QTL tables, the landscape), while the expression and
+ * annotation files are written "Chr01" to "Chr12". Without this the gene views asked for
+ * 1.json and got a 404, so every chromosome-driven view came up empty.
+ */
+export const chromFile = (chr: string) =>
+  /^\d+$/.test(String(chr)) ? `Chr${String(chr).padStart(2, '0')}` : String(chr)
+
 export async function genesOn(chr: string): Promise<GeneExpr[]> {
-  const [rows, meta] = await Promise.all([getJSON<Row[]>(`${chr}.json`), exprMeta()])
+  const [rows, meta] = await Promise.all([getJSON<Row[]>(`${chromFile(chr)}.json`), exprMeta()])
   return rows.map(([id, start, end, strand, tau, peak, gp, ...tpm]) => ({
     id, chr, start, end, strand,
     tau: tau < 0 ? null : tau / 100,
     peak: peak < 0 ? null : meta.groups[peak],
     grainPref: gp === 1,
     tpm,
-    max: Math.max(...tpm),
+    max: tpm.length ? Math.max(...tpm) : 0,
   }))
 }
 
@@ -213,7 +222,7 @@ export function candidateTraits(idx: CandidateIndex): [string, number][] {
 
 /** UniProt-based annotation of the genes on one chromosome (scripts/build_gene_annotation.py). */
 export async function annotationOn(chr: string): Promise<Map<string, import('./prioritize').Annotation>> {
-  const rows = await getJSON<Record<string, [string, string, string, string, number, string]>>(`annot/${chr}.json`)
+  const rows = await getJSON<Record<string, [string, string, string, string, number, string]>>(`annot/${chromFile(chr)}.json`).catch(() => ({} as Record<string, [string, string, string, string, number, string]>))
   return new Map(Object.entries(rows).map(([id, [name, symbol, domains, go, rev, acc]]) =>
     [id, { name, symbol, domains, go, reviewed: rev === 1, acc }]))
 }

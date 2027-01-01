@@ -66,9 +66,9 @@
    "path": "literature.csv",
    "file": "literature.csv",
    "description": "Literature",
-   "rows": 1500,
+   "rows": 1499,
    "columns": 10,
-   "bytes": 301612
+   "bytes": 301380
   },
   {
    "group": "Other",
@@ -78,7 +78,7 @@
    "description": "Map loci",
    "rows": 7726,
    "columns": 7,
-   "bytes": 715327
+   "bytes": 715330
   },
   {
    "group": "Other",
@@ -87,8 +87,8 @@
    "file": "maps.csv",
    "description": "Maps",
    "rows": 10,
-   "columns": 6,
-   "bytes": 1421
+   "columns": 13,
+   "bytes": 2172
   },
   {
    "group": "Other",
@@ -136,9 +136,9 @@
    "path": "metaqtl_computed_coverage.csv",
    "file": "metaqtl_computed_coverage.csv",
    "description": "Metaqtl computed coverage",
-   "rows": 3367,
+   "rows": 3348,
    "columns": 7,
-   "bytes": 233020
+   "bytes": 231856
   },
   {
    "group": "Other",
@@ -166,9 +166,9 @@
    "path": "multitrait_within_study.csv",
    "file": "multitrait_within_study.csv",
    "description": "Loci one study mapped for more than one trait.",
-   "rows": 9565,
-   "columns": 11,
-   "bytes": 2616186
+   "rows": 9562,
+   "columns": 15,
+   "bytes": 2614418
   },
   {
    "group": "Other",
@@ -176,9 +176,9 @@
    "path": "news.csv",
    "file": "news.csv",
    "description": "What changed in the database, newest first.",
-   "rows": 1,
+   "rows": 2,
    "columns": 3,
-   "bytes": 293
+   "bytes": 371
   },
   {
    "group": "Pedigree",
@@ -236,9 +236,9 @@
    "path": "publications.csv",
    "file": "publications.csv",
    "description": "The studies behind the records.",
-   "rows": 1499,
+   "rows": 1498,
    "columns": 14,
-   "bytes": 368248
+   "bytes": 367956
   },
   {
    "group": "Records",
@@ -246,9 +246,9 @@
    "path": "qtl.csv",
    "file": "qtl.csv",
    "description": "Every QTL and GWAS association, as the study published it.",
-   "rows": 118979,
+   "rows": 118608,
    "columns": 32,
-   "bytes": 30670414
+   "bytes": 30568514
   },
   {
    "group": "Other",

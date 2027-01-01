@@ -1,0 +1,11 @@
+doi,pmcid,organism,scope,reason,removed
+10.3389/fpls.2024.1376381,,chickpea,all,heat tolerance GWAS in chickpea landraces; its chromosomes Ca1-Ca8 had been read as rice chromosomes,348 qtl.csv
+10.1002/tpg2.20145,PMC12806861,intermediate wheatgrass,all,shattering and threshability QTL of intermediate wheatgrass; rice is only the comparison,18 qtl.csv
+10.1270/jsbbs.24067,,morning glory,all,flowering time QTL of morning glory,5 qtl.csv
+10.1093/dnares/dss030,PMC3576655,brown planthopper (Nilaparvata lugens),all,SSR and SNP markers of the insect's linkage map,3321 markers.csv
+,PMC4067302,wild emmer wheat,all,markers of wheat powdery mildew resistance gene MlIW172,11 markers.csv
+,PMC6921503,wheat,all,primer of wheat TaGS3,1 markers.csv
+10.1093/aob/mcq188,PMC2990660,rice bean (Vigna umbellata),all,"domestication QTL of rice bean, a legume",not in the published tables; listed so that a rebuild leaves it out
+10.1093/molbev/msac203,,Panicum hallii,all,flowering time QTL of a wild perennial grass,not in the published tables; listed so that a rebuild leaves it out
+10.3390/genes13050916,PMC9141631,rice blast fungus (Magnaporthe oryzae),all,"pathogenicity loci of the fungus, on its own genome",not in the published tables; listed so that a rebuild leaves it out
+,PMC6637926,wheat,all,pedigrees of hard winter wheat,not in the published tables; listed so that a rebuild leaves it out

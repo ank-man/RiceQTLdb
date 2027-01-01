@@ -211,7 +211,6 @@ osmotic adjustment capacity,TO:0000507,127,5,0,0,no record of this trait has a p
 relative water content,TO:0000136,127,9,3,0,the studies do not map this trait to the same place
 secondary branch,TO:0000557,126,6,0,0,no record of this trait has a physical position
 Black streak dwarf virus resistance,,126,4,15,0,the studies do not map this trait to the same place
-BY_AL2022,,126,1,0,0,only 1 study has records for this trait
 Anaerobic response index,,125,2,19,0,the studies do not map this trait to the same place
 Uppermost internode,,125,2,12,0,the studies do not map this trait to the same place
 As,,122,2,0,0,no record of this trait has a physical position
@@ -224,7 +223,6 @@ LTG4,,116,1,0,0,only 1 study has records for this trait
 DPPH,,115,2,0,0,no record of this trait has a physical position
 maximum_viscosity_2015,,114,1,0,0,only 1 study has records for this trait
 DRI,,113,1,0,0,only 1 study has records for this trait
-DTM_AL2021,,112,1,0,0,only 1 study has records for this trait
 Chlorophyll ratio,TO:0000298,111,5,20,0,the studies do not map this trait to the same place
 Germination temperature,,111,1,26,0,only 1 study has records for this trait
 germination speed,TO:0000430,108,5,0,0,no record of this trait has a physical position
@@ -265,7 +263,6 @@ panicle width,,85,4,9,0,the studies do not map this trait to the same place
 culm thickness,TO:0000339,84,4,0,0,no record of this trait has a physical position
 potassium sensitivity,TO:0000008,84,2,0,0,no record of this trait has a physical position
 Grain pb concentrations,,84,2,19,0,the studies do not map this trait to the same place
-PY_DN2021,,84,1,0,0,only 1 study has records for this trait
 Amylose percent,,83,2,2,0,the studies do not map this trait to the same place
 Amylopectin percent,,83,2,2,0,the studies do not map this trait to the same place
 GBEI,,83,1,0,0,only 1 study has records for this trait
@@ -343,7 +340,6 @@ basal root thickness,TO:0000094,54,6,0,0,no record of this trait has a physical 
 grain thickness,,54,9,4,1,
 Seedling length,,54,3,10,0,the studies do not map this trait to the same place
 Head rice yield,,54,2,1,0,the studies do not map this trait to the same place
-BY_AN2021,,54,1,0,0,only 1 study has records for this trait
 a_b3_2014,,54,1,0,0,only 1 study has records for this trait
 brown_rice_elliptical_axial_ratio2015,,54,1,0,0,only 1 study has records for this trait
 surface_balance_degreeL3__L12012,,54,1,0,0,only 1 study has records for this trait
@@ -397,8 +393,6 @@ MNVW,,44,1,0,0,only 1 study has records for this trait
 locus13,,44,1,0,0,only 1 study has records for this trait
 locus196,,44,1,0,0,only 1 study has records for this trait
 locus244,,44,1,0,0,only 1 study has records for this trait
-HI_N,,44,1,0,0,only 1 study has records for this trait
-HI_AN2022,,44,1,0,0,only 1 study has records for this trait
 start_gelatinization_temperature_2014,,44,1,0,0,only 1 study has records for this trait
 fil_viscosity_2014,,44,1,0,0,only 1 study has records for this trait
 root pulling force,TO:0000093,43,5,0,0,no record of this trait has a physical position
@@ -409,7 +403,6 @@ locus10,,42,1,0,0,only 1 study has records for this trait
 locus23,,42,1,0,0,only 1 study has records for this trait
 locus327,,42,1,0,0,only 1 study has records for this trait
 FLZ,,42,1,0,0,only 1 study has records for this trait
-HSW_AN2022,,42,1,0,0,only 1 study has records for this trait
 RSH,,42,0,0,0,only 0 study has records for this trait
 polished_rice_polished_rice_elliptical_axis_ratio_2015,,42,1,0,0,only 1 study has records for this trait
 surface_adhesion_L3_2014,,42,1,0,0,only 1 study has records for this trait
@@ -444,8 +437,6 @@ Forage yield,,38,3,7,0,the studies do not map this trait to the same place
 locus243,,38,1,0,0,only 1 study has records for this trait
 locus300,,38,1,0,0,only 1 study has records for this trait
 Percentage with grain chalkiness PGC (%),,38,1,0,0,only 1 study has records for this trait
-DTF_AL2021,,38,1,0,0,only 1 study has records for this trait
-HSW_AN,,38,1,0,0,only 1 study has records for this trait
 LTG7,,38,1,0,0,only 1 study has records for this trait
 X25_36_2015,,38,1,0,0,only 1 study has records for this trait
 brown_rice_elliptical_axial_ratio2012,,38,1,0,0,only 1 study has records for this trait
@@ -497,8 +488,6 @@ locus143,,32,1,0,0,only 1 study has records for this trait
 locus282,,32,1,0,0,only 1 study has records for this trait
 locus358,,32,1,0,0,only 1 study has records for this trait
 locus369,,32,1,0,0,only 1 study has records for this trait
-BY_AL,,32,1,0,0,only 1 study has records for this trait
-DTM_AL2022,,32,1,0,0,only 1 study has records for this trait
 TV,,32,2,0,0,no record of this trait has a physical position
 AAC,,32,1,0,0,only 1 study has records for this trait
 Integrating Meta-QTL mapping and RNA-seq anal,,31,1,0,0,only 1 study has records for this trait
@@ -650,7 +639,6 @@ locus185,,20,1,0,0,only 1 study has records for this trait
 locus208,,20,1,0,0,only 1 study has records for this trait
 locus217,,20,1,0,0,only 1 study has records for this trait
 locus219,,20,1,0,0,only 1 study has records for this trait
-BY_DN2022,,20,1,0,0,only 1 study has records for this trait
 beta_gala2014,,20,1,0,0,only 1 study has records for this trait
 surface_balance_degreeA3_A12012,,20,1,0,0,only 1 study has records for this trait
 lambda_max_2012,,20,1,0,0,only 1 study has records for this trait
@@ -745,7 +733,6 @@ LysoDGDG 18:0,,16,1,0,0,only 1 study has records for this trait
 PC 32:2,,16,1,0,0,only 1 study has records for this trait
 TAG.56.5,,16,1,0,0,only 1 study has records for this trait
 lambda_max_2015,,16,1,0,0,only 1 study has records for this trait
-Floret shattering,,16,1,0,0,only 1 study has records for this trait
 Zn,,16,2,0,0,no record of this trait has a physical position
 DTH,,16,2,0,0,no record of this trait has a physical position
 Seed volume,,15,2,3,0,the studies do not map this trait to the same place
@@ -945,7 +932,6 @@ locus398,,10,1,0,0,only 1 study has records for this trait
 locus405,,10,1,0,0,only 1 study has records for this trait
 locus408,,10,1,0,0,only 1 study has records for this trait
 ASV,,10,2,0,0,no record of this trait has a physical position
-DTM_DL2021,,10,1,0,0,only 1 study has records for this trait
 EVS FIELD22,,10,1,0,0,only 1 study has records for this trait
 Biomass GH18,,10,1,0,0,only 1 study has records for this trait
 MGT,,10,1,0,0,only 1 study has records for this trait
@@ -965,8 +951,6 @@ A540_2015,,10,1,0,0,only 1 study has records for this trait
 Seed Vigor Index,,10,1,0,0,only 1 study has records for this trait
 GFe,,10,1,0,0,only 1 study has records for this trait
 1000-GW (g),,10,1,0,0,only 1 study has records for this trait
-Brittle rachis,,10,1,0,0,only 1 study has records for this trait
-Threshability,,10,1,0,0,only 1 study has records for this trait
 PKV,,9,2,0,0,no record of this trait has a physical position
 GYPP,,9,2,0,0,no record of this trait has a physical position
 NPPP,,9,1,0,0,only 1 study has records for this trait
@@ -1064,8 +1048,6 @@ locus382,,8,1,0,0,only 1 study has records for this trait
 locus385,,8,1,0,0,only 1 study has records for this trait
 locus389,,8,1,0,0,only 1 study has records for this trait
 locus399,,8,1,0,0,only 1 study has records for this trait
-HSW_DN2021,,8,1,0,0,only 1 study has records for this trait
-BY_N,,8,1,0,0,only 1 study has records for this trait
 PH GH21,,8,1,0,0,only 1 study has records for this trait
 EVS FIELD20,,8,1,0,0,only 1 study has records for this trait
 LSRGI,,8,1,0,0,only 1 study has records for this trait
@@ -1319,7 +1301,6 @@ MRR,,4,1,0,0,only 1 study has records for this trait
 "DRI, PH",,4,1,0,0,only 1 study has records for this trait
 days to flowering,,4,1,0,0,only 1 study has records for this trait
 k_percent,,4,1,0,0,only 1 study has records for this trait
-PY_DN2022,,4,1,0,0,only 1 study has records for this trait
 5.142537,,4,1,0,0,only 1 study has records for this trait
 7.472293,,4,1,0,0,only 1 study has records for this trait
 9.570444,,4,1,0,0,only 1 study has records for this trait
